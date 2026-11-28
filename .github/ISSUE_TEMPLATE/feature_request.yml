@@ -1,0 +1,22 @@
+name: Feature or improvement
+description: Propose a change that serves AeroCement Commons
+labels: ["enhancement", "status:needs-triage"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Which part of AeroCement Commons does this serve, and how
+      description: Material platform, design ledger, or the infrastructure beneath them.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Sources, measurements, or prior art. Label anything unmeasured as a hypothesis.

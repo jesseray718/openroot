@@ -1,0 +1,12 @@
+area:site:
+  - changed-files:
+      - any-glob-to-any-file: ['index.html', 'site/**', 'docs/**']
+area:ledger:
+  - changed-files:
+      - any-glob-to-any-file: ['ledger/**']
+area:ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**']
+area:pods:
+  - changed-files:
+      - any-glob-to-any-file: ['bin/**', 'data/**']

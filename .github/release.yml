@@ -1,0 +1,18 @@
+changelog:
+  exclude:
+    labels: [skip-changelog]
+  categories:
+    - title: Breaking changes
+      labels: [breaking]
+    - title: Material platform
+      labels: [area:aerocement, materials]
+    - title: Design ledger and receipts
+      labels: [area:ledger, core-ledger]
+    - title: Knowledge pods and pathways
+      labels: [area:pods, search-engine]
+    - title: Documentation and site
+      labels: [documentation, area:site]
+    - title: Security
+      labels: [security]
+    - title: Other changes
+      labels: ["*"]
