@@ -1,5 +1,18 @@
 # OpenRoot
 
+[![Whitepaper](https://img.shields.io/badge/whitepaper-v0.1%20draft-b8ed91)](docs/AEROCEMENT_COMMONS.md)
+[![Status](https://img.shields.io/badge/status-experimental%20%C2%B7%20evidence%20before%20assertion-orange)](#current-evidence-boundary)
+[![CI](https://github.com/jesseray718/openroot/actions/workflows/main.yml/badge.svg)](https://github.com/jesseray718/openroot/actions/workflows/main.yml)
+[![Markdown links](https://github.com/jesseray718/openroot/actions/workflows/markdown-links.yml/badge.svg)](https://github.com/jesseray718/openroot/actions/workflows/markdown-links.yml)
+[![Newton chain validate](https://github.com/jesseray718/openroot/actions/workflows/newton-chain-validate.yml/badge.svg)](https://github.com/jesseray718/openroot/actions/workflows/newton-chain-validate.yml)
+[![Code license: GPL-3.0](https://img.shields.io/badge/code-GPL--3.0-blue)](LICENSE)
+[![Docs license: CC BY-SA 4.0](https://img.shields.io/badge/docs-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/jesseray718/openroot?display_name=tag)](https://github.com/jesseray718/openroot/releases)
+[![Open issues](https://img.shields.io/github/issues/jesseray718/openroot)](https://github.com/jesseray718/openroot/issues)
+[![Last commit](https://img.shields.io/github/last-commit/jesseray718/openroot)](https://github.com/jesseray718/openroot/commits/main)
+[![Landing page](https://img.shields.io/website?url=https%3A%2F%2Fjesseray718.github.io%2Fopenroot%2F&label=landing%20page)](https://jesseray718.github.io/openroot/)
+[![Discussions](https://img.shields.io/badge/discussions-open-blue)](https://github.com/jesseray718/openroot/discussions)
+
 <!-- AEROCEMENT-COMMONS-CORE-2026-11-28 -->
 ## The goal: AeroCement Commons
 
