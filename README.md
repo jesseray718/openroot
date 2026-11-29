@@ -1,5 +1,64 @@
 # OpenRoot
 
+[![Whitepaper](https://img.shields.io/badge/whitepaper-v0.1%20draft-b8ed91)](docs/AEROCEMENT_COMMONS.md)
+[![Status](https://img.shields.io/badge/status-experimental%20%C2%B7%20evidence%20before%20assertion-orange)](#current-evidence-boundary)
+[![CI](https://github.com/jesseray718/openroot/actions/workflows/main.yml/badge.svg)](https://github.com/jesseray718/openroot/actions/workflows/main.yml)
+[![Markdown links](https://github.com/jesseray718/openroot/actions/workflows/markdown-links.yml/badge.svg)](https://github.com/jesseray718/openroot/actions/workflows/markdown-links.yml)
+[![Newton chain validate](https://github.com/jesseray718/openroot/actions/workflows/newton-chain-validate.yml/badge.svg)](https://github.com/jesseray718/openroot/actions/workflows/newton-chain-validate.yml)
+[![Code license: GPL-3.0](https://img.shields.io/badge/code-GPL--3.0-blue)](LICENSE)
+[![Docs license: CC BY-SA 4.0](https://img.shields.io/badge/docs-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/jesseray718/openroot?display_name=tag)](https://github.com/jesseray718/openroot/releases)
+[![Open issues](https://img.shields.io/github/issues/jesseray718/openroot)](https://github.com/jesseray718/openroot/issues)
+[![Last commit](https://img.shields.io/github/last-commit/jesseray718/openroot)](https://github.com/jesseray718/openroot/commits/main)
+[![Landing page](https://img.shields.io/website?url=https%3A%2F%2Fjesseray718.github.io%2Fopenroot%2F&label=landing%20page)](https://jesseray718.github.io/openroot/)
+[![Discussions](https://img.shields.io/badge/discussions-open-blue)](https://github.com/jesseray718/openroot/discussions)
+
+<!-- AEROCEMENT-COMMONS-CORE-2026-11-28 -->
+## The goal: AeroCement Commons
+
+**Geometry replaces machinery. Cryptography replaces custody.**
+
+OpenRoot exists to build **AeroCement Commons**: an open fabrication platform that turns shelter, water, cooling, energy conversion, and manufacture into local operations on local minerals, plus a permanent, verifiable registry of the open designs that run on it. Everything else in this repository, including the knowledge pods, retrieval, sealed ledgers, receipts, tidbits, sync mesh, and energy accounting, is infrastructure that serves that goal. None of it is the goal.
+
+[Read the whitepaper (v0.1 draft)](docs/AEROCEMENT_COMMONS.md) · [AeroCement material research](https://github.com/jesseray718/aerocement) · [Ledger and receipts](https://github.com/jesseray718/openroot-dossier)
+
+### Two systems, one purpose
+
+**1. The Material Platform.** One feedstock (cement, alkali-resistant glass fiber, thixotropic surfactant gel, water), one machine (a rotor-stator high-shear mixer), one control method (a fill line marked on the mixing vessel), delivered by casting or 3D printing with spatially graded porosity. The design inventory covers about fifty engineering functions now served by manufactured plastics, purchased foam, powered HVAC equipment, and multi-part assemblies, most of them passive, with no moving parts and no supplied energy. The highest-leverage function is a complete passive shelter shell.
+
+**2. The Design Ledger.** A hash-linked registry of appropriate open-source hardware. The chain holds content hashes, authorship seals, version lineage, and verification receipts, never the files themselves. Files replicate over peer-to-peer networks, are checked against their anchored hashes, and are curated by people and tools above the chain. Entries must be parametric code, not drawings, so every improvement is a diff that can be attributed, tested, and forked.
+
+Each system covers the other's weakness. The platform gives the ledger useful, testable content. The ledger keeps the platform's knowledge permanent, verifiable, and owned by no one. Improvements to what gets built return to the registry as diffs and receipts, and the registry improves what gets built next.
+
+**Evidence boundary.** The whitepaper asserts mechanisms, not magnitudes. This repository claims no performance figure for AeroCement. A claim moves from reasoned to measured by coupon test and sealed receipt, never by publication. Depth-rated, pressure, fire, and structural claims stay hypotheses until tested. The whitepaper is an unsealed working draft: its document hash has not been computed.
+
+### How each system in this repository serves it
+
+| Built here | Its job in AeroCement Commons | State |
+|---|---|---|
+| Knowledge pods and evidence retrieval | Let a builder find checked source material for a mix, a geometry, or a repair offline, on a phone or used computer, with the source attached. | Working locally; results are operator-reported (see status below). |
+| Sealed pathways and replay | Reuse a verified answer or procedure without re-deriving it, and refuse it once a correction blocks it. | Working locally; end-to-end acceptance is open. |
+| Hash-linked ledgers and OpenTimestamps receipts | Layer 1 of the Design Ledger: tamper-evident, timestamped records of who produced what and when. | Operating on this project's own records; 233 Bitcoin-confirmed proofs were added to the ledger repository on 2026-11-28. No registry design entry has been anchored yet. |
+| Corrections gate | The curation layer's rule: gate first, receipts after. A recorded block stops a flawed result from being served. | One correction recorded 2026-11-28. |
+| Tidbits | Design as code: the smallest sealed unit that does one thing, with its needs declared. | In design. Not yet published. |
+| Sync mesh and phone nodes | The payload swarm: the same files on many devices, so no single host can remove them. | Runs between the maintainer's own devices. Not yet carrying registry payloads. |
+| Energy accounting | Receipts that separate measured from estimated energy. | Measured for local computing only. Physical energy accounting needs the material receipts below. |
+| Thermal-cascade and rocket-mass-heater research | Candidate first registry entries and the physical systems the platform is meant to build. | Research stage. |
+| ACRE | Experimental contribution and exchange concept. Not required to use or contribute. | No value or backing is claimed. |
+
+### Roadmap
+
+| Phase | Scope | Exit criterion |
+|---|---|---|
+| 0. Receipts | Coupon tests: three mixing regimes compared, closed and open cell validated, GFRC skin bond, thermal-cycle survival | Core material claims measured and sealed |
+| 1. One artifact | Thermal-cascade flywheel as parametric code, timestamp-anchored, printable, tested | First registry entry with full lineage |
+| 2. Shelter proof | One passive shelter shell built from platform functions | An occupied structure with no supplied energy for thermal and water functions |
+| 3. Registry | Curation layer, admission gates, fork navigation | Third-party contributions accepted and verified |
+| 4. Scale | Independent regional replication | A takedown attempt that loses no knowledge |
+
+---
+<!-- /AEROCEMENT-COMMONS-CORE-2026-11-28 -->
+
 <!-- OPENROOT-STATUS-2026-11-23 -->
 ## November 23, 2026: working pods, correction retrieval passed, end-to-end acceptance next
 
