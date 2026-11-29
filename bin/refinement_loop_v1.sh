@@ -5,7 +5,9 @@ export OLLAMA_HOST=http://localhost:11434
 cd /home/jesse/openroot
 
 print_stage() { printf '[%s] %s\n' "$1" "$2"; }
-log_lesson() { sqlite3 data/lessons.db "INSERT INTO lessons (domain,mistake,root_cause,correction,cost,source) VALUES('$1','$2','$3','$4','${5:-1 cycle}','session');" }
+log_lesson() {
+    sqlite3 data/lessons.db "INSERT INTO lessons (domain,mistake,root_cause,correction,cost,source) VALUES (NULLIF('$1',''), NULLIF('$2',''), NULLIF('$3',''), NULLIF('$4',''), '${5:-1 cycle}', 'session');"
+}
 
 init_db() {
     sqlite3 data/refinement.db "CREATE TABLE IF NOT EXISTS iterations (id INTEGER PRIMARY KEY AUTOINCREMENT, doc_ref TEXT, attempt INTEGER, content TEXT, grade TEXT, accepted INTEGER DEFAULT 0)"
