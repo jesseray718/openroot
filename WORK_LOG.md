@@ -85,3 +85,29 @@ Written by openroot_worklog_receipt_v3.sh. Observed lines were read from the mac
 - Session record (operator paste, 2026-11-28 about 01:4x CST): probe v7 on cheatsheets-20261128-045116: 32422 cells, avg body 373 chars, max 469, 94 percent longer than 300 chars; only 4 of 24 top-8 cells lose matched words to the 300-char cut. Q1 returns 4 own-code cells of 8 (partly relevant), Q2 returns 5 stdlib doc cells of 8, Q3 returns 8 of 8 stdlib doc cells.
 - Session record (operator paste): hash check - cell_schema.py computes the column named blake3 and the tids with hashlib.blake2b (BLAKE2b-256), not BLAKE3; the collector adds a genuine blake3 field to FILE metadata only when import blake3 works (it does in system python). Venv dirs found, not inspected: /home/jesse/openroot/venv and /home/jesse/rag-venv.
 - Not done / open: answer quality untested (earlier graded C/D/C on the OLD pod); phone Syncthing connection was False at last check; bench ten not run; WORK_LOG entry not committed.
+
+- 2026-11-30T04:11:54Z CLOSED OPEN:952a6b6cee7d — tid resolved to github-docs copilot cookbook file; 1 canonical + 5 mirrors, zero drift, probe basis measured. Receipt: /home/jesse/openroot/receipts/stage0/registry_952a6b6cee7d_20261130T041154Z.json
+
+- 2026-11-30T04:39:23Z STAGE0 record-only dedupe: A=102543 B=0 clusters=10459 dupes=57663. Receipt: /home/jesse/openroot/receipts/stage0/stage0_dedupe_20261130T043923Z.json
+
+- 2026-11-30T05:28:45Z STAGE0 VALID RERUN: A=97055 (mirrors skipped) B=160521 (a15 snapshot 20261124T061700Z) clusters=19172 dupes=181887. Supersedes invalid 20261130T043923Z receipt (empty root B). Receipt: /home/jesse/openroot/receipts/stage0/stage0_dedupe_valid_20261130T052844Z.json
+- 2026-11-30T07:53:21Z CROSS-DEVICE ZERO-RECOMPUTE: dossier sealed on optiplex (ads-sealed-20261130T074137Z, tid=t:de7a7c537d05aec0ec..., qwen2.5:3b gen / granite4:1b verify); seal + sha256 + blake3 + bytes verified on a15 from artifacts alone, no tunnel, no generator contact. All True. basis=measured.
+- 2026-11-30T08:31:06Z CRON REPPOINTED: daily 08:00 job now runs bin/autodossier_sealed_cycle_v1.sh (was: missing run_ai_hybrid_loop_v1.sh). Old crontab parked in receipts/.
+- 2026-11-30T08:38:09Z OTS-STAMPED ads_sealed_chain tip 538ae73a0f7a286615c57dcea424897fd73c9a2ffdddd2fe64ff83b0eda0ae89; proof archived in ledger/receipts/ots/, pending Bitcoin confirmation.
+- 2026-11-30T10:42:02Z WHITEPAPER TAC H written: docs/WHITEPAPER_TAC_H.md sha256=5f15bc43ac3cc941b65835b853db723cb2a9d7382a732ef4b648734ef652b7d9 (additive appendix; thread #1 closed in H.5; pending v1.4 landing per correction-log entry 30)
+- 2026-11-30T10:47:58Z STAGE1 ANALYTICS over stage0 clusters: record-only breakdown, receipt in /home/jesse/openroot/workareas/stage1-analytics-20261130T104750Z
+- 2026-11-30T11:18:56Z WHITEPAPER v1.5 LANDED: v1.4 + Tac H folded, sha256=e216c0e652e960dbe8d288e23c797e2ce5e267dae0092cddead14de1b907a6da, bytes=55566 (thread #4 closed pending your eyeball pass)
+- 2026-11-30T11:19:23Z TREE SKELETON SNAPSHOT: /home/jesse/openroot/corpus/tree_skeleton_20261130T111923Z.txt (pod candidate: feed to universal pod ingest)
+362e2a7f80b6144e3a1758c1c54e830453620864a1c8cae088436f1e772a4c5f  /home/jesse/openroot/pods/core-docs-20261130T113502Z.pod.sqlite3
+- 2026-11-30T11:35:03Z CORE-DOCS POD built: /home/jesse/openroot/pods/core-docs-20261130T113502Z.pod.sqlite3 (docs+briefings+treeskeleton+worklog ingested, additive; gate probe run) — receipt sha256 above
+b19beaf3069f42f31f785ca6887e778feae0e332d7108ad24040af9475cd0e3e  /home/jesse/openroot/pods/core-docs-v2-20261130T113601Z.pod.sqlite3
+- 2026-11-30T11:36:02Z CORE-DOCS POD v2 built: /home/jesse/openroot/pods/core-docs-v2-20261130T113601Z.pod.sqlite3 (recursive glob fix; whitepaper+briefings now in; gate on Q3 question)
+
+- 2026-11-30T12:40:04Z CORRECTION: core-docs pod 20261130T113502Z ingested only treeskeleton+worklog (25 cells, non-recursive glob); superseded by core-docs-v2 20261130T113601Z (184 cells, 14 sources). Nothing deleted.
+
+- 2026-11-30T12:54:49Z STAGE0 FILTER: removed {'zero_byte': 2820, 'secret_name': 65, 'missing_on_disk': 14} from canonical_map of stage0_dedupe_valid_20261130T052844Z.json; kept 159816 aliases, 9644 cross-side clusters. Receipt /home/jesse/openroot/receipts/stage0/stage0_canonical_filtered_20261130T125449Z.json sha256=d6a09a666ee56e7102fe63f53de2f81342cb90f9d8cdf96d8e1a4e3839acc939. Record-only; nothing moved.
+
+- 2026-11-30T13:01:34Z SECRET SWEEP: 15 secret-bearing files in stage0 map hardened to mode 600 (no deletion, no values read out); path list /home/jesse/openroot/receipts/stage0/secret_bearing_paths_20261130T130134Z.txt. Rotation owed: GitHub token, AWS key, Ollama key, .env values.
+
+- 2026-11-30T13:23:04Z CORRECTION: sha256 prefix b1cf8b20adb2 in the SECURITY NOTE hashed token+newline; same token is 8665024b0b0e without newline. API check 401 across commits 141bfe25 a33784c2 d84c6e60 7ee70754 0bda768c 5dc25d9e in both repos; phone .git-credentials token (prefix 0a4fdab065dd with newline) also 401. No history rewrite.
+- 2026-11-30T18:25:36Z BENCH-LITE v1: models=[qwen2.5:3b granite4:1b] qsha=10d304cee528fcaacc04ec82c7ebe2e5fa8123886a3d91745142120c6ec416a5 podsha=b998114370bb90c8cad0e526b2d06a44cf9860c5308bc5fa2b579a2c12f5bdd0 basis=hypothesis_pending_human_review receipts in /home/jesse/openroot/workareas/benchlite-20261130T181856Z
