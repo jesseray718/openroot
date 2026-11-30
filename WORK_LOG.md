@@ -111,3 +111,4 @@ b19beaf3069f42f31f785ca6887e778feae0e332d7108ad24040af9475cd0e3e  /home/jesse/op
 
 - 2026-11-30T13:23:04Z CORRECTION: sha256 prefix b1cf8b20adb2 in the SECURITY NOTE hashed token+newline; same token is 8665024b0b0e without newline. API check 401 across commits 141bfe25 a33784c2 d84c6e60 7ee70754 0bda768c 5dc25d9e in both repos; phone .git-credentials token (prefix 0a4fdab065dd with newline) also 401. No history rewrite.
 - 2026-11-30T18:25:36Z BENCH-LITE v1: models=[qwen2.5:3b granite4:1b] qsha=10d304cee528fcaacc04ec82c7ebe2e5fa8123886a3d91745142120c6ec416a5 podsha=b998114370bb90c8cad0e526b2d06a44cf9860c5308bc5fa2b579a2c12f5bdd0 basis=hypothesis_pending_human_review receipts in /home/jesse/openroot/workareas/benchlite-20261130T181856Z
+CORRECTION: previous line recorded pre-merge sha 530a5ed2 as squash; actual squash_sha=a04a75fd utc=2026-11-30T19:58:55Z repo=openroot-dossier PR=7 title='FIM pathway benches'
