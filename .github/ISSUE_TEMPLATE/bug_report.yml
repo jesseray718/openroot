@@ -1,0 +1,23 @@
+name: Bug report
+description: Something in this repository does not behave as documented
+labels: ["bug", "status:needs-triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Expected behavior, actual behavior, and the exact command or page.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commit SHA, OS, Python version, and the smallest sequence that fails.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output
+      render: shell

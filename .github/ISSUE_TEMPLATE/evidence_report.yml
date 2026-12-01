@@ -1,0 +1,45 @@
+name: Evidence report
+description: A measurement, replication, or failed test, with its conditions
+labels: ["status:needs-triage", "replication"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim tested
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Result
+      options:
+        - Reasoned only
+        - Measured
+        - Replicated independently
+        - Failed or contradicted
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Conditions
+      description: Mix regime, stop-line position, batch size, ambient conditions, curing, geometry.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and instruments
+      description: Instruments, calibration, sampling, and uncertainty.
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Raw data location and SHA-256
+      description: Link plus hash. Raw payload stays out of Git.
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits
+      description: What this result does not show.

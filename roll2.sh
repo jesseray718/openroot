@@ -16,7 +16,8 @@ DST_ROOT="/home/jesse"
 MODE="${1:-dry}"
 
 mkdir -p "$HOME/tmp"
-WORK="$(mktemp -d "$HOME/tmp/openroot-rollout.XXXXXXtrap 'rm -rf "$WORK"' EXIT
+WORK="$(mktemp -d "$HOME/tmp/openroot-rollout.XXXXXX")"
+trap 'rm -rf "$WORK"' EXIT
 
 cat > "$WORK/files.txt" <<'OPENROOT_EOF'
 bin/ledger-append

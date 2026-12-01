@@ -59,9 +59,9 @@ echo "[STAGE:handoff] session artifact to context_bridge — findings, not vibes
   echo "# Hive Live Convergence Run — ${TS}"
   echo ""
   echo "## Verified state"
-  echo '- HEAD: '"$(git log --oneline -1)"
-  echo '- hive registry: data/hive_registry.json ('"$(sha256sum data/hive_registry.json | cut -c1-12)"')"
-  echo '- router ledger: data/router_ledger.db'"
+  echo "- HEAD: $(git log --oneline -1)"
+  echo "- hive registry: data/hive_registry.json ($(sha256sum data/hive_registry.json | cut -c1-12))"
+  echo "- router ledger: data/router_ledger.db"
   echo ""
   echo "## Elected leaders"
   python3 - <<'PYEOF'

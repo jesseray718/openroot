@@ -1,0 +1,16 @@
+name: Documentation fix
+description: A wrong, missing, or unclear instruction
+labels: ["documentation", "status:needs-triage"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Page or file
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it say
+    validations:
+      required: true

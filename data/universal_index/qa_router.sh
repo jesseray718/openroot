@@ -8,4 +8,4 @@ echo "[router] loading template $TEMPLATE from $DB"
 PROMPT=$(sqlite3 "$DB" "SELECT template_prompt FROM qa_templates WHERE template_id='$TEMPLATE'")
 MODEL=$(sqlite3 "$DB" "SELECT default_model FROM content_classes LIMIT 1")
 echo "[invoke] $MODEL with template=$TEMPLATE"
-echo "[placeholder] ollama run $MODEL '$PROMPT' args: $@"
+echo "[placeholder] ollama run $MODEL '$PROMPT' args:" "$@"

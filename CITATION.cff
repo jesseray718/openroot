@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: OpenRoot and AeroCement Commons
+type: software
+authors:
+  - family-names: McMillen
+    given-names: Jesse Ray
+repository-code: https://github.com/jesseray718/openroot
+url: https://jesseray718.github.io/openroot/
+license: GPL-3.0-only
+abstract: Infrastructure serving AeroCement Commons, an open fabrication platform and a verifiable registry of open designs. Draft, unmeasured; see the whitepaper and evidence boundary in the README.
