@@ -112,3 +112,21 @@ b19beaf3069f42f31f785ca6887e778feae0e332d7108ad24040af9475cd0e3e  /home/jesse/op
 - 2026-11-30T13:23:04Z CORRECTION: sha256 prefix b1cf8b20adb2 in the SECURITY NOTE hashed token+newline; same token is 8665024b0b0e without newline. API check 401 across commits 141bfe25 a33784c2 d84c6e60 7ee70754 0bda768c 5dc25d9e in both repos; phone .git-credentials token (prefix 0a4fdab065dd with newline) also 401. No history rewrite.
 - 2026-11-30T18:25:36Z BENCH-LITE v1: models=[qwen2.5:3b granite4:1b] qsha=10d304cee528fcaacc04ec82c7ebe2e5fa8123886a3d91745142120c6ec416a5 podsha=b998114370bb90c8cad0e526b2d06a44cf9860c5308bc5fa2b579a2c12f5bdd0 basis=hypothesis_pending_human_review receipts in /home/jesse/openroot/workareas/benchlite-20261130T181856Z
 CORRECTION: previous line recorded pre-merge sha 530a5ed2 as squash; actual squash_sha=a04a75fd utc=2026-11-30T19:58:55Z repo=openroot-dossier PR=7 title='FIM pathway benches'
+squash_sha=e7b81a1e utc=2026-11-30T20:04:19Z repo=openroot-dossier PR=8 title='worklog receipt'
+
+## 2026-12-03 — bench10 first valid run (cycle closed)
+- Detected prior runs invalid: route tids 0/8 in pinned pod; pipeline reads CELL_DB (default cells.pod.sqlite3). Bench had set unused $POD.
+- Fixes: CELL_DB wired in bench_v1_2.sh; b3->b2 rename in query_pipeline.py (BLAKE2b-256 honestly labeled, 10 sites, py_compile green); ledger/algo_note_20261203.md annotates chain hash_algo=blake2b-256, no history rewrite; whitepaper correction candidate #24.
+- Reachability census v1 (pre-declared): 7/8 REACHABLE-BODY, q01 UNREACHABLE-BY-DESIGN (code cell, zero question words), q09/q10 adversarial.
+- Valid live run 20261203T004139Z, pod b998114370bb90c8: route hits 5/7; q01 missed as predicted; q05/q08 reachable-missed (common-word tie, next router fix: BM25/PREFER_WEIGHTS ranking); q09 GROUNDED-IN-POD (pin was wrong — cell 097e5244ccd4 holds '>=20% ZrO2' claim; note pod asserts 20% while citing CemFil commercial ~16-17%: claim-vs-spec distinction recorded); q10 REFUSAL-OK. Zero fabrications. Scorer v5 grounds adversarial answers against routed cells, not digit-presence.
+- Energy figures flagged: RAPL 3-6x elevated (q03 15,425 J / 365.7 s) — concurrent processes suspected; joules not citable until quiet-machine rerun.
+- basis: measured. Artifacts: bench/runs/20261203T004139Z.
+- q09 repin: ABSENT_BY_READ_2026-11-29 replaced with full tid 097e5244ccd4... (cell holding '>=20% ZrO2' claim). Pin was contradicted by corpus; backup at bench10.tsv.bak.*; all 10 keys re-verified. basis: measured.
+
+## 2026-12-03T11:07:17Z — pathway chain verification closed (spaced-vs-compact drift resolved)
+- Ledger: ledger/query_pathways.jsonl — 29 records, VERIFY_RESULT=PASS (verify_pathway_chain_v2.py)
+- recompute_pathway_attest.py: RECOMPUTE_MATCH, mismatch_count=0
+- chain_head_ph: ec86a92bd5f96247c9ca7d9741f2ef6ab5402ede56a2f9488b47294161547dd2
+- attestation head ah: 464661a09e3813b4efbe2fb46e9063c838afc63ace37a4d0528661f926b58ba1 (prev_ah: 07d93d51...)
+- verify_pathway_chain_v2.py supersedes compact-only verify_pathway_chain.py (v1)
+- a15 cross-check: A15_TOTAL=29 A15_OK=29 A15_BAD=0;A15_CHAIN_HEAD_PH=ec86a92bd5f96247c9ca7d9741f2ef6ab5402ede56a2f9488b47294161547dd2;
