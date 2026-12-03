@@ -184,3 +184,27 @@ Reproduce a test, report a retrieval miss, document a failed mix, calibrate a se
 OpenRoot's documented model is GPL-3.0-only for software and CC BY-SA 4.0 for non-code material. Follow the actual [license](LICENSE), individual file headers, and applicable third-party terms. Preserve contributor attribution. This documentation update changes no license and introduces no token entitlement.
 
 *Engineering as an act of unconditional integration.*
+
+## Recent Milestones
+
+### 2026-12-03 — Cross-node verified knowledge chain
+- Query-pathway ledger verified 29/29 on two independent nodes (server + phone over Tailscale),
+  identical chain head `ec86a92b…` — zero-recompute verification with no trust in the producer.
+- Attestation chain green: `ah 464661a0…`, `RECOMPUTE_MATCH`, mismatch_count 0.
+- Canonical-form tolerance: verifiers accept both compact and spaced JSON serializations
+  (root-caused a 25/25 PH digest drift, resolved without rewriting any ledger history).
+
+### 2026-12-03 — Chain tool suite published (PR #179, `da9cb67b`)
+- Shipped six payload-free tools: FTS5/BM25 dossier builder, zero-LLM-gated llama.cpp runner,
+  hash-chained ledger sync, tolerant v2 verifier, attestation recompute, cross-node verify.
+- All 16 CI checks green (ShellCheck, CodeQL, Node CI).
+- Hygiene doctrine enforced: machine paths scrubbed to `$HOME`, SSH targets parameterized,
+  a large payload-heavy branch rejected at the gate before merge.
+
+### Capability highlights
+- Deterministic retrieval dossiers grounded in sealed evidence snippets (BM25 + path priors).
+- Hard zero-LLM gate: the runner abstains (`ABSTAIN_NO_PRUNED_EVIDENCE`) unless retrieval
+  clears the evidence threshold — no hallucinated answers from thin evidence.
+- Energy-aware receipts: RAPL-metered Joules recorded alongside every sealed cycle.
+- Federated direction: N nodes can contribute chained records without a central authority;
+  drift is detectable by verification, not trust.
