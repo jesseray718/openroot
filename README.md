@@ -186,6 +186,9 @@ OpenRoot's documented model is GPL-3.0-only for software and CC BY-SA 4.0 for no
 *Engineering as an act of unconditional integration.*
 
 ## Recent Milestones
+### 2026-12-04 — Dossier hash canonicalization converged (PR #181, `895a39d`)
+
+All six dossier-hash sites sealed to one pinned form: blake2b-256 over canonical JSON (sort_keys, compact separators, ensure_ascii=False, self-excluding). Fresh v1/v2 flood runs attest VERDICT=MATCH; pre-fix artifacts mismatch by design (epoch boundary). Basis: measured.
 
 ### 2026-12-03 — Cross-node verified knowledge chain
 - Query-pathway ledger verified 29/29 on two independent nodes (server + phone over Tailscale),
