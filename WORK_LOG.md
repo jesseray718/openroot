@@ -58,3 +58,7 @@ Title (from GitHub): chore(deps): bump actions/labeler from 5 to 7
 ## 2026-12-04 - PR #176 merged via ship_green_squash_v4 (squash `8e2c4bad6b7f77f275e6e11046f45e375e71398d`)
 
 Title (from GitHub): chore(deps): bump actions/dependency-review-action from 4 to 5
+
+## 2026-12-04 - PR #174 merged via ship_green_squash_v4 (squash `f70acddc19c2011f1de39dbac2d0869fd30d3be9`)
+
+Title (from GitHub): chore(deps): bump ossf/scorecard-action from 2.4.0 to 2.6.0
