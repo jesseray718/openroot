@@ -36,3 +36,4 @@ conductor_v1.sh:79 (seal hashes canonical content, not raw bytes), recompute_pat
 Live proof in dossier clone: v2 33ee4528... VERDICT=MATCH; v1 flood-20261204T123144Z VERDICT=MATCH.
 Epoch boundary: pre-fix artifacts mismatch by design.
 - PR #181 squash-merged: ae820b1 — dossier hash canon converged in openroot
+- PR #182 squash-merged: 1ff472c — docs: add dossier hash canon convergence milestone (PR #181)
