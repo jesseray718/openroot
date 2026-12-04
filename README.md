@@ -20,6 +20,27 @@
 
 OpenRoot exists to build **AeroCement Commons**: an open fabrication platform that turns shelter, water, cooling, energy conversion, and manufacture into local operations on local minerals, plus a permanent, verifiable registry of the open designs that run on it. Everything else in this repository, including the knowledge pods, retrieval, sealed ledgers, receipts, tidbits, sync mesh, and energy accounting, is infrastructure that serves that goal. None of it is the goal.
 
+## What This Is
+
+OpenRoot is an offline-first system for making knowledge **measurable, verifiable, and reusable without recomputation**. Knowledge is decomposed into sealed "tidbits" — small units (a fact, a procedure, a parameter, a piece of code, a correction) with deterministic IDs (`t:<blake3_hex>`), stored in per-file SQLite cells carrying BLAKE3/SHA-256 hashes, mtime, and metadata, and indexed by a full-word FTS5 index so retrieval happens in milliseconds with no AI in the loop.
+
+Everything answers to one rule: **a claim is either measured or it is a design claim.** Measured results carry receipts — timestamps, hashes, and energy figures — that another node can independently verify. Design claims are labeled as such until proven.
+
+## What It Can Do Today (measured, basis=receipts)
+
+- **Millisecond retrieval over ~67 pods**: flood queries BM25-rank unique cells across the pod corpus and assemble an evidence dossier in seconds (`bin/flood_harvest_v1.sh`, `bin/fts5_bm25_dossier_v2.py`).
+- **Sealed pathway chains**: every retrieve-generate-critique-revise cycle is hash-chained into a JSONL ledger; a verifier replays the chain and attests RECOMPUTE_MATCH with zero mismatches (`bin/verify_pathway_chain_v2.py`, `bin/recompute_pathway_attest.py`).
+- **Cross-node verification**: two nodes over Tailscale reached 29/29 verified chain entries (chain head `ec86a92b...`, 2026-12-03). A phone (a15) has verified a sealed dossier from a server with zero recompute and no generator contact.
+- **One pinned hash rule everywhere**: all six dossier-hash sites converge on blake2b-256 over canonical JSON (PR #181, 2026-12-04). Pre-fix artifacts mismatch by design — a documented epoch boundary.
+- **Energy-accounted work**: RAPL counters measure real Joules per pipeline step and are sealed into the receipt; OpenTimestamps anchors records to Bitcoin for externally verifiable proof.
+- **Governance in-band**: every merge, push, and recovery leaves a receipt in WORK_LOG.md; a green-checks-then-squash-merge toolchain now runs the release process itself (PR #183).
+
+## The Vision
+
+The end state is a **worldwide cooperative workflow where everyone builds one thing together**: an immutable, distributed registry of proven knowledge anchored to physical open hardware — shelter, heat, water, and compute as local operations on local minerals. Sealed pathways mean the work anyone verifies anywhere is trusted everywhere, so no participant ever recomputes what another has already proven. Energy-accounted receipts make the cost of knowledge honest. And the same sealed-packet primitive that crosses a laptop-to-phone link today is designed to cross a mesh network tomorrow, reaching nodes with no cloud, no internet, and no model — only proof.
+
+We are not there yet. What exists today is the substrate: sealed tidbits, verified chains, cross-node receipts, and the toolchain that ships them. Each capability above is a banked step toward the whole.
+
 [Read the whitepaper (v0.1 draft)](docs/AEROCEMENT_COMMONS.md) · [AeroCement material research](https://github.com/jesseray718/aerocement) · [Ledger and receipts](https://github.com/jesseray718/openroot-dossier)
 
 ### Two systems, one purpose
@@ -186,6 +207,8 @@ OpenRoot's documented model is GPL-3.0-only for software and CC BY-SA 4.0 for no
 *Engineering as an act of unconditional integration.*
 
 ## Recent Milestones
+
+### 2026-12-04 — Ship tooling captured in git (PR #183, `568df0f`)
 ### 2026-12-04 — Dossier hash canonicalization converged (PR #181, `895a39d`)
 
 All six dossier-hash sites sealed to one pinned form: blake2b-256 over canonical JSON (sort_keys, compact separators, ensure_ascii=False, self-excluding). Fresh v1/v2 flood runs attest VERDICT=MATCH; pre-fix artifacts mismatch by design (epoch boundary). Basis: measured.
