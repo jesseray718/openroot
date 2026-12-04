@@ -66,3 +66,7 @@ Title (from GitHub): chore(deps): bump ossf/scorecard-action from 2.4.0 to 2.6.0
 ## 2026-12-04 - PR #175 merged via ship_green_squash_v4 (squash `9bcde6625f1c2aa309aa07f72e71a69328a089b2`)
 
 Title (from GitHub): chore(deps): bump actions/checkout from 4 to 7
+
+## 2026-12-04 - PR #186 merged via ship_green_squash_v4 (squash `61ce99ec39b014c03495130724bfd7710a474a81`)
+
+Title (from GitHub): fix: drop orphan gitlinks (Scorecard checkout failure)
