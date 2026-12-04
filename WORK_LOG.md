@@ -43,3 +43,10 @@ Epoch boundary: pre-fix artifacts mismatch by design.
 Added bin/milestone_stage_v1.sh and bin/ship_green_squash_v1.sh (MODE=dry/live gated)
 to the public repo. Proven live earlier today: PR #182, squash 1ff472c.
 Ends the day fully receipted: canon fix #181 (ae820b1), milestone #182 (1ff472c), tools #183.
+
+## 2026-12-04 — ship-tooling milestone + What-This-Is/capabilities/vision shipped (PR #185, `a6a94e2170198307501c0a018232c82cc0b55798`)
+
+README now explains what OpenRoot is, what it can do today (all basis=measured),
+and the vision, immediately after the AeroCement Commons goal paragraph.
+Includes the 2026-12-04 ship-tooling milestone (PR #183, 568df0f).
+PR #184 closed as superseded (same milestone, README-only).
