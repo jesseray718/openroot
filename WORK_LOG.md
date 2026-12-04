@@ -50,3 +50,7 @@ README now explains what OpenRoot is, what it can do today (all basis=measured),
 and the vision, immediately after the AeroCement Commons goal paragraph.
 Includes the 2026-12-04 ship-tooling milestone (PR #183, 568df0f).
 PR #184 closed as superseded (same milestone, README-only).
+
+## 2026-12-04 - PR #177 merged via ship_green_squash_v4 (squash `aeaf950f908b7991f8dec858348d6ab33f915ba2`)
+
+Title (from GitHub): chore(deps): bump actions/labeler from 5 to 7
