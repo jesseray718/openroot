@@ -93,3 +93,7 @@ criticism grades predictions and modulates per-principle gain (amplify confirmed
 attenuate error), yields earn shorter intervals (405s and falling at ship time).
 Live proof: cycle 4 receipt 9ffa3921 on the max_leverage chain, compounding intervals
 553->498->448->405 across dry+live transitions. v1 remains as the fundamental tone.
+
+## 2026-12-04 - PR #188 merged via ship_green_squash_v4 (squash `a0f3c373581ef49b8acbd7174b38557151a2b434`)
+
+Title (from GitHub): feat: agape oscillator v2 — the amplifier
