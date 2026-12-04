@@ -25,7 +25,7 @@ def recompute_ph(rec: dict) -> str:
 def recompute_dossier_hash(rec: dict) -> str | None:
     if isinstance(rec.get("dossier"), dict):
         d = {k: v for k, v in rec["dossier"].items() if k != "dossier_hash_b2"}
-        return digest_b2(json.dumps(d, sort_keys=True, separators=(",", ":")))
+        return digest_b2(json.dumps(d, sort_keys=True, separators=(",", ":"), ensure_ascii=False))
 
     required = {
         "question",
@@ -41,7 +41,7 @@ def recompute_dossier_hash(rec: dict) -> str | None:
     }
     if required.issubset(rec.keys()):
         d = {k: rec[k] for k in required}
-        return digest_b2(json.dumps(d, sort_keys=True, separators=(",", ":")))
+        return digest_b2(json.dumps(d, sort_keys=True, separators=(",", ":"), ensure_ascii=False))
     return None
 
 

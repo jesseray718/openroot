@@ -26,3 +26,12 @@ Aligned with core v1.1.0-live-mesh-20261111
 - 2026-11-30T04:11:54Z CLOSED OPEN:952a6b6cee7d — tid resolved to github-docs copilot cookbook file; 1 canonical + 5 mirrors, zero drift, probe basis measured. Receipt: receipts/stage0/registry_952a6b6cee7d_20261130T041154Z.json
 - 2026-11-30 Closed seal-material-boundary defect in tidbit schema before any sealed record shipped; round-trip gate t:f32fc77b… passes via lib/openroot_tidbit package.
 - 2026-11-30T05:21:50Z RECEIPT TIP: registry_952a6b6cee7d_20261130T041154Z.json sha256=f992222dcde064a9133602126182660d224b8e299bfc5eef19bf9dfd88c5afdd (receipt tracked in openroot-dossier main @530a5ed2; payload data outside git per doctrine)
+
+## 2026-12-04 — dossier hash canonicalization converged (ported to openroot from openroot-dossier 10980f9c)
+
+All six dossier-hash sites on ONE pinned rule:
+blake2b-256(json.dumps(dossier minus dossier_hash_b2, sort_keys=True, separators=(",",":"), ensure_ascii=False)).
+Sites: fts5_bm25_dossier{,_v2}.py:107, flood_harvest_v2.py:182, flood_harvest_v1.sh:144 (backport),
+conductor_v1.sh:79 (seal hashes canonical content, not raw bytes), recompute_pathway_attest.py:29.
+Live proof in dossier clone: v2 33ee4528... VERDICT=MATCH; v1 flood-20261204T123144Z VERDICT=MATCH.
+Epoch boundary: pre-fix artifacts mismatch by design.

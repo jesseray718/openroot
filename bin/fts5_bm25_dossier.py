@@ -8,8 +8,8 @@ STOPWORDS = {
     "by", "from", "into", "that", "this", "it", "as", "at", "be", "can"
 }
 PREFER_WEIGHTS = [
-    ("$HOME/openroot/bin/", 1.5),
-    ("$HOME/openroot/", 1.3),
+    ("/home/jesse/openroot/bin/", 1.5),
+    ("/home/jesse/openroot/", 1.3),
     ("cheatsheets", 1.25),
     ("knowledge.pod.sqlite3", 1.2),
 ]
@@ -104,7 +104,7 @@ def build_pruned_dossier(question: str, roots: list[Path], max_items: int = 8, m
         pruned.append({"rank": len(pruned) + 1, "score": item["score"], "bm25_raw": item["bm25_raw"], "pod": item["pod"], "table": item["table"], "tid": item["tid"], "matched_term": item["term"], "snippet_hash_b2": digest_b2(snip), "snippet": snip})
         used += len(snip)
     dossier = {"question": question, "terms": terms, "fts5_pods_scanned": len(pods), "raw_hits": len(all_hits), "dedup_candidates": len(dedup), "pruned_count": len(pruned), "pruned_chars": used, "max_total_chars": max_total_chars, "elapsed_ms": round((time.time() - t0) * 1000.0, 2), "evidence": pruned}
-    canonical_payload = json.dumps({k: v for k, v in dossier.items() if k != "dossier_hash_b2"}, sort_keys=True, separators=(",", ":"))
+    canonical_payload = json.dumps({k: v for k, v in dossier.items() if k != "dossier_hash_b2"}, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
     dossier["dossier_hash_b2"] = digest_b2(canonical_payload)
     return dossier
 
