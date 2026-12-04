@@ -35,3 +35,4 @@ Sites: fts5_bm25_dossier{,_v2}.py:107, flood_harvest_v2.py:182, flood_harvest_v1
 conductor_v1.sh:79 (seal hashes canonical content, not raw bytes), recompute_pathway_attest.py:29.
 Live proof in dossier clone: v2 33ee4528... VERDICT=MATCH; v1 flood-20261204T123144Z VERDICT=MATCH.
 Epoch boundary: pre-fix artifacts mismatch by design.
+- PR #181 squash-merged: ae820b1 — dossier hash canon converged in openroot
