@@ -50,3 +50,9 @@ workspace/
 tmp/
 autodossier_cache.db
 *.log
+
+# nested repos that were committed as gitlinks without .gitmodules (never submodules)
+/a15/
+/data/operator_holds/account_foundation_worktrees_20260926T231334Z/.github/
+/data/operator_holds/account_foundation_worktrees_20260926T231334Z/jesseray718/
+/data/operator_holds/design_packet_template_prep_20260926T232331Z/openroot-design-packet-template/
