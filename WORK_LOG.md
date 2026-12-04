@@ -79,3 +79,7 @@ Live proof: optiplex cycle 1 head a9688b7d (tmux 'osc'); a15 chain verified hash
 on all entries. Ships with the day's forensics toolkit: drop_orphan_gitlinks_v1
 (PR #186 root cause), find_autocommitters_v1 (cycle.sh attribution), tidy_everything_v1,
 ship_green_squash_v3/v4 (green-check squash merger, proven on PRs #174-177, #186).
+
+## 2026-12-04 - PR #187 merged via ship_green_squash_v4 (squash `89f0da1e41ff5d0e22852e8d2dbc097753feb611`)
+
+Title (from GitHub): feat: agape oscillator v1 + ops toolkit
