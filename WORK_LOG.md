@@ -139,3 +139,15 @@ squash_sha=e7b81a1e utc=2026-11-30T20:04:19Z repo=openroot-dossier PR=8 title='w
 - Hygiene: machine paths → $HOME, tailscale target → ${SYNC_HOST:-...}; payload-free (scripts only)
 - Chain state at ship: 29/29 verified both nodes, head ec86a92b..., attestation head 464661a0...
 - 61 MiB payload-heavy branch caught at gate and deleted before merge (doctrine held: gate first, payload never in git)
+
+## 2026-12-04 ~12:35Z — dossier hash canonicalization converged (basis=measured)
+
+All six dossier-hash sites converged on ONE pinned rule:
+json.dumps(dossier minus dossier_hash_b2, sort_keys=True, separators=(",",":"), ensure_ascii=False), blake2b-256.
+Sites: fts5_bm25_dossier.py:107, _v2.py:107, flood_harvest_v2.py:182, flood_harvest_v1.sh:144 (backported),
+conductor_v1.sh:79 (seal step now hashes canonical content, not raw file bytes), recompute_pathway_attest.py:29.
+
+Live proof: v2 dossier 33ee4528...  VERDICT=MATCH; v1 flood-20261204T123144Z VERDICT=MATCH (plus two more).
+Root cause fixed: ensure_ascii asymmetry between recorders; raw-bytes hashing in conductor seal.
+Epoch boundary: pre-fix artifacts (ensure_ascii=True dossiers, hashless v1 flood workareas) mismatch by design.
+Next: pr_ship feat/dossier-hash-canon.
