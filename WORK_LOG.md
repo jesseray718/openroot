@@ -83,3 +83,13 @@ ship_green_squash_v3/v4 (green-check squash merger, proven on PRs #174-177, #186
 ## 2026-12-04 - PR #187 merged via ship_green_squash_v4 (squash `89f0da1e41ff5d0e22852e8d2dbc097753feb611`)
 
 Title (from GitHub): feat: agape oscillator v1 + ops toolkit
+
+## 2026-12-04 — agape oscillator v2 amplifier live (basis=measured)
+
+v2 feeds every cycle's yield, observation, and criticism back into persistent
+resonance state (state/oscillator/resonance.json): 12 harmonic overtones rotate
+one per cycle, depth stacks every 12 rotations (act->delta->trend->predict->critique->correct),
+criticism grades predictions and modulates per-principle gain (amplify confirmed,
+attenuate error), yields earn shorter intervals (405s and falling at ship time).
+Live proof: cycle 4 receipt 9ffa3921 on the max_leverage chain, compounding intervals
+553->498->448->405 across dry+live transitions. v1 remains as the fundamental tone.
