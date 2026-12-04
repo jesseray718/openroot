@@ -54,3 +54,7 @@ PR #184 closed as superseded (same milestone, README-only).
 ## 2026-12-04 - PR #177 merged via ship_green_squash_v4 (squash `aeaf950f908b7991f8dec858348d6ab33f915ba2`)
 
 Title (from GitHub): chore(deps): bump actions/labeler from 5 to 7
+
+## 2026-12-04 - PR #176 merged via ship_green_squash_v4 (squash `8e2c4bad6b7f77f275e6e11046f45e375e71398d`)
+
+Title (from GitHub): chore(deps): bump actions/dependency-review-action from 4 to 5
