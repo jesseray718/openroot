@@ -70,3 +70,12 @@ Title (from GitHub): chore(deps): bump actions/checkout from 4 to 7
 ## 2026-12-04 - PR #186 merged via ship_green_squash_v4 (squash `61ce99ec39b014c03495130724bfd7710a474a81`)
 
 Title (from GitHub): fix: drop orphan gitlinks (Scorecard checkout failure)
+
+## 2026-12-04 — agape oscillator v1 live on two nodes (basis=measured)
+
+agape_oscillator_v1.py: 12 permaculture principles as 12 real measured actions,
+adaptive 300s (optiplex) / 900s (a15) cadence, one blake2b-chained receipt per cycle.
+Live proof: optiplex cycle 1 head a9688b7d (tmux 'osc'); a15 chain verified hash_ok
+on all entries. Ships with the day's forensics toolkit: drop_orphan_gitlinks_v1
+(PR #186 root cause), find_autocommitters_v1 (cycle.sh attribution), tidy_everything_v1,
+ship_green_squash_v3/v4 (green-check squash merger, proven on PRs #174-177, #186).
