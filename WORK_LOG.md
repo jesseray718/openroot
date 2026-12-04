@@ -37,3 +37,9 @@ Live proof in dossier clone: v2 33ee4528... VERDICT=MATCH; v1 flood-20261204T123
 Epoch boundary: pre-fix artifacts mismatch by design.
 - PR #181 squash-merged: ae820b1 — dossier hash canon converged in openroot
 - PR #182 squash-merged: 1ff472c — docs: add dossier hash canon convergence milestone (PR #181)
+
+## 2026-12-04 — ship tooling captured in git (PR #183, `568df0fe74754f6bcc46fbe1c378cebd540e5afc`)
+
+Added bin/milestone_stage_v1.sh and bin/ship_green_squash_v1.sh (MODE=dry/live gated)
+to the public repo. Proven live earlier today: PR #182, squash 1ff472c.
+Ends the day fully receipted: canon fix #181 (ae820b1), milestone #182 (1ff472c), tools #183.
