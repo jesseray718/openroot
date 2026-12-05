@@ -109,3 +109,7 @@ verification must hash the tar stream itself; cross-device comparisons need
 LC_ALL=C sort.
 
 receipt: PR 190 squash SHA bbb970c9d2e5a9ccf08d16157617e66afb4e8aa1 — a15 storage tools
+
+## 2026-12-05 - PR #189 merged via ship_green_squash_v4 (squash `15934ab098bac929ad6473de5428f52a59e8229c`)
+
+Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
