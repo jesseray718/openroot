@@ -108,4 +108,4 @@ rsync stalls on bulk over the tailnet (tar-over-ssh streams fine); directory
 verification must hash the tar stream itself; cross-device comparisons need
 LC_ALL=C sort.
 
-receipt: PR 190 squash SHA <SHA> — a15 storage tools
+receipt: PR 190 squash SHA bbb970c9d2e5a9ccf08d16157617e66afb4e8aa1 — a15 storage tools
