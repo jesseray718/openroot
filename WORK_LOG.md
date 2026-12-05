@@ -97,3 +97,13 @@ Live proof: cycle 4 receipt 9ffa3921 on the max_leverage chain, compounding inte
 ## 2026-12-04 - PR #188 merged via ship_green_squash_v4 (squash `a0f3c373581ef49b8acbd7174b38557151a2b434`)
 
 Title (from GitHub): feat: agape oscillator v2 — the amplifier
+
+## 2026-12-05 — a15 three-tier storage reclaim (basis=measured)
+
+Phone 96% -> 92% (2.0G -> 3.7G free) via dry/live-gated tiers: home sweep
+(13 zero-byte fragments quarantined, 3 stale tree dumps atticked), workareas
+sweep (23 pre-Dec-1 dirs quarantined), bigblob offload to optiplex3060
+(1.6GB, sha256-verified both ends before deletion). Lessons in v2 tooling:
+rsync stalls on bulk over the tailnet (tar-over-ssh streams fine); directory
+verification must hash the tar stream itself; cross-device comparisons need
+LC_ALL=C sort.
