@@ -107,3 +107,5 @@ sweep (23 pre-Dec-1 dirs quarantined), bigblob offload to optiplex3060
 rsync stalls on bulk over the tailnet (tar-over-ssh streams fine); directory
 verification must hash the tar stream itself; cross-device comparisons need
 LC_ALL=C sort.
+
+receipt: PR 190 squash SHA <SHA> — a15 storage tools
