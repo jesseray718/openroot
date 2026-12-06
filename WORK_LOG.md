@@ -140,3 +140,7 @@ Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 \( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
 [test] protection smoke 2026-12-06T08:14:11Z
 2026-12-06T08:11Z main protection enabled; required checks: tests,secrets,chains; admin bypass retained for receipt pushes; basis=#191 merged red. smoke test push f6d0caf OK (bypass reported).
+
+## 2026-12-06 repo hygiene
+- PR #195 (6e3020a): untracked consolidation-backups/ (727 files) and gh_audit_20260919_101948/ (2 files); local copy kept at ~/openroot/offloads/cleanup-20261206/ (727/727 file count, 26 packs); 3 root scripts moved to attic/root_scripts/.
+- PR #196 (833dfe8): removed 8 parse-broken scripts from bin/ (byte-identical copies in attic/legacy_bin_20261206/, checked with cmp); removed continue-on-error from shellcheck.yml; PR ShellCheck passed.
