@@ -114,3 +114,27 @@ receipt: PR 190 squash SHA bbb970c9d2e5a9ccf08d16157617e66afb4e8aa1 — a15 stor
 
 Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 [2026-12-06] RELEASE v2026.12.06-popw: QR bootstrap v1, offline manual v1, whitepaper Part IX shipped. Path: #191 red merge restored via #193 (green, a75dbaec); chains checker scoped to 5 verifiable chains; CodeQL alerts triaged (no secrets; vendor-attic debt filed); sovereign relaunched dual-node. basis=measured.
+
+--- Stray WORK_LOG imported 2026-12-06T07:09:12Z ---
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+\( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
