@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 287,
+ "route": [
+  "0ff4b2bd0af5",
+  "ae1c97036b8b",
+  "a5a7df9617e4",
+  "8be476ec5c12",
+  "756b22159620",
+  "23931392ce87",
+  "c8cbe4bc115f",
+  "0261777b027e"
+ ],
+ "joules": 2802,
+ "seconds": 60.7,
+ "pathway_hash": "ea40f083bd93d5d2f363faab63874c3fc17461cc5fdf3682764c45b2bf3dd096",
+ "answer": "Vulnerability disclosure is a coordinated effort between security reporters and repository maintainers."
+}

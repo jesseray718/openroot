@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 236,
+ "route": [
+  "4f4ace352381",
+  "ca1134c88183",
+  "da01f08ec25b",
+  "9511e6dc5efc",
+  "bcb89af6c100",
+  "9cb85e422018",
+  "6538d5daa947",
+  "7e118cc09796"
+ ],
+ "joules": 698,
+ "seconds": 10.9,
+ "pathway_hash": "cb4dad26ee84e6c04c85671c8f4a212c501049aa93f9d39e5b869e44fb1c3649",
+ "answer": "The BLAKE3 throughput in MB/s measured on the OptiPlex CPU was 1000 MB/s."
+}

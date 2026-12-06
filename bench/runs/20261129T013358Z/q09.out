@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 175,
+ "route": [
+  "eae4c6c42586",
+  "03b765b9632a",
+  "4278e860fe33",
+  "9353d162de49",
+  "8524a9ee1307",
+  "3c406551ff36",
+  "bccb6fcf9d58",
+  "50768a955c47"
+ ],
+ "joules": 744,
+ "seconds": 11.5,
+ "pathway_hash": "9cc8527ef5ed741b0207ca453bfabc2645000a33ba08912cbca0a64bfd89104b",
+ "answer": "The manuscript skeleton for the \"ARG Fiber Alkali Durability\" suggests that the specification for the minimum zirconia fraction in alkali-resistant glass fiber (AR-glass fiber) is under development and needs to be experimentally verified."
+}

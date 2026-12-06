@@ -1,0 +1,6 @@
+pod=/home/jesse/openroot/bench/state/cheatsheets-20261128-045116.pod.sqlite3
+WARN pod not found
+questions=/home/jesse/openroot/bench/questions/bench10.tsv
+model=qwen2.5:3b mode=dry
+resolver=query_pipeline.py
+utc=2026-11-29T00:00:24Z

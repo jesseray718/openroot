@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 326,
+ "route": [
+  "e3c7fe20bd6c",
+  "0428bb83c5c1",
+  "deea1db7c7e9",
+  "2dc60b09e944",
+  "6cdd73e97ced",
+  "cb0301ff69ba",
+  "ec4e4029febd",
+  "94308e19ed83"
+ ],
+ "joules": 5979,
+ "seconds": 134.0,
+ "pathway_hash": "1ac770f08551f45f6b18c282b8acc98200b3a68d852f0bbcebb568d44482eccd",
+ "answer": "When a bash file fails `bash -n`, the gate_closer_v1.sh script repairs it, including backing up and performing post-write verification. It also uncovers and removes syntax warnings."
+}

@@ -1,0 +1,22 @@
+{
+  "blake3": "1d6e622d2362d10061af361e3de2f1d5249ecd054af59413270caf19a12c2fb7",
+  "bytes": 5170,
+  "canonical": "/home/jesse/openroot/pods/cells.pod.sqlite3",
+  "entry": "OPEN:952a6b6cee7d",
+  "mirror_drift": "none \u2014 all fields byte-identical",
+  "mirrors": [
+    "/home/jesse/openroot-labs/production-integration-fz0bczud/cells.production.before.sqlite3",
+    "/home/jesse/openroot-labs/learn-guard-candidate-0po4dz56/cells.candidate.sqlite3",
+    "/home/jesse/openroot-labs/learn-guard-candidate-0po4dz56/cells.before.sqlite3",
+    "/home/jesse/openroot-preservation/cells-restore-j2w6krlo/cells.restored.sqlite3",
+    "/home/jesse/openroot-preservation/cells-restore-j2w6krlo/cells.backup.sqlite3"
+  ],
+  "mtime_epoch": 1794997170,
+  "parent_tid": "3ef85118e27b84e47d3933471786b31c87553497fb48ceb43ea786145ffd410d",
+  "payload_ref": "/home/jesse/pods/github-docs-src/content/copilot/tutorials/copilot-cookbook/analyze-security/secure-your-repository.md",
+  "probe_basis": "measured",
+  "sha256": "6a334b3d307e109d315b71f9eaf70972046dce8e750df32ef9927b29fd758bba",
+  "status": "CLOSED",
+  "tid": "952a6b6cee7dddc2925f603eaf60faf721a6647857032d5ab46b27bebb9145d7",
+  "timestamp_utc": "2026-11-30T04:11:54Z"
+}

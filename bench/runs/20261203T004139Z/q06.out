@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 406,
+ "route": [
+  "0e4657d7da81",
+  "03755e82b755",
+  "dae77ed356e4",
+  "9fa706618846",
+  "19fd93e58aaa",
+  "a478923f0e96",
+  "786f1c73b6a2",
+  "d9856075af04"
+ ],
+ "joules": 10495,
+ "seconds": 246.0,
+ "pathway_hash": "03ec29241ecd134b91804daf91121d9bae85e655b9dd85f62ffe1aa6d9251ec7",
+ "answer": "The coder-stack pod organizes knowledge into several subdirectories:\n\n- **mesh** lives under the `mesh` subdirectory.\n- **esp32** lives under the `ideas` subdirectory.\n\nSo, in summary, the mesh resources live in `~/pods/coder_stack/linux/mesh`, and the esp32 resources live in `~/pods/coder_stack/ideas`."
+}

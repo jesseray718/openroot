@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 435,
+ "route": [
+  "41387d7b7921",
+  "3442c3bb634e",
+  "ea7dad2a5f1c",
+  "4d0824fedb12",
+  "97d314b7f9b3",
+  "756e9f259d53",
+  "0758c648812a",
+  "8017239fde65"
+ ],
+ "joules": 12715,
+ "seconds": 299.6,
+ "pathway_hash": "5c8c128ca42c7bcf3da1c29fc5c286b9424e05af8d78f776dd1cf57f0038f9c1",
+ "answer": "The generalized pod builder seals cells using an FTS5 schema with a hash-based cell discipline. Specifically, cells are sealed using a BLAKE3 (or BLAKE2b) cryptographic hash, which is concatenated with a base36-encoded cell identifier, byte-level cell content, and the file modification time (mtime). The resulting hash is stored in the FTS5 index. This method ensures that each cell is uniquely identified and can be verified through its hash and other metadata."
+}

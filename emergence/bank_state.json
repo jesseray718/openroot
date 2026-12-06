@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e01",
+    "gen": 2,
+    "fitness": 0.65,
+    "theme": "cohesion",
+    "q": "Which two components of this system, composed together, produce a capability NEITHER has alone? Cite both by artifact path and name the emergent capability precisely. [constrain: Forbid naming the same pair as any prior generation; find a new pair.]",
+    "last_mutation": "constrain"
+  },
+  {
+    "id": "e02",
+    "gen": 1,
+    "fitness": 0.65,
+    "theme": "unpredicted_value",
+    "q": "Name one thing the system did this week that was never designed, planned, or specified \u2014 and trace the causal chain of parts that made it possible."
+  },
+  {
+    "id": "e03",
+    "gen": 1,
+    "fitness": 0.65,
+    "theme": "fractal_branching",
+    "q": "Where does the same structural pattern repeat at two different scales in this system (hash-seal\u2192chain, chain\u2192ledger, ledger\u2192anchored tip)? Identify one repetition NOT yet exploited."
+  },
+  {
+    "id": "e04",
+    "gen": 1,
+    "fitness": 1.0,
+    "theme": "map_edges",
+    "q": "Which two sealed tidbits COULD compose but currently have no S/A/D edge between them? Propose the edge (Source meets Destination) and predict what new outcome it unlocks."
+  },
+  {
+    "id": "e05",
+    "gen": 2,
+    "fitness": 0.65,
+    "theme": "statistics_of_emergence",
+    "q": "Given linked_nodes/total_nodes and longest_chain from the S/A/D graph: is this system's composition still accelerating, linear, or saturating? Defend with two measured numbers. [GROUND: Require the answer to cite a file path that exists NOW; verify-or-die.]"
+  }
+]

@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 314,
+ "route": [
+  "45e29e761b2d",
+  "7107cdab82f3",
+  "d8ef19374bc0",
+  "c42bb5140bbf",
+  "dae77ed356e4",
+  "61807a8771c6",
+  "85d52bb2812c",
+  "6bbe1eab696b"
+ ],
+ "joules": 12880,
+ "seconds": 304.4,
+ "pathway_hash": "418be6511ebffcf927927a5297300f9271ede05857da0e51cca5f96b15e9b067",
+ "answer": "In the Python standard library, a SHA-256 content hash can be computed using the `hashlib` module. Specifically, the `hashlib.sha256()` function is used to generate a SHA-256 hash of a file's content. This is typically done by reading the file's content and passing it to `hashlib.sha256().update()` method. The resulting hash object can then be converted to a hexadecimal string using the `hexdigest()` method."
+}

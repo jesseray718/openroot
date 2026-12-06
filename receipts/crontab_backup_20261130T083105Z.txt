@@ -1,0 +1,2 @@
+0 8 * * * cd /home/jesse/openroot && bash run_ai_hybrid_loop_v1.sh >> outbox/ai_hybrid_loop/cron.log 2>&1
+7 * * * * cd /home/jesse/openroot && bash sessions/popw_rapl_ots.sh >> logs/popw_cron.log 2>&1
