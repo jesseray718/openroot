@@ -71,3 +71,5 @@ dist_artifacts_DO_NOT_UPLOAD/
 dist_upload_old_DO_NOT_UPLOAD/
 oscillator/
 receipts/stage0/stage0_*.json
+/consolidation-backups/
+/gh_audit_20260919_101948/
