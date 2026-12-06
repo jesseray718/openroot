@@ -156,22 +156,35 @@ PRINCIPLES_12: List[Tuple[str, str, Any]] = [
     ("P12", "Creatively Use and Respond to Change", a_change),
 ]
 
-def verify_chain(led: Path) -> Tuple[int, str, List[str]]:
+def verify_chain(led: Path) -> Tuple[int, str, List[str], str, int]:
     head, count, errs = "0" * 64, 0, []
+    last_hash, total = "0" * 64, 0
+    broken = False
     if not led.exists():
-        return 0, head, errs
+        return 0, head, errs, last_hash, 0
     for i, ln in enumerate(l for l in led.read_text().splitlines() if l.strip()):
+        total += 1
         try:
             rec = json.loads(ln)
-            if rec.get("prev_proof_hash", "") != head:
-                errs.append(f"line {i+1}: prev mismatch"); break
-            core = {k: v for k, v in rec.items() if k != "proof_hash"}
-            if sha256_json(core) != rec.get("proof_hash", ""):
-                errs.append(f"line {i+1}: proof mismatch"); break
-            head, count = rec["proof_hash"], count + 1
+            ph = rec.get("proof_hash", "")
+            if not broken:
+                if rec.get("prev_proof_hash", "") != head:
+                    errs.append(f"line {i+1}: prev mismatch")
+                    broken = True
+                else:
+                    core = {k: v for k, v in rec.items() if k != "proof_hash"}
+                    if sha256_json(core) != ph:
+                        errs.append(f"line {i+1}: proof mismatch")
+                        broken = True
+                    else:
+                        head, count = ph, count + 1
+            if ph:
+                last_hash = ph
         except Exception as e:
-            errs.append(f"line {i+1}: {e}"); break
-    return count, head, errs
+            if not broken:
+                errs.append(f"line {i+1}: {e}")
+                broken = True
+    return count, head, errs, last_hash, total
 
 def main() -> int:
     ap = argparse.ArgumentParser()
@@ -187,16 +200,17 @@ def main() -> int:
     done = 0
     try:
         while limit == 0 or done < limit:
-            base, head, errs = verify_chain(led)
-            pid, pname, fn = PRINCIPLES_12[base % 12]
+            base, _verified_head, errs, tip_hash, total_recs = verify_chain(led)
+            next_cycle = total_recs + 1
+            pid, pname, fn = PRINCIPLES_12[(next_cycle - 1) % 12]
             t0 = time.perf_counter()
             act = fn(home, state)
             elapsed_ms = round((time.perf_counter() - t0) * 1000, 1)
             entry = {
-                "ts": utc_now(), "cycle": base + 1, "principle_id": pid, "principle_name": pname,
+                "ts": utc_now(), "cycle": next_cycle, "principle_id": pid, "principle_name": pname,
                 "action_ok": True, "action_detail": act.get("detail", ""), "action_extras": {k: v for k, v in act.items() if k != "detail"},
                 "action_ms": elapsed_ms, "chain_intact": not errs, "proven_before": base,
-                "disk_used": shutil.disk_usage(home).used, "prev_proof_hash": head,
+                "disk_used": shutil.disk_usage(home).used, "prev_proof_hash": tip_hash,
             }
             entry["proof_hash"] = sha256_json(entry)
             with led.open("a", encoding="utf-8") as fh:
