@@ -139,3 +139,4 @@ Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 \( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
 \( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
 [test] protection smoke 2026-12-06T08:14:11Z
+2026-12-06T08:11Z main protection enabled; required checks: tests,secrets,chains; admin bypass retained for receipt pushes; basis=#191 merged red. smoke test push f6d0caf OK (bypass reported).
