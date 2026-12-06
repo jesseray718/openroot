@@ -207,6 +207,8 @@ OpenRoot's documented model is GPL-3.0-only for software and CC BY-SA 4.0 for no
 *Engineering as an act of unconditional integration.*
 
 ## Recent Milestones
+### 2026-12-06
+- PoPW release v2026.12.06-popw: QR bootstrap v1, offline manual v1, whitepaper Part IX (Joules a Joule). 5 verifiable chains; 412+ OTS tips; dual-node oscillators live. basis=measured.
 
 ### 2026-12-04 — Ship tooling captured in git (PR #183, `568df0f`)
 ### 2026-12-04 — Dossier hash canonicalization converged (PR #181, `895a39d`)
