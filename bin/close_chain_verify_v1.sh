@@ -11,7 +11,7 @@ TS=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 LOG=WORK_LOG.md
 
 echo "== STEP 1: cross-verify ledger on a15 (read-only) =="
-A15_OUT=$(ssh ${SYNC_HOST:-jesse@example-host} \
+A15_OUT=$(ssh jesse@100.122.169.43 \
   "python3 - <<'PYEOF'
 import hashlib, json
 from pathlib import Path

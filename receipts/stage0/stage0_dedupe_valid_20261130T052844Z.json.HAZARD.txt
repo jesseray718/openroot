@@ -1,0 +1,1 @@
+HAZARD 2026-11-30T12:54:23Z: canonical_map aliases 2820 empty files onto optiplex:.env (0 bytes). Do not feed this map to any tool that moves, links, or replaces files. Use stage0_canonical_filtered_* instead.

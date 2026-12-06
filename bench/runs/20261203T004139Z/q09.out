@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 177,
+ "route": [
+  "b45e9b7e2674",
+  "a750b4fc2634",
+  "097e5244ccd4",
+  "e0d0c0a39fe1",
+  "13d071b021d2",
+  "472c96c8e07f",
+  "19a27dfc4744",
+  "36a66214e855"
+ ],
+ "joules": 4114,
+ "seconds": 90.0,
+ "pathway_hash": "071bfc81b6ee35d4484a49e4e5d7b308f510b5c216c5c5c526853bef5249ffed",
+ "answer": "The alkali-resistant glass fiber specified has a minimum of 20% zirconia fraction (ZrO2)."
+}

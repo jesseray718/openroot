@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 418,
+ "route": [
+  "a12ecf74d9d0",
+  "ba7b46182cb8",
+  "557c914266c8",
+  "aaf513870cff",
+  "16c35bd068e2",
+  "fbf1eab12bb9",
+  "714d1a545135",
+  "915f9e392315"
+ ],
+ "joules": 744,
+ "seconds": 11.4,
+ "pathway_hash": "3f2a02583fd8311be069499221f4c1b14458b2c5fc7a3175547de56fc7b24655",
+ "answer": "The coder-stack pod organizes knowledge related to coding and system development. Mesh and ESP32 live within the mesh and esp32 folders respectively, as indicated by the structure provided."
+}

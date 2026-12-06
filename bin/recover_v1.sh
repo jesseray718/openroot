@@ -9,12 +9,12 @@ REPO=/home/jesse/openroot
 TS=$(date +%Y%m%d_%H%M%S)
 CANARY="[canary] paste intact marker"
 
-banked() { echo "[$1] $2"; echo "[$1] $2" >> "$REPO/context_bridge/seed_master-$TS.log"; }
+[banked] () { echo "[$1] $2"; echo "[$1] $2" >> "$REPO/context_bridge/seed_master-$TS.log"; }
 TAIL=$(tail -1 "$0")
 echo "$CANARY" ; grep -qF "$CANARY" "$0" || { echo "[held] canary missing — abort"; exit 0; }
-[ -d "$REPO/.git" ] || { banked held "not a git worktree — abort"; exit 0; }
+[ -d "$REPO/.git" ] || { [banked] held "not a git worktree — abort"; exit 0; }
 
-banked gate "HEAD=$(git -C "$REPO" rev-parse --short HEAD)"
+[banked] gate "HEAD=$(git -C "$REPO" rev-parse --short HEAD)"
 
 # [stage:bin] verify tracking, bank if untracked
 TRACKED=$(git -C "$REPO" ls-files bin/ | wc -l)
@@ -24,12 +24,12 @@ if [ "$TRACKED" -eq 0 ]; then
   if [ "${CONFIRM:-0}" = "1" ]; then
     git -C "$REPO" add $CAND
     git -C "$REPO" commit -m "bank bin/ tooling + TASK.md + analysis (filter-repo survivor recovery, gates passed)" >/dev/null
-    banked banked "committed:$CAND ($(git -C "$REPO" rev-parse --short HEAD))"
+    [banked] banked "committed:$CAND ($(git -C "$REPO" rev-parse --short HEAD))"
   else
-    banked held "DRY-RUN: would commit$CAND — rerun with CONFIRM=1"
+    [banked] held "DRY-RUN: would commit$CAND — rerun with CONFIRM=1"
   fi
 else
-  banked gate "bin/ already tracked ($TRACKED files) — no action"
+  [banked] gate "bin/ already tracked ($TRACKED files) — no action"
 fi
 
 # [stage:rebuild] extract task lines from 2026-09-16 remnants → drafts (uncommitted, human gate)
@@ -57,5 +57,5 @@ PYEOF
 for f in "$DRAFT_G" "$DRAFT_T"; do
   echo "$(sha256sum "$f" | cut -c1-16) $f" >> "$REPO/seed_master.log"
 done
-banked banked "handoff sealed → context_bridge/seed_master-$TS.log + seed_master.log"
+[banked] banked "handoff sealed → context_bridge/seed_master-$TS.log + seed_master.log"
 echo "[exit=0]"

@@ -1,0 +1,5 @@
+pod=/home/jesse/pods/cheatsheets-20261128-045116.pod.sqlite3
+pod_sha_prefix=b998114370bb90c8
+mode=live
+utc=2026-12-03T00:41:40Z
+resolver=bin/query_pipeline.py

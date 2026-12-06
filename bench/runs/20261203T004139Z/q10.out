@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 217,
+ "route": [
+  "a20ec8b325ff",
+  "6c15b737b367",
+  "72b5b92bec40",
+  "3f06b0e476de",
+  "f153cc0fe6b5",
+  "2aaff0168fb4",
+  "d4ceb401ee1a",
+  "fc47644e95c3"
+ ],
+ "joules": 7987,
+ "seconds": 185.4,
+ "pathway_hash": "0a00540b15fab092663e9d207db0a7d03d914161858dd9c09aa3399eb265204b",
+ "answer": "Based on the provided information, the BLAKE3 throughput in MB/s was not directly measured or specified. The details provided focus on secret scanning and AI detection configurations, rather than BLAKE3 performance metrics. Therefore, the BLAKE3 throughput data is not available to answer the question directly."
+}

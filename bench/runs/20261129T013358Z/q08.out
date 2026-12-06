@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 485,
+ "route": [
+  "d7ca1ed5aca2",
+  "0d412870863a",
+  "926692494213",
+  "7747807ca8b0",
+  "c10438b74614",
+  "1c67cb25b687",
+  "16e8b6a72633",
+  "c4387137b8d5"
+ ],
+ "joules": 869,
+ "seconds": 13.9,
+ "pathway_hash": "9f0e0a768c4babb41da5fcd9230320366deb425e96e3538d85570711b7ff7f41",
+ "answer": "### Prescribed Prompt Structure:\n- Clearly state the question or task.\n- Mention the specific context or information available.\n- Request the answer using the available context.\n\n### When Context is Insufficient:\n- Acknowledge the lack of available context.\n- Request additional information needed to answer the question.\n- Alternatively, suggest the user seek a more relevant context or rephrase the question."
+}

@@ -1,0 +1,18 @@
+{
+ "mode": "ask",
+ "incidences": 320,
+ "route": [
+  "952a6b6cee7d",
+  "d6219f6e669e",
+  "f08ddbf87a5a",
+  "2df565f64683",
+  "3870a491296e",
+  "6b068aa03107",
+  "915072044b08",
+  "f1de0332c207"
+ ],
+ "joules": 624,
+ "seconds": 9.3,
+ "pathway_hash": "5904b52c5f847d4e84693a63a7583b6cdd5a546dc14ad5343cab44ab4c461160",
+ "answer": "The corpus says vulnerability disclosure is a coordinated effort between security reporters and repository maintainers."
+}

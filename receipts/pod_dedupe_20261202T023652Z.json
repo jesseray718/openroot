@@ -1,0 +1,472 @@
+{
+ "extras": 77,
+ "families": 19,
+ "mode": "dry",
+ "plan": [
+  {
+   "bytes": 905707520,
+   "keep": "/home/jesse/pods/lab_universal/pod.db",
+   "move": "/home/jesse/pods/clone_universal_20261016T083202Z/pod.db",
+   "sha256": "87e9ca0fa00f4759"
+  },
+  {
+   "bytes": 905707520,
+   "keep": "/home/jesse/openroot.oldmain/pods_garden/lab_universal/pod.db",
+   "move": "/home/jesse/openroot.oldmain/pods_garden/clone_universal_20261016T083202Z/pod.db",
+   "sha256": "464503792566e7ba"
+  },
+  {
+   "bytes": 154439680,
+   "keep": "/home/jesse/pods/github-docs/pod.db",
+   "move": "/home/jesse/openloom-build/grand-unification/staging/optiplex__home__jesse__pods__github-docs__pod.db",
+   "sha256": "b5066163b6269950"
+  },
+  {
+   "bytes": 154439680,
+   "keep": "/home/jesse/openloom-private/copies/b5066163b6269950_optiplex__home__jesse__pods__github-docs__pod.db",
+   "move": "/home/jesse/pods/github-docs-clone/pod.db",
+   "sha256": "47910bcf24bfac8c"
+  },
+  {
+   "bytes": 154439680,
+   "keep": "/home/jesse/openloom-private/copies/b5066163b6269950_optiplex__home__jesse__pods__github-docs__pod.db",
+   "move": "/home/jesse/openroot.oldmain/pods_garden/github-docs/pod.db",
+   "sha256": "47910bcf24bfac8c"
+  },
+  {
+   "bytes": 154439680,
+   "keep": "/home/jesse/openloom-private/copies/b5066163b6269950_optiplex__home__jesse__pods__github-docs__pod.db",
+   "move": "/home/jesse/openroot.oldmain/pods_garden/github-docs-clone/pod.db",
+   "sha256": "47910bcf24bfac8c"
+  },
+  {
+   "bytes": 95477760,
+   "keep": "/home/jesse/pods/search/run_optiplex_5/pod.sqlite3",
+   "move": "/home/jesse/pods/scratch/run5_copy/pod.sqlite3",
+   "sha256": "6c5855bb473c6be2"
+  },
+  {
+   "bytes": 659456,
+   "keep": "/home/jesse/openroot/pods/pod-termux.sqlite3",
+   "move": "/home/jesse/openroot/openroot-dossier/pods/pod-termux.sqlite3",
+   "sha256": "82573fe8e4eda4fa"
+  },
+  {
+   "bytes": 659456,
+   "keep": "/home/jesse/openroot/pods/pod-termux.sqlite3",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/pods/pod-termux.sqlite3",
+   "sha256": "82573fe8e4eda4fa"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-readme-20261103T133958Z-168458/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-phone-cli-review-20261103T143748Z/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-publish-worktrees/pathway-cache-behavior/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-integration-worktrees/review-20261103T121537Z-dWj2IsCw/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-publish-worktrees/dossier-20261115T214045.871052Z/checkout/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-readme-20261103T133958Z-168458/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-phone-cli-review-20261103T143748Z/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-readme-20261103T133958Z-168458/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-publish-worktrees/pathway-cache-behavior/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-phone-cli-review-20261103T143748Z/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-publish-worktrees/pathway-cache-behavior/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-integration-worktrees/review-20261103T121537Z-dWj2IsCw/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-publish-worktrees/dossier-20261115T214045.871052Z/checkout/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-integration-worktrees/review-20261103T121537Z-dWj2IsCw/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 614400,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-publish-worktrees/dossier-20261115T214045.871052Z/checkout/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "875b33d637534f1d"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/openroot-dossier/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/data/thermodynamics/openroot_interactive_pods.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/openroot-dossier/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/openroot-dossier/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "4f04464c6511873a"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/a15/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/a15/data/thermodynamics/backups/pod_backup_20261102_183105.db",
+   "sha256": "225a80f972a885e3"
+  },
+  {
+   "bytes": 606208,
+   "keep": "/home/jesse/openroot/a15/data/thermodynamics/openroot_interactive_pods.db",
+   "move": "/home/jesse/openroot/a15/data/thermodynamics/backups/openroot_pod_backup_20261102_183043.db",
+   "sha256": "225a80f972a885e3"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/openroot-dossier/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/openroot-dossier/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/openroot-dossier/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-labs/replay-and-main-f6xfl3pi/publish-worktree/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "71c17f842e4bae0d"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/a15/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/a15/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "5ce00200a1bee2dc"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot/a15/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot/a15/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "5ce00200a1bee2dc"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-readme-20261103T133958Z-168458/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-readme-20261103T133958Z-168458/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/backups/pod_backup_20261102_185305.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-phone-cli-review-20261103T143748Z/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-phone-cli-review-20261103T143748Z/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-readme-20261103T133958Z-168458/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-preserved-20261102-191213-91362/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-publish-worktrees/pathway-cache-behavior/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-publish-worktrees/pathway-cache-behavior/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-phone-cli-review-20261103T143748Z/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-publish-worktrees/pathway-cache-behavior/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-integration-worktrees/review-20261103T121537Z-dWj2IsCw/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-integration-worktrees/review-20261103T121537Z-dWj2IsCw/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-publish-worktrees/dossier-20261115T214045.871052Z/checkout/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-publish-worktrees/dossier-20261115T214045.871052Z/checkout/data/thermodynamics/backups/pod_backup_20261102_171712.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-integration-worktrees/review-20261103T121537Z-dWj2IsCw/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 327680,
+   "keep": "/home/jesse/openroot-readme-20261103T133848Z-168362/data/thermodynamics/backups/pod_backup_20261102_171748.db",
+   "move": "/home/jesse/openroot-publish-worktrees/dossier-20261115T214045.871052Z/checkout/data/thermodynamics/backups/openroot_pod_backup_20261102_170228.db",
+   "sha256": "97d6c149dd527adf"
+  },
+  {
+   "bytes": 217088,
+   "keep": "/home/jesse/pods/pod_github-history/pod.db",
+   "move": "/home/jesse/openloom-build/grand-unification/staging/optiplex__home__jesse__pods__pod_github-history__pod.db",
+   "sha256": "d3c579d0784b6b60"
+  },
+  {
+   "bytes": 147456,
+   "keep": "/home/jesse/pods/pod_self-corpus/pod.db",
+   "move": "/home/jesse/openloom-build/grand-unification/staging/optiplex__home__jesse__pods__pod_self-corpus__pod.db",
+   "sha256": "847ab28c1614fc09"
+  },
+  {
+   "bytes": 147456,
+   "keep": "/home/jesse/openloom-private/copies/847ab28c1614fc09_optiplex__home__jesse__pods__pod_self-corpus__pod.db",
+   "move": "/home/jesse/openroot.oldmain/pods_garden/pod_self-corpus/pod.db",
+   "sha256": "bd2c1b9b6c489dd5"
+  },
+  {
+   "bytes": 61440,
+   "keep": "/home/jesse/pods/pod_a15-mobile/pod.db",
+   "move": "/home/jesse/openloom-build/grand-unification/staging/optiplex__home__jesse__pods__pod_a15-mobile__pod.db",
+   "sha256": "745d620cfa4b5848"
+  },
+  {
+   "bytes": 61440,
+   "keep": "/home/jesse/openloom-private/copies/745d620cfa4b5848_optiplex__home__jesse__pods__pod_a15-mobile__pod.db",
+   "move": "/home/jesse/openroot.oldmain/pods_garden/pod_a15-mobile/pod.db",
+   "sha256": "9f31c8631984c81d"
+  },
+  {
+   "bytes": 32768,
+   "keep": "/home/jesse/a15-pods/20261124T061700Z-20811/data/termux-home/openroot/bench/state/pod_pathways_fts5.db",
+   "move": "/home/jesse/a15-pods/20261124T061700Z-20811/data/termux-home/openroot/bench/state/pod_receipts_fts5.db",
+   "sha256": "02c2f0609814b614"
+  },
+  {
+   "bytes": 0,
+   "keep": "/home/jesse/openroot.oldmain/pods_garden/openroot/pod.db",
+   "move": "/home/jesse/openroot.oldmain/pods_garden/pod_openroot_fts/pod.db",
+   "sha256": "e3b0c44298fc1c14"
+  }
+ ],
+ "reclaimable_bytes": 2555146240,
+ "schema": "pod_dedupe_full_v1",
+ "ts_utc": "20261202T023652Z"
+}
