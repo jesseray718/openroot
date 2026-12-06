@@ -151,3 +151,7 @@ Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 - chain verify PASS (14/14), sovereign oscillator fresh, retrieval 415 hits on cells.pod (2.1s cold, 4ms warm (415 hits, 2nd run)).
 - CORRECTION: aerocement-thermal-labyrinth-v1.pod.sqlite3 contains 0 cells; fingerprint predates content. Do not cite contents.
 - CENSUS: cheater-python-toolbelt-v1 + reticulum-lxmf-sealedbundles-v1 use cells/words schema (no cell_fts); retrieval dialect differs, not broken.
+
+## 2026-12-06 - PR #203 merged via ship_green_squash_v4 (squash `bb74873203d1b389a07a8a2cfd7df311fb9a42fb`)
+
+Title (from GitHub): docs: readme milestone clarity + capability audit receipts
