@@ -38,8 +38,6 @@ data/claims/
 *.db-shm
 *.db-wal
 dossier/
-__pycache__/
-*.pyc
 .cache/
 data/
 logs/
@@ -50,33 +48,26 @@ workspace/
 tmp/
 autodossier_cache.db
 *.log
-<<<<<<< HEAD
-
 # nested repos that were committed as gitlinks without .gitmodules (never submodules)
 /a15/
 /data/operator_holds/account_foundation_worktrees_20260926T231334Z/.github/
 /data/operator_holds/account_foundation_worktrees_20260926T231334Z/jesseray718/
 /data/operator_holds/design_packet_template_prep_20260926T232331Z/openroot-design-packet-template/
-=======
-data/
-logs/
-mesh/
-state/
-worklog/
-workspace/
-tmp/
-workareas/
-pods/
-outbox/
 openroot-dossier/
 logs_mesh_sync.out
-autodossier_cache.db
-*.log
 corpus/
-consolidation-backups/
 backups/
 ledger/backups/
 *.lock
 receipts/stage0/stage0_dedupe_valid_*.json
 receipts/stage0/stage0_canonical_filtered_*.json
  02b1ec7d (fix: restore files deleted by #191 (workflows, tests, newton-chain docs, ship tooling) from pre-merge main 50ef9c3d; .gitignore payload additions)
+# runtime/untracked locals
+ledger/query_corrections.lock
+.bundles/
+termlogs/
+cascade_telemetry.db
+dist_artifacts_DO_NOT_UPLOAD/
+dist_upload_old_DO_NOT_UPLOAD/
+oscillator/
+receipts/stage0/stage0_*.json
