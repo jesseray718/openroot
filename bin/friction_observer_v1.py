@@ -150,7 +150,7 @@ def check_broken_links(docs):
             line = text[: m.start()].count("\n") + 1
             out.append({
                 "kind": "broken_link", "severity": "MED", "path": str(p),
-                "detail": f"line \~{line} links to missing target: {target}",
+                "detail": f"line ~{line} links to missing target: {target}",
                 "hint": "fix the path or create the target file",
             })
             if len(out) >= 60:
