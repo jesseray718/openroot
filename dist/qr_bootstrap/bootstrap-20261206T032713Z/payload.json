@@ -1,0 +1,7 @@
+{
+  "basis_note": "claims carry basis=measured from sealed ledgers; verification is zero-recompute hash checking only",
+  "claims_file_hash": "e30d19082d55fa6baf8b93a87c4b5c1ec8ed99fc52b1b6749abc7cbd8a5f26d5",
+  "hash_algo": "sha256",
+  "ots_tip_hash": "a6d5cd7fd3bdb6cce001886c8aae515ff682f94f54bb0d09dea221f91eb681c8",
+  "schema": "qr_bootstrap_v1"
+}
