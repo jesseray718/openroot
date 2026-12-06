@@ -144,3 +144,10 @@ Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 ## 2026-12-06 repo hygiene
 - PR #195 (6e3020a): untracked consolidation-backups/ (727 files) and gh_audit_20260919_101948/ (2 files); local copy kept at ~/openroot/offloads/cleanup-20261206/ (727/727 file count, 26 packs); 3 root scripts moved to attic/root_scripts/.
 - PR #196 (833dfe8): removed 8 parse-broken scripts from bin/ (byte-identical copies in attic/legacy_bin_20261206/, checked with cmp); removed continue-on-error from shellcheck.yml; PR ShellCheck passed.
+### 20261206T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=24 head_ph=185652fbf680 source=bin/sovereign_receipt_v1.sh
+
+## 2026-12-06 — Capability audit + pod census corrections (basis=measured)
+- chain verify PASS (14/14), sovereign oscillator fresh, retrieval 415 hits on cells.pod (2.1s cold, 4ms warm (415 hits, 2nd run)).
+- CORRECTION: aerocement-thermal-labyrinth-v1.pod.sqlite3 contains 0 cells; fingerprint predates content. Do not cite contents.
+- CENSUS: cheater-python-toolbelt-v1 + reticulum-lxmf-sealedbundles-v1 use cells/words schema (no cell_fts); retrieval dialect differs, not broken.
