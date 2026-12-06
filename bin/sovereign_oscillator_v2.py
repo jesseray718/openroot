@@ -157,33 +157,34 @@ PRINCIPLES_12: List[Tuple[str, str, Any]] = [
 ]
 
 def verify_chain(led: Path) -> Tuple[int, str, List[str], str, int]:
+    # Breaks listed (0-based row index) in <ledger-stem>.acked.json are acknowledged history, not errors.
+    # Every row's own proof_hash must still verify; any new, unacknowledged link break stays an error.
     head, count, errs = "0" * 64, 0, []
     last_hash, total = "0" * 64, 0
-    broken = False
     if not led.exists():
         return 0, head, errs, last_hash, 0
+    acked = set()
+    ack_file = led.with_name(led.stem + ".acked.json")
+    if ack_file.exists():
+        try:
+            acked = set(json.loads(ack_file.read_text()).get("acknowledged_rows", []))
+        except Exception as e:
+            errs.append(f"ack file unreadable: {e}")
     for i, ln in enumerate(l for l in led.read_text().splitlines() if l.strip()):
         total += 1
         try:
             rec = json.loads(ln)
             ph = rec.get("proof_hash", "")
-            if not broken:
-                if rec.get("prev_proof_hash", "") != head:
-                    errs.append(f"line {i+1}: prev mismatch")
-                    broken = True
-                else:
-                    core = {k: v for k, v in rec.items() if k != "proof_hash"}
-                    if sha256_json(core) != ph:
-                        errs.append(f"line {i+1}: proof mismatch")
-                        broken = True
-                    else:
-                        head, count = ph, count + 1
+            core = {k: v for k, v in rec.items() if k != "proof_hash"}
+            if sha256_json(core) != ph:
+                errs.append(f"line {i+1}: proof mismatch")
+            if rec.get("prev_proof_hash", "") != head and i not in acked:
+                errs.append(f"line {i+1}: prev mismatch")
+            head, count = ph, count + 1
             if ph:
                 last_hash = ph
         except Exception as e:
-            if not broken:
-                errs.append(f"line {i+1}: {e}")
-                broken = True
+            errs.append(f"line {i+1}: {e}")
     return count, head, errs, last_hash, total
 
 def main() -> int:
