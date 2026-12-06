@@ -138,3 +138,4 @@ Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 \( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
 \( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
 \( (date '+%Y-%m-%dT%H:%M:%S%z') |  \)*
+[test] protection smoke 2026-12-06T08:14:11Z
