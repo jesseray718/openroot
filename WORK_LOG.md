@@ -113,3 +113,4 @@ receipt: PR 190 squash SHA bbb970c9d2e5a9ccf08d16157617e66afb4e8aa1 — a15 stor
 ## 2026-12-05 - PR #189 merged via ship_green_squash_v4 (squash `15934ab098bac929ad6473de5428f52a59e8229c`)
 
 Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
+[2026-12-06] RELEASE v2026.12.06-popw: QR bootstrap v1, offline manual v1, whitepaper Part IX shipped. Path: #191 red merge restored via #193 (green, a75dbaec); chains checker scoped to 5 verifiable chains; CodeQL alerts triaged (no secrets; vendor-attic debt filed); sovereign relaunched dual-node. basis=measured.
