@@ -46,7 +46,7 @@ cd openroot
 bash scripts/verify.sh
 ```
 
-Tracked files: 3233. Test files: 22.
+Tracked files: 1856. Test files: 20.
 
 ## Layout
 
@@ -57,9 +57,8 @@ Tracked files: 3233. Test files: 22.
 | `ai_pipeline` | 3 |
 | `analysis` | 54 |
 | `archive` | 4 |
-| `attic` | 1373 |
-| `bench` | 88 |
-| `bin` | 389 |
+| `bench` | 87 |
+| `bin` | 385 |
 | `canon` | 1 |
 | `commons` | 4 |
 | `components` | 4 |
@@ -81,7 +80,7 @@ Tracked files: 3233. Test files: 22.
 | `receipts` | 7 |
 | `reports` | 64 |
 | `research` | 1 |
-| `scripts` | 6 |
+| `scripts` | 7 |
 | `sessions` | 11 |
 | `site` | 1 |
 | `tests` | 15 |
@@ -132,4 +131,6 @@ Tracked files: 3233. Test files: 22.
 - [FINDINGS.md](docs/session-20261116/FINDINGS.md)
 - [production-ingestion-integration.md](docs/status/production-ingestion-integration.md)
 - [OPENROOT_PROJECT_SURVEY_20261105.md](docs/survey/OPENROOT_PROJECT_SURVEY_20261105.md)
+
+Archived material: tag `archive/attic-20261207-0336` preserves the former `attic/` directory.
 <!-- END:REPO-MAP -->

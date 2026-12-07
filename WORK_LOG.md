@@ -257,3 +257,7 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 ## 2026-12-07 security hygiene
 - actions pinned to SHAs, SECURITY.md, private vuln reporting on, empty private repos archived, verify.sh test discovery fixed
 - verify: VERIFY: FAIL
+
+## 2026-12-07 attic prune
+- attic/ and tracked .bak files removed; archive tag archive/attic-20261207-0336
+- verify: VERIFY: FAIL
