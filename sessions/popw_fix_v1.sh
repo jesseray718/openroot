@@ -27,9 +27,9 @@ fi
 echo ""
 echo "=== [3/4] install ots without PEP 668 fight ==="
 if command -v pipx >/dev/null; then
-    pipx install opentimestamps-client 2>&1 | tail -n 2
+    pipx install opentimestamps-client==0.8.0 2>&1 | tail -n 2
 elif command -v pip3 >/dev/null; then
-    pip3 install --user --break-system-packages opentimestamps-client 2>&1 | tail -n 2
+    pip3 install --user --break-system-packages opentimestamps-client==0.8.0 2>&1 | tail -n 2
 else
     echo "[gate] FAIL: neither pipx nor pip3 found"
 fi

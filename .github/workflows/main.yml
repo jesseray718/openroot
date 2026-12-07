@@ -10,7 +10,7 @@ jobs:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - run: python3 -m pip install pyyaml==6.0.1
+      - run: python3 -m pip install --require-hashes -r requirements-ci.txt
       - run: |
           if ! command -v sqlite3 >/dev/null; then
             sudo apt-get update

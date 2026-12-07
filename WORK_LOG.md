@@ -265,3 +265,7 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 ## 2026-12-07 ci parity
 - verify.sh mirrors CI test commands; api-key print masked; pyyaml pinned; workareas pruned if unreferenced
 - verify: VERIFY: PASS
+
+## 2026-12-07 dependency pins
+- requirements-ci.txt (hashes), workflows use --require-hashes, shell installs version-pinned
+- verify: VERIFY: PASS

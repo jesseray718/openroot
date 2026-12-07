@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # python_stdlib_cheater_pod_v1.sh — incorporate the most useful Python OSS
-# pieces: install sqlite-utils, ftfy, rapidfuzz (immediate pipeline leverage)
+# pieces: install sqlite-utils==4.2.2, ftfy==6.3.1, rapidfuzz==3.14.7 (immediate pipeline leverage)
 # and seal a cheater pod documenting all of them for retrieval.
 # MODE=dry (default) validates cells only; MODE=live installs + seals.
 set -euo pipefail
@@ -12,8 +12,8 @@ POD="$OPENROOT/pods/cheater-python-toolbelt-v1.pod.sqlite3"
 
 if [ "$MODE" = "live" ]; then
   echo "== INSTALL =="
-  "$HOME/openroot/.venv-toolbelt/bin/pip" install -q sqlite-utils ftfy rapidfuzz 2>/dev/null \
-    || pip install -q sqlite-utils ftfy rapidfuzz
+  "$HOME/openroot/.venv-toolbelt/bin/pip" install -q sqlite-utils==4.2.2 ftfy==6.3.1 rapidfuzz==3.14.7 2>/dev/null \
+    || pip install -q sqlite-utils==4.2.2 ftfy==6.3.1 rapidfuzz==3.14.7
   "$HOME/openroot/.venv-toolbelt/bin/python3" -c "import sqlite_utils, ftfy, rapidfuzz; print('IMPORTS_OK')"
 fi
 
