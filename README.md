@@ -36,3 +36,100 @@ Spokes derive from `openroot-canon` (the whole-goal constitution). Do not clone 
 ## License
 
 GPL-3.0. This is a public workshop, not a product funnel.
+
+<!-- BEGIN:REPO-MAP (generated) -->
+## Reproduce
+
+```bash
+git clone https://github.com/jesseray718/openroot.git
+cd openroot
+bash scripts/verify.sh
+```
+
+Tracked files: 3233. Test files: 22.
+
+## Layout
+
+| Path | Files |
+|---|---|
+| `(root)` | 75 |
+| `.github` | 18 |
+| `ai_pipeline` | 3 |
+| `analysis` | 54 |
+| `archive` | 4 |
+| `attic` | 1373 |
+| `bench` | 88 |
+| `bin` | 389 |
+| `canon` | 1 |
+| `commons` | 4 |
+| `components` | 4 |
+| `context_bridge` | 97 |
+| `crypto` | 5 |
+| `data` | 57 |
+| `db` | 1 |
+| `dist` | 16 |
+| `docs` | 42 |
+| `emergence` | 2 |
+| `examples` | 7 |
+| `harvest` | 2 |
+| `inbox` | 2 |
+| `ledger` | 844 |
+| `lessons` | 1 |
+| `lib` | 5 |
+| `oscillator` | 4 |
+| `outbox` | 2 |
+| `receipts` | 7 |
+| `reports` | 64 |
+| `research` | 1 |
+| `scripts` | 6 |
+| `sessions` | 11 |
+| `site` | 1 |
+| `tests` | 15 |
+| `tmp` | 1 |
+| `tools` | 6 |
+| `wiki` | 4 |
+| `workareas` | 17 |
+
+## Documents
+
+- [AEROCEMENT_COMMONS.md](docs/AEROCEMENT_COMMONS.md)
+- [ANSWER-LOOP-SPEC.md](docs/ANSWER-LOOP-SPEC.md)
+- [BLOCKCHAIN-OF-CONTRIBUTIONS.md](docs/BLOCKCHAIN-OF-CONTRIBUTIONS.md)
+- [Breathing_Cascade_Spec_v1.1.md](docs/Breathing_Cascade_Spec_v1.1.md)
+- [CLAIMS-AND-EVIDENCE.md](docs/CLAIMS-AND-EVIDENCE.md)
+- [ERRATA-action-chain-20261206.md](docs/ERRATA-action-chain-20261206.md)
+- [LIVE_FRONT_DOOR.md](docs/LIVE_FRONT_DOOR.md)
+- [MANUAL_v1.md](docs/MANUAL_v1.md)
+- [NEWTON_CHAIN.md](docs/NEWTON_CHAIN.md)
+- [OPENROOT_PIPELINE_USER_MANUAL.md](docs/OPENROOT_PIPELINE_USER_MANUAL.md)
+- [README.draft.md](docs/README.draft.md)
+- [REGENERATIVE-COMMONS.md](docs/REGENERATIVE-COMMONS.md)
+- [STATUS-2026-11-23.md](docs/STATUS-2026-11-23.md)
+- [SYSTEM-QUESTIONS-2026-11-23.md](docs/SYSTEM-QUESTIONS-2026-11-23.md)
+- [TIDBIT_SPEC.md](docs/TIDBIT_SPEC.md)
+- [TIDBIT_SPEC_v2.md](docs/TIDBIT_SPEC_v2.md)
+- [WHITEPAPER_TAC_H.md](docs/WHITEPAPER_TAC_H.md)
+- [WHITEPAPER_v1.4.md](docs/WHITEPAPER_v1.4.md)
+- [WHITEPAPER_v1.5.md](docs/WHITEPAPER_v1.5.md)
+- [2026-11-22-cell-fast-path.md](docs/benchmarks/2026-11-22-cell-fast-path.md)
+- [2026-11-22-chain10-a15-replay.md](docs/benchmarks/2026-11-22-chain10-a15-replay.md)
+- [EVIDENCE_STATUS.md](docs/h003_evidence/EVIDENCE_STATUS.md)
+- [ELEMENTS.md](docs/newton_chain/ELEMENTS.md)
+- [INFERENCE_RULES.md](docs/newton_chain/INFERENCE_RULES.md)
+- [README.md](docs/newton_chain/README.md)
+- [bash_install_scripts_notes.md](docs/notes/bash_install_scripts_notes.md)
+- [part_ix_addendum.md](docs/part_ix_addendum.md)
+- [COMPILED_DOSSIER_V2.md](docs/recovery/COMPILED_DOSSIER_V2.md)
+- [argf-durability.md](docs/research/argf-durability.md)
+- [cardboard-membrane.md](docs/research/cardboard-membrane.md)
+- [cascade-heatbalance.md](docs/research/cascade-heatbalance.md)
+- [cloud9-relay.md](docs/research/cloud9-relay.md)
+- [dish-mesh-reflector.md](docs/research/dish-mesh-reflector.md)
+- [double-skin-catenary.md](docs/research/double-skin-catenary.md)
+- [labyrinth-cooling.md](docs/research/labyrinth-cooling.md)
+- [opencell-absorber.md](docs/research/opencell-absorber.md)
+- [thixo-foam.md](docs/research/thixo-foam.md)
+- [FINDINGS.md](docs/session-20261116/FINDINGS.md)
+- [production-ingestion-integration.md](docs/status/production-ingestion-integration.md)
+- [OPENROOT_PROJECT_SURVEY_20261105.md](docs/survey/OPENROOT_PROJECT_SURVEY_20261105.md)
+<!-- END:REPO-MAP -->

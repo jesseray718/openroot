@@ -1,6 +1,6 @@
 # OpenRoot: Sealed Tidbits, Verifiable Knowledge, and the Architecture of Trusted Zero-Recompute
 
-Version 1.3 — drafted 2026-11-28; v1.2 and v1.3 revisions dated 2026-11-29. A working white paper and technical thesis on the OpenRoot system: its theory, its verified state, its construction path, and its ultimate aim. Basis labels and the correction log (Appendix C) are normative for this document: nothing here outranks its stated basis.
+Version 1.5 — drafted 2026-11-28; v1.2 and v1.3 revisions dated 2026-11-29. A working white paper and technical thesis on the OpenRoot system: its theory, its verified state, its construction path, and its ultimate aim. Basis labels and the correction log (Appendix C) are normative for this document: nothing here outranks its stated basis.
 
 ## Abstract
 

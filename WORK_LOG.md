@@ -249,3 +249,7 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 ### Compost ledger (open keys)
 - 3e2531 (shipper invocation/exit-code noise), 8f2940 (sqlite glob→prepare),
   0d6a19, b047cf, feb6ff, b4db03, c97df0, 5d0978, 2c8781, f2e9f2, b2cf54, bd68ad23 SOLVED.
+
+## 2026-12-07 finalize
+- repo hygiene, README map, scripts/verify.sh, dossier token removal, defense pass live
+- verify: VERIFY: FAIL
