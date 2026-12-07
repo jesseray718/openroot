@@ -46,6 +46,7 @@ dossier/
 .env
 fts_index.db
 /gh_audit_20260919_101948/
+inbox/tidbit_manifest/high_value_paths.txt
 ledger/backups/
 ledger/query_corrections.lock
 *.lock
