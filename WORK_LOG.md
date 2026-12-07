@@ -293,3 +293,20 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 - Unresolved queue: passage embeddings (designated fix for paraphrase recall, defer until a
   named failing question), verifier gate before seal, a15 sync of golden pods, OTS anchor,
   repo hygiene items (PR #215, chain breaks, ollama zombie).
+### 2026-12-07 — golden packet pipeline v2 + fts5-direct bot beats model on lookup (basis=measured)
+- Diagnosed hollow-answer root causes: wrong text-column reads (content/body/words vs 'text');
+  -wal/-shm sidecar pollution in pods.list; vendor JS (highlight.js) contaminating packets.
+- Built golden_packets_v2: passage chunks (800/150 overlap), prose gate at ingestion,
+  recruit-past-gate on empty packets, full provenance, sealed universal-format pods, ~30 keywords.
+- Quarantined contaminated v1 packets to pods/golden/attic-v1 (preserved, not deleted).
+- fts_bot_v3 (no model): specialist-packet co-occurrence sweep + snippet windows.
+  RESULT: ledger-hash lookup answered with verified chain-receipt passage (query_pathways 66,
+  newton_chain 1872, popw_thermal 243, 233 Bitcoin-confirmed OTS proofs) at ms latency, 0 J,
+  vs local model: 95.7s, wrong/invented hash answer, thousands of J.
+- Measured model call fixed: n_ctx=8192 confirmed; HTTP 400 cause = 8454-token request;
+  budget capped at 18000 chars thereafter.
+- Verdict: hybrid routing justified. Lookup questions -> fts5-direct bot (~ms, citable).
+  Synthesis questions -> model with golden dossier (works, n_ctx-bounded).
+- Unresolved queue: passage embeddings (designated fix for paraphrase recall, defer until a
+  named failing question), verifier gate before seal, a15 sync of golden pods, OTS anchor,
+  repo hygiene items (PR #215, chain breaks, ollama zombie).
