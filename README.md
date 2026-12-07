@@ -45,43 +45,44 @@ git clone https://github.com/jesseray718/openroot.git
 cd openroot
 pip install --require-hashes -r requirements-ci.txt
 bash scripts/verify.sh
+bash scripts/demo.sh
 ```
 
 verify.sh runs a Python parse check and the same test commands as CI.
 
-Tracked files: 1856.
+Tracked files: 1759.
 
 ## Layout
 
 | Path | Files |
 |---|---|
-| `(root)` | 75 |
+| `(root)` | 73 |
 | `.github` | 18 |
-| `ai_pipeline` | 3 |
-| `analysis` | 54 |
+| `ai_pipeline` | 2 |
+| `analysis` | 47 |
 | `archive` | 4 |
-| `bench` | 87 |
-| `bin` | 385 |
+| `bench` | 66 |
+| `bin` | 364 |
 | `canon` | 1 |
 | `commons` | 4 |
 | `components` | 4 |
-| `context_bridge` | 97 |
+| `context_bridge` | 71 |
 | `crypto` | 5 |
-| `data` | 57 |
+| `data` | 55 |
 | `db` | 1 |
 | `dist` | 16 |
-| `docs` | 42 |
+| `docs` | 41 |
 | `emergence` | 2 |
 | `examples` | 7 |
-| `harvest` | 2 |
-| `inbox` | 2 |
+| `harvest` | 1 |
+| `inbox` | 1 |
 | `ledger` | 844 |
 | `lessons` | 1 |
 | `lib` | 5 |
 | `oscillator` | 4 |
 | `outbox` | 2 |
 | `receipts` | 7 |
-| `reports` | 64 |
+| `reports` | 50 |
 | `research` | 1 |
 | `scripts` | 7 |
 | `sessions` | 11 |
@@ -109,7 +110,6 @@ Tracked files: 1856.
 - [STATUS-2026-11-23.md](docs/STATUS-2026-11-23.md)
 - [SYSTEM-QUESTIONS-2026-11-23.md](docs/SYSTEM-QUESTIONS-2026-11-23.md)
 - [TIDBIT_SPEC.md](docs/TIDBIT_SPEC.md)
-- [TIDBIT_SPEC_v2.md](docs/TIDBIT_SPEC_v2.md)
 - [WHITEPAPER_TAC_H.md](docs/WHITEPAPER_TAC_H.md)
 - [WHITEPAPER_v1.4.md](docs/WHITEPAPER_v1.4.md)
 - [WHITEPAPER_v1.5.md](docs/WHITEPAPER_v1.5.md)
@@ -135,5 +135,5 @@ Tracked files: 1856.
 - [production-ingestion-integration.md](docs/status/production-ingestion-integration.md)
 - [OPENROOT_PROJECT_SURVEY_20261105.md](docs/survey/OPENROOT_PROJECT_SURVEY_20261105.md)
 
-Archived material is preserved at tags: `archive/attic-20261207-0336`.
+Removed material is preserved at tags: `archive/attic-20261207-0336`, `archive/proposal-whitepaper-v1`, `archive/prune-20261207-0507` (see `git tag -l 'archive/*'`).
 <!-- END:REPO-MAP -->
