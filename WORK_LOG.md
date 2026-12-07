@@ -155,3 +155,97 @@ Title (from GitHub): chore(deps): bump actions/stale from 9 to 11
 ## 2026-12-06 - PR #203 merged via ship_green_squash_v4 (squash `bb74873203d1b389a07a8a2cfd7df311fb9a42fb`)
 
 Title (from GitHub): docs: readme milestone clarity + capability audit receipts
+
+## 2026-12-07T01:15Z — Session receipt: README ship, capability audit, a15 restoration, architecture extensions (basis=measured)
+
+### Shipped
+- PR #203 merged green via ship_green_squash_v4.sh; squash SHA bb74873 (README
+  milestone clarity + capability-audit receipts). Diff confirmed exactly
+  README.md + WORK_LOG.md pre-merge. shipper's wait-loop quirk: exits on pending
+  checks instead of polling — workaround: gh pr checks --watch, then re-run live.
+
+### Measured capability audit (2026-12-06/07, optiplex3060)
+- Chain verify PASS 14/14 on query_pathways.jsonl, 0 mismatches, 0 broken prev.
+- Cross-node canon audit: optiplex + a15 query_pathways.jsonl byte-equivalent
+  profiles; ledger is pre-compact-epoch (sort=1 spaced canon), both nodes
+  identical head 7e84b218… — no divergence; epoch-boundary doctrine upheld.
+- FTS5 retrieval on cells.pod.sqlite3: 415 hits / 4ms warm / 2.1s cold.
+- Pod census corrections: aerocement-thermal-labyrinth-v1 has 0 cells (skeleton;
+  fingerprint predates content; DO NOT CITE); cheater-python-toolbelt +
+  reticulum-lxmf pods are words-dialect (older schema, not broken).
+
+### a15 restoration
+- Oscillators were foreground-hostage; moved to tmux (sovereign + agape sessions
+  created 2026-12-06 16:55). Termux:Boot script installed (~/.termux/boot/
+  start-llama.sh).
+- llama-server 8013 was DOWN: missing libllama-common.so.0 — lib lives only in
+  pods/inbox/llama.cpp-fix/build/bin. Fixed via LD_LIBRARY_PATH; health OK;
+  completion verified; sovereign P05 flipped ERR URLError → OK at cycle 125.
+- PENDING HARDENING: copy build/bin libs to ~/.local/lib/llama and repoint boot
+  script (currently still points at pods/inbox — offload EXCLUSION REQUIRED).
+- Legacy `ollama serve` still holding foreground + ~550MB RAM on a15 — kill;
+  blobs (1.3GB) not deleted pending GGUF replacement (T2 roster refresh).
+
+### Model roster refresh plan (migration to llama.cpp/GGUF complete-in-progress)
+- Current baseline was a generation stale: qwen2.5 family (2024-25).
+- Verified current (Dec 2026): Qwen3.5 small series (0.8B/2B/4B/9B, Apache 2.0,
+  256K ctx, day-zero Unsloth GGUFs) is the frontier at our hardware scale.
+  Qwen4-35B-A3B dropped Dec 3 (needs ~48GB — doesn't fit). Qwen4 smalls
+  announced-not-shipped; third-party "Qwen4-27B" HF repos are placeholder traps.
+- Target roster: optiplex 8080 → Qwen3.5-9B; a15 8013 → Qwen3.5-0.8B, add
+  Qwen3.5-4B after offload. Qwen3.5 thinks-by-default; set non-thinking sampling
+  for terse pipelines.
+- Architecture decision (by hardware): parallel tiny specialists on a15
+  (read-all/write-own-section), 7B-class+ specialist cycles on optiplex, sealed
+  cross-node verification adjudicates. Tunnel = port forwarding only; no
+  per-model environments needed.
+
+### Synergy engine v1 (bin/synergy_engine_v1.py)
+- Built + syntax-gated. Loop mechanics verified end-to-end: reads ledger head
+  (7e84b218…) as premise, gathers FTS pod parts + worklog tails, asks
+  LLAMA_URL (env), measures delta vs sum-of-parts (char proxy — v1 only),
+  seals to state/synergy/synergy_engine.jsonl with prev=head.
+- First two live probes: ABSTAIN_BACKEND_ERR (8013=phone port from optiplex;
+  then 8080 timeout — server health unconfirmed since morning; curl /health
+  next). ABSTAIN-first doctrine verified under fire — nothing fabricated.
+- v2 backlog: usefulness-calibrated delta metric (not char counts); tag
+  backend failures kind:"backend_unavailable".
+
+### Action-chain errata (from pre-session work, confirmed)
+- 30 link breaks acknowledged via proven_action_chain.acked.json sidecar;
+  patched verifier honors it: verified 660/660, errors []. ERRATA doc written
+  (docs/ERRATA-action-chain-20261206.md). Genesis restart row 257; fork rows
+  259-287 (pre-0e41a2bd verify_chain); clean chain 288+. History never rewritten.
+- Stray {"cycle": 999} ledger line (a15 sovereign state) = broken prev link;
+  quarantine-with-receipt still PENDING.
+
+### Architecture extensions (design_session, documented this session)
+- Part X drafted for whitepaper v1.4: Closed Loop synthesis — AeroCement Commons
+  substrate, MTT, universal-schema pods, dense precompiled dossier packets,
+  Aperture mesh, superlinear ledger flow, hybrid AI (packet-fed cloud models as
+  oracle-never-authority), three loops + governance. All measured claims labeled.
+- Build prompt (agent handoff) drafted: T1 backend hardening → T2 Qwen3.5
+  roster → T3 cycle_continue/10-cycle chained inquiry → T4 synergy v2 →
+  T5 a15 offload (93%→≤85%, exclusions: llama.cpp-fix/**, models, state, pods)
+  → T6 ship via green-squash. Definition of done on fresh clone.
+- Keyword census + higher-order pods designed: TF-IDF census ∪ curated
+  headwords → order-1 keyword packets → order-2 relation packets (pairs from
+  co-occurrence) → order-3 topic graph/wiki → order-4 codex merkle root.
+  Vertical (aggregation) ladder joins horizontal (reasoning) DUC ladder:
+  deep-understanding chains = sealed chained-inquiry artifacts, composable,
+  slope-measured (superlinear when >1), fork on stall. Limits: no architectural
+  limit; physical ceilings = density, DUC compounding stall, verification-
+  asymmetry (hashes prove provenance not truth at every order).
+- Sub-word layer: symbol/letter census (3-gram) for density-per-word compression
+  (personal-code Huffman over corpus entropy) — encoding, NOT encryption.
+  Crypto direction: Ed25519-signed sealed tips (tamper-evident → tamper-
+  resistant) on existing OTS anchoring; no homebrew primitives; substitution
+  never treated as security.
+- word_census_v1.py written + syntax-gated. First dry run FAILED (0 terms —
+  fts5vocab tables don't exist unless created). FIX queued: ATTACH pod read-only
+  into :memory: DB, CREATE VIRTUAL TABLE ... USING fts5vocab(pod.cell_fts),
+  query term/doc from there. Rerun dry after patch.
+
+### Compost ledger (open keys)
+- 3e2531 (shipper invocation/exit-code noise), 8f2940 (sqlite glob→prepare),
+  0d6a19, b047cf, feb6ff, b4db03, c97df0, 5d0978, 2c8781, f2e9f2, b2cf54, bd68ad23 SOLVED.
