@@ -24,6 +24,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - run: python3 -m pip install pyyaml
+      - run: python3 -m pip install pyyaml==6.0.1
       - run: python3 scripts/validate_newton_chain.py
       - run: python3 -m unittest discover -s tests -p test_newton_chain_validate.py

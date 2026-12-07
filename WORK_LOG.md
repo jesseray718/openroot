@@ -261,3 +261,7 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 ## 2026-12-07 attic prune
 - attic/ and tracked .bak files removed; archive tag archive/attic-20261207-0336
 - verify: VERIFY: FAIL
+
+## 2026-12-07 ci parity
+- verify.sh mirrors CI test commands; api-key print masked; pyyaml pinned; workareas pruned if unreferenced
+- verify: VERIFY: PASS

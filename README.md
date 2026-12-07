@@ -43,10 +43,13 @@ GPL-3.0. This is a public workshop, not a product funnel.
 ```bash
 git clone https://github.com/jesseray718/openroot.git
 cd openroot
+pip install pyyaml
 bash scripts/verify.sh
 ```
 
-Tracked files: 1856. Test files: 20.
+verify.sh runs a Python parse check and the same test commands as CI.
+
+Tracked files: 1856.
 
 ## Layout
 
@@ -132,5 +135,5 @@ Tracked files: 1856. Test files: 20.
 - [production-ingestion-integration.md](docs/status/production-ingestion-integration.md)
 - [OPENROOT_PROJECT_SURVEY_20261105.md](docs/survey/OPENROOT_PROJECT_SURVEY_20261105.md)
 
-Archived material: tag `archive/attic-20261207-0336` preserves the former `attic/` directory.
+Archived material is preserved at tags: `archive/attic-20261207-0336`.
 <!-- END:REPO-MAP -->
