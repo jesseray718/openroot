@@ -125,7 +125,7 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "keys":
         k = get_key()
-        print(f"[KEYS] OPENROUTER_API_KEY: {k[:5]}***{k[-3:]}" if k else "[KEYS] NOT FOUND — export OPENROUTER_API_KEY or add to ~/openroot/.env")
+        print(f"[KEYS] OPENROUTER_API_KEY: set ({len(k)} chars)" if k else "[KEYS] NOT FOUND — export OPENROUTER_API_KEY or add to ~/openroot/.env")
     elif cmd == "ask":
         tier = int(sys.argv[sys.argv.index("--tier")+1]) if "--tier" in sys.argv else 2
         ask(" ".join(sys.argv[2:]).replace(f"--tier {tier}", "").strip(), tier)
