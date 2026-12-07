@@ -75,6 +75,7 @@ DEF_S="You are DEFENSE COUNSEL in a build-evidence court. Argue FOR the evidence
 PRO_S="You are PROSECUTION from an OPPOSING bench with no stake in this pipeline. Attack the evidence. First line EXACTLY 'VERDICT: fail' or 'VERDICT: hold'; 'VERDICT: pass' only if overwhelming. Then one short sentence."
 
 for H in "${HASHES[@]}"; do
+  SNIP=""
   ROW=$(sqlite3 "$DB" -separator '|' "SELECT path,mtime,size,canaries,warns,errs FROM log_feed WHERE sha256='$(sq "$H")';")
   IFS='|' read -r PATHNAME MTIME SIZE CANARIES WARNS ERRS <<< "$ROW"
 

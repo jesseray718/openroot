@@ -62,7 +62,7 @@ for p in files:
     errs = sum(txt.count(x) for x in ("ERROR", "Error", "Traceback", "FAIL"))
     warns = sum(txt.count(x) for x in ("WARN", "Warning", "warn "))
     stat = os.stat(p)
-    conn.execute("INSERT INTO log_feed VALUES(?,?,?,?,?,?,?,?,'pending')",
+    conn.execute("INSERT INTO log_feed(sha256,path,mtime,size,canaries,warns,errs,ingested_at,dispatch_status) VALUES(?,?,?,?,?,?,?,?,'pending')",
                  (h, p, stat.st_mtime, stat.st_size,
                   json.dumps(canaries), warns, errs, now))
     out.append({"sha256": h, "path": p, "size": stat.st_size,
