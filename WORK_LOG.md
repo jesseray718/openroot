@@ -273,3 +273,6 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 ## 2026-12-07 slim repo
 - removed empty files, stale drafts, generated dumps, superseded script versions (tag archive/prune-20261207-0507); large generated data untracked
 - correction: the attic-prune entry above recorded VERIFY: FAIL because verify.sh discovery was fixed afterwards in the ci-parity change; current verify: VERIFY: PASS
+
+## 2026-12-07 final polish
+- README clone uses --depth 1 (full history pack is ~186 MiB); release v2026.12.07-slim cut from main

@@ -41,7 +41,7 @@ GPL-3.0. This is a public workshop, not a product funnel.
 ## Reproduce
 
 ```bash
-git clone https://github.com/jesseray718/openroot.git
+git clone --depth 1 https://github.com/jesseray718/openroot.git
 cd openroot
 pip install --require-hashes -r requirements-ci.txt
 bash scripts/verify.sh
