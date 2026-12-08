@@ -19,7 +19,7 @@ cmds=$(grep -rhoE 'run:[[:space:]]*python3? (-m (unittest|pytest)|scripts/[A-Za-
 while IFS= read -r c; do
   [ -z "$c" ] && continue
   echo "+ $c"
-  if PYTHONPATH=. bash -c "$c" >/tmp/verify_cmd.log 2>&1; then echo "  ok"; else echo "  FAIL"; tail -n 5 /tmp/verify_cmd.log; fail=1; fi
+  if PYTHONPATH=. bash -c "$c" >${TMPDIR:-/tmp}/verify_cmd.log 2>&1; then echo "  ok"; else echo "  FAIL"; tail -n 5 ${TMPDIR:-/tmp}/verify_cmd.log; fail=1; fi
 done <<< "$cmds"
 [ "$fail" = 0 ] && echo "VERIFY: PASS" || echo "VERIFY: FAIL"
 exit $fail
