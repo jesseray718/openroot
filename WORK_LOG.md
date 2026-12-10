@@ -307,3 +307,7 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 ## 2026-12-10 - PR #220 merged via ship_green_squash_v4 (squash `d197781c3b14a6f82013cabfa557181c3379f5ec`)
 
 Title (from GitHub): docs: two-node verified chain + QR bootstrap + graded benchmark receipts
+
+## 2026-12-10 - PR #221 merged via ship_green_squash_v4 (squash `034bb1381f672d1f677a5ae199cb5be9ec166cb0`)
+
+Title (from GitHub): docs: inter-AI prompts (vault intake v2, chain viewer)
