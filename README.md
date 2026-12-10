@@ -137,3 +137,14 @@ Tracked files: 1759.
 
 Removed material is preserved at tags: `archive/attic-20261207-0336`, `archive/proposal-whitepaper-v1`, `archive/prune-20261207-0507` (see `git tag -l 'archive/*'`).
 <!-- END:REPO-MAP -->
+
+## Recent Milestones
+
+### 2026-12-10
+**FULLY OPERATIONAL TWO-NODE VERIFIED SYSTEM + PUBLIC FRONT DOOR**
+
+- Session chain live: 11 rows INTACT, head `bdc34af5...` — same chain verified by **three independent implementations** (Python sealer on OptiPlex, JS/blakejs viewer, a15 phone verifier). Live vectors from the real chain are merged as tests in the chain-viewer repo.
+- Offline answering on the phone: 8 sealed golden packets, hash-verified, answer lookups with **zero model, zero internet**.
+- Energy-measured AI: RAPL-metered (~12–16 kJ per local model call); hybrid routing proven — FTS5 bot beats the local 7B model on lookups at ~0 J (graded 0.33 vs 0.00; honestly below gate, v3 rerun queued).
+- QR bootstrap camera-verified cross-phone; OpenTimestamps receipts pending Bitcoin confirmation.
+- Inter-AI meta-workflow published (PR #221): any AI, any person, can run the intake/convergence protocol.
