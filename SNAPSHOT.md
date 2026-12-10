@@ -1,0 +1,79 @@
+# OpenRoot: state, vision and evidence snapshot (2026-12-08)
+
+This is a snapshot, not a release note. It separates what has been measured from what is hoped for, and it says what would change our mind.
+
+## 1. How to read this
+
+- OPERATOR-REPORTED: a result from commands run on one machine (OptiPlex 3060, Core i5-8500, 6 cores, no GPU) and reported as terminal output. Reviewers cannot inspect that machine. The measurement scripts will be added in a follow-up change with their SHA-256 hashes.
+- CLAIMED: intended behavior. NOT-SHOWN: no evidence yet.
+- A matching hash does not establish that an answer is correct or that its evidence is current.
+- Nothing here is a claim about answer quality.
+
+## 2. Measured results
+
+| # | Area | Result | Status | Boundary |
+|---|---|---|---|---|
+| 1 | Keyword kernel vs full-text search | On 60 test questions (117 keywords, 17,284 cells) an in-memory intersection of precompiled keyword lists returned exactly the same cells as a live FTS5 AND query. Per question: 0.351 ms for FTS5, 0.5 µs for the intersection (738x; 712x in an earlier run). Precompiling took 0.42 s, break-even about 1,201 questions. Two runs produced the same chain tip (e5fc10a64e641aeceb166a464b5c4fb63eda4862321c29769a374c9187931d80). Changing one hex character in row 21 was detected at row 21, and the repository's chain checker passed. | OPERATOR-REPORTED | The questions were built from the answer cells (median result size 1), so this shows exactness and determinism, not retrieval quality. The speed comparison is an in-memory set intersection against a SQLite query. |
+| 2 | Parallel precompilation | Compiling 400 keyword lists on the main full-text pod for 30 s per setting: 1 / 2 / 4 / 6 workers gave 3,445 / 6,464 / 12,141 / 16,396 lists per second (1.00x / 1.88x / 3.52x / 4.76x; efficiency 100% / 94% / 88% / 79%). Results were identical at every worker count (root 623f8c31cfdd41b8). | OPERATOR-REPORTED | Read-only workload. Energy per item was not obtained (NOT-SHOWN). |
+| 3 | Corpus coverage | A manifest of the main working tree lists 51,128 files with 15,314 distinct contents. The main pod holds 7,993 of them (52.2%); adding a partial second pod raises that to 9,355 (61.1%). Matching by path alone said 14.0%, which was misleading. 158 files are in the pod under their current path with different, older content. | OPERATOR-REPORTED | The hash is of extracted text, which equals the file hash only for plain UTF-8 text with Unix newlines. The second pod is a partial scan. |
+| 4 | Earlier dossier script | One five-word question took 84.5 s, scanned 89 FTS5 files, produced 8,314 raw hits, and showed 8 items. Five came from a derived pod and their snippets were keyword names, not text. No item matched more than one keyword. | OPERATOR-REPORTED | Single question. |
+| 5 | Tight retrieval | Requiring all keywords within a 40-token window, then in the same chunk, took about 170 ms warm (6.0 s on the first call after idle) over the real pods and returned the same dossier hash on repeated runs. | OPERATOR-REPORTED | Relevance was not measured. In one inspected question, 5 of 8 evidence items came from the pod that mostly holds reference documentation. |
+| 6 | Sealed answer loop | With a 1.5B-parameter local model (temperature 0, fixed seed): first answer 10.5 s including 170 ms retrieval, 25.6 tokens/s; a verified replay of the same question 198 ms (52.9x faster); the six-record hash chain verified. | OPERATOR-REPORTED | The sample answer did not cite its evidence and was generic. Across six questions, 2 of 8 required keywords appeared in the evidence and 1 of 8 in the answers, a weak proxy for correctness. |
+| 7 | Retrieval ensemble | On the same six questions and 8 required keywords, the precompiled-pod compiler found 5, tight retrieval found 5, and their merge found 7. All three missed "sha256" on the tamper-detection question: the question's words and the code's words differ. | OPERATOR-REPORTED | Small set, single runs, no variance. Not reconciled with row 6's count for tight retrieval. |
+| 8 | Precompiled keyword pods | In 24 earlier pods, 574 of 18,904 cells (3.0%) contain their own keyword. A rebuilt "sha256" pod had 29 of 1,643 chunks containing it. The built-in proof suite reported 8 PASS, 4 FAIL, 1 WARN, 2 SKIP. A newer set of 27 pods is unverified on real data. | OPERATOR-REPORTED | The builder keeps every chunk of the top documents, not only chunks containing the keyword. |
+| 9 | Second-device recompute | A phone-class device recomputed the sealed receipts: 14 PASS, 0 FAIL, 0 SKIP, 3 INFO. | OPERATOR-REPORTED | Same inputs, so this shows integrity of copies, not independent provenance. |
+| 10 | Sandbox engine | Hash-chained step ledgers (901 steps, 75 "theorems") recomputed correctly with separate code. Capping carried state held a 65,528-character baseline and ran 7.9x faster per step than the uncapped 1,538,233-character run. | OPERATOR-REPORTED | The "theorems", QED flags and scores are generated by the same program and no model or pod was used. This measures ledger bookkeeping, not reasoning or knowledge growth. |
+| 11 | Precompiled packet store | Over 13 pods (state a312d673caa61f4d), 177 keyword packets (sizes 1 to 5) compiled in 319.6 s. A second precompile run found everything cached (186 cached, 0 compiled, 0.0 s). One lookup used 16 cached packets and returned 8 evidence items in 30.4 ms on the first call and about 10 ms on later calls, with the same dossier hash (c9947a60d0ca8099) every time. verify reported MATCH=177, MISMATCH=0, STALE=0. Export wrote 177 packets, the chain check passed, chain head 734b7bcc509739f3f09410c696b5ab290304179f5f90a91e4d6c8f5b14fd34e0, export file SHA-256 de5aa06c5f462fd8e844815ffcb0538e2bd22d00cca364f4edc827950869755d. | OPERATOR-REPORTED | Shows caching, determinism and integrity, not retrieval quality. Figures are for the 13-pod state; a rerun on 38 pods (state 82303ec0a930a813) recompiled all 177 packets in 124.7 s. In the retrieve-only run through the sealed answer loop, the first question had 0 of 1 required keywords in the evidence. The lock error was fixed afterwards, and recall on six questions is in row 12. |
+| 12 | Packet-store recall on 6 questions | With 8 required keywords, the question as one query returned 3 of 8 in the top 8 items, with the same result on 13 pods and on 38 pods (the 25 golden keyword pods added). Searching each keyword alone found 8 of 8, so the index holds the answers. Pair queries built from question words found 4 of 8 at a budget of 8 items, 5 at 12 and 16, and 6 at 32. Appending feedback tokens from top snippets also found 6 of 8, with a pool of about 40 items and mostly noisy tokens. | OPERATOR-REPORTED | Six questions, single runs, no variance. The gain from larger pools is confounded with pool size, and `blake2b` was missed by every method. Whether term expansion helps is NOT-SHOWN. |
+
+Rows for a 4B-parameter model through llama.cpp, an evidence-support check, and energy per answer will be added when those runs are reported.
+
+## 3. Not yet shown
+
+- Answer correctness on a reviewed question set, and variance across repeated runs.
+- Whether semantic similarity ranking bridges vocabulary gaps. The embedding model is installed; the test has not been reported.
+- Energy per answer, and the energy saved by verified replay.
+- Independent verification by a third party, and timestamp attestations checked against a node.
+- Complete and current corpus coverage. The pod snapshot is older than parts of the working tree.
+- A reviewed license policy for sharing sealed bundles built from mixed-license material.
+
+## 4. Where this could go (hypotheses)
+
+1. Verified replay. Cached answers are served only after their evidence is re-retrieved and re-hashed. Evidence so far: row 6 (52.9x faster, deterministic dossier hash). Falsified if evidence drifts too often to replay, or replayed answers are wrong.
+2. Shareable keyword packets. Precompiled single, pair and triple keyword packets with their evidence windows, sealed and exportable so a recipient can verify them without the source pods. Evidence so far: rows 1, 2, 7. Falsified if packet recall is below live retrieval on a held-out question set.
+3. Energy per answer. A measured joule cost per generated answer versus a verified replay, using an always-on package-power sampler (two readings showed 0.67 W and 0.82 W at idle). Evidence so far: the sampler exists; NOT-SHOWN for answers. Falsified if the sampler's 5 s resolution is too coarse for the answers that matter.
+4. Offline commons kit. A sealed set of open design documents queried by a small local model on old hardware. Evidence so far: rows 5 and 6; NOT-SHOWN for a 4B-parameter model on this machine. Falsified if answers on such a kit are not grounded in its evidence.
+5. Independent replication. A third party rebuilds the packets and reaches the same hashes. Evidence so far: row 9 (same-input recompute only).
+
+## 5. What would change our mind
+
+- Retrieval recall on a reviewed set stays below the merged result even after source preference and semantic changes.
+- A large share of replays are held because evidence drifted.
+- Answers that pass the evidence-support check are still wrong on review.
+- Energy per verified replay is not measurably lower than per generation.
+
+## 6. Proposed next steps and success criteria
+
+These are proposed targets, not results.
+
+1. Build a reviewed set of 50 to 100 questions with known evidence and answers, and repeat runs to measure variance.
+2. Add a support check (cited evidence must contain the answer's content words) and count unsupported answers.
+3. Rank project files above reference documentation. Add semantic reranking only if it recovers misses without adding wrong evidence.
+4. Precompile and export sealed keyword packets that a recipient can verify without the source pods.
+5. Measure joules per generated answer and per verified replay, on runs long enough for the sampler.
+6. Replicate on a second machine and by a third party, and verify timestamp proofs against a node.
+
+Proposed success criteria: merged evidence recall of at least 90% of required keywords on the reviewed set; at least 95% of repeated questions replay verified in under 1 s; no unsupported answer sealed as replayable.
+
+## 7. Known gaps
+
+- Answer correctness is not measured.
+- Index state is not pinned in every bundle, and parts of the pod are older than the working tree.
+- An empty-evidence hash case needs a recorded fix and re-check.
+- One pathway ledger's state before 2026-12-06 could not be recovered.
+- Timestamp attestations have not been independently verified against a node.
+- Secret detection in the pods is pattern-based, not a guarantee.
+- Required status checks on the main branch were bypassed by direct pushes.
+- The packet store hit counter caused a "database is locked" failure in the sealed answer loop. It is now best-effort with a 30 s busy timeout, but one lookup went from about 10 ms to about 3 s and the cause is not established.
+- By default the packet store searches 13 of the 34 pods in pods.list. The 25 golden keyword pods are not discovered unless the PODS variable is set.
+- Shell mistake ledger contains junk entries from markdown pasted into the terminal. They are not real failures and are not yet marked as such.

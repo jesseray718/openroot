@@ -293,3 +293,13 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 - Unresolved queue: passage embeddings (designated fix for paraphrase recall, defer until a
   named failing question), verifier gate before seal, a15 sync of golden pods, OTS anchor,
   repo hygiene items (PR #215, chain breaks, ollama zombie).
+### 20261208T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=24 head_ph=185652fbf680 source=bin/sovereign_receipt_v1.sh
+### 20261209T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=24 head_ph=185652fbf680 source=bin/sovereign_receipt_v1.sh
+### 2026-12-10 — two-node chain live + QR bootstrap (basis=measured)
+- Meta-chain: 6 rows INTACT, head 955e4af22355604a106c02ea9d5f8f3748bddc3c22def57c1605f77e42b2b5d1.
+- a15 verified chain standalone (no hub contact), sealed its own row, verified again.
+- 8 golden packets shipped to a15, sha256 match at both ends; offline FTS5 lookups working on phone.
+- QR of chain head camera-decoded on a separate phone: full head + 6ROWS recovered.
+- Graded benchmark: bot 0.33 vs model 0.00 lookup means; Q10 honest-abstain both arms; chain 52/52 PASS; OTS pending. Known flaws logged: RAPL read in microjoules (divide 1e6), Q7/Q8 echo-pass scorer bug, Q1 ranking regression. NOT rounded up.
