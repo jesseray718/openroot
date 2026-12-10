@@ -311,3 +311,7 @@ Title (from GitHub): docs: two-node verified chain + QR bootstrap + graded bench
 ## 2026-12-10 - PR #221 merged via ship_green_squash_v4 (squash `034bb1381f672d1f677a5ae199cb5be9ec166cb0`)
 
 Title (from GitHub): docs: inter-AI prompts (vault intake v2, chain viewer)
+
+## 2026-12-10 - PR #223 merged via ship_green_squash_v4 (squash `ad118f0d6f751d6b58422a1878a9d38c88ef3854`)
+
+Title (from GitHub): docs: showcase working system, proven capabilities, adoption potential
