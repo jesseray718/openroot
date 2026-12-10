@@ -303,3 +303,7 @@ Title (from GitHub): docs: readme milestone clarity + capability audit receipts
 - 8 golden packets shipped to a15, sha256 match at both ends; offline FTS5 lookups working on phone.
 - QR of chain head camera-decoded on a separate phone: full head + 6ROWS recovered.
 - Graded benchmark: bot 0.33 vs model 0.00 lookup means; Q10 honest-abstain both arms; chain 52/52 PASS; OTS pending. Known flaws logged: RAPL read in microjoules (divide 1e6), Q7/Q8 echo-pass scorer bug, Q1 ranking regression. NOT rounded up.
+
+## 2026-12-10 - PR #220 merged via ship_green_squash_v4 (squash `d197781c3b14a6f82013cabfa557181c3379f5ec`)
+
+Title (from GitHub): docs: two-node verified chain + QR bootstrap + graded benchmark receipts
