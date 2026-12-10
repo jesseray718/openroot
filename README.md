@@ -2,7 +2,7 @@
 
 Local-first knowledge pods: SHA-256-sealed corpora, FTS5 + Nomic hybrid retrieval, grounded local-model answers, correction-ledger evaluation.
 
-Site: jesseray718.github.io/openroot/
+Site: [OpenRoot overview](https://jesseray718.github.io/openroot/) · [Open the OpenRoot Chain Viewer](https://screenshot-to-scene-9489.lovable.app)
 
 ## What OpenRoot is
 
