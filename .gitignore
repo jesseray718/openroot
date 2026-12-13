@@ -83,3 +83,6 @@ venv/
 workareas/
 worklog/
 workspace/
+
+# gh auth status dumps
+**/auth.txt
