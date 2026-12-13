@@ -86,3 +86,6 @@ workspace/
 
 # gh auth status dumps
 **/auth.txt
+
+# payload: root manifest (rebuilt by tooling)
+/manifest.json
