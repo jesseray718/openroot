@@ -4,6 +4,14 @@ Local-first knowledge pods: SHA-256-sealed corpora, FTS5 + Nomic hybrid retrieva
 
 Site: [OpenRoot overview](https://jesseray718.github.io/openroot/) · [Open the OpenRoot Chain Viewer](https://screenshot-to-scene-9489.lovable.app)
 
+## Why it matters
+
+OpenRoot pairs a receipts-first knowledge commons (sealed, chained, FTS-searchable pods) with
+open hardware for shelter: the Closed Thermal Loop - desiccant-dried air through a wet
+open-cell aerocement labyrinth into cold storage, through a solar absorber panel or a
+black-locust rocket mass heater into hot storage, pumped by nothing but stack effect.
+basis=design_intent; measurement protocols in docs/research/.
+
 ## What OpenRoot is
 
 One trunk for shelter, heat, and compute you can stand up on a phone and a used PC:
