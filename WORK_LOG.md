@@ -68,6 +68,10 @@ Title (from GitHub): chore(deps): bump actions/checkout from 4 to 7
 
 Title (from GitHub): fix: drop orphan gitlinks (Scorecard checkout failure)
 
+Live proof: v2 dossier 33ee4528...  VERDICT=MATCH; v1 flood-20261204T123144Z VERDICT=MATCH (plus two more).
+Root cause fixed: ensure_ascii asymmetry between recorders; raw-bytes hashing in conductor seal.
+Epoch boundary: pre-fix artifacts (ensure_ascii=True dossiers, hashless v1 flood workareas) mismatch by design.
+Next: pr_ship feat/dossier-hash-canon.
 ## 2026-12-04 — agape oscillator v1 live on two nodes (basis=measured)
 
 agape_oscillator_v1.py: 12 permaculture principles as 12 real measured actions,
@@ -318,3 +322,4 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
 ### 20261212T150001Z — sovereign oscillator chain receipt (basis=measured)
 - chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+2026-12-13T12:06:51Z PR #228 merged (squash f179825803b3e6d0a5dd6d25278e8bd2432a1c2f) — offline manual + QR bootstrap v2, chain head=195ab97ff74c7aaa rows=45, basis=measured
