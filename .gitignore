@@ -6,6 +6,7 @@ acre/
 autodossier_cache.db
 backups/
 *.bak
+*.bak.census*
 bench/receipts/outbox/
 bench/state/
 bot_loop.pid
@@ -14,6 +15,9 @@ bot_loop.pid
 cascade_telemetry.db
 /consolidation-backups/
 consolidation-backups/
+context_bridge/compost-2*.md
+context_bridge/court-v6-report-*.md
+context_bridge/permaculture-2*.md
 corpus/
 data/
 data/attic/
@@ -49,12 +53,14 @@ fts_index.db
 inbox/tidbit_manifest/high_value_paths.txt
 ledger/backups/
 ledger/query_corrections.lock
+ledger/receipts/ots/tip-*.jsonl
 *.lock
 *.log
 logs/
 logs_mesh_sync.out
 mesh/
 # nested repos that were committed as gitlinks without .gitmodules (never submodules)
+*.notpython.*
 openroot-dossier/
 oscillator/
 outbox/
