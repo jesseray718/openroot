@@ -323,3 +323,5 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 20261212T150001Z — sovereign oscillator chain receipt (basis=measured)
 - chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
 2026-12-13T12:06:51Z PR #228 merged (squash f179825803b3e6d0a5dd6d25278e8bd2432a1c2f) — offline manual + QR bootstrap v2, chain head=195ab97ff74c7aaa rows=45, basis=measured
+
+- 2026-12-13T12:15:05Z correction: PR #228 squash SHA recorded as f1798258 was WRONG (read from ghost 'origin'=openroot-dossier remote); true squash SHA = 8239e6af9acb9f05a1256cc58fd9df79b7620290. Earlier 'Everything up-to-date' pushes went to the dead dossier repo. basis=measured
