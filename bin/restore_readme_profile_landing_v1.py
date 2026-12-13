@@ -8,7 +8,7 @@
 import os, sys, platform, subprocess
 from datetime import datetime, timezone
 
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 
 def say(tag, msg): print(f"[{tag}] {msg}")

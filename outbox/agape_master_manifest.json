@@ -574,7 +574,7 @@
     "efficiency_pct": 41.7
   },
   "artifacts": [
-    "/home/jesse/openroot/outbox/aerodisc_casing.gcode",
-    "/home/jesse/openroot/.github/workflows/main.yml"
+    "$HOME/openroot/outbox/aerodisc_casing.gcode",
+    "$HOME/openroot/.github/workflows/main.yml"
   ]
 }

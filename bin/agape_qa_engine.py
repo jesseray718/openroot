@@ -8,12 +8,12 @@ OLLAMA    = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 EMBED_MDL = os.environ.get("EMBED_MODEL", "nomic-embed-text")
 CHAT_MDL  = os.environ.get("QA_MODEL", "qwen2.5-coder:7b")
 TOP_K     = int(os.environ.get("TOP_K", "5"))
-OUT       = "/home/jesse/openroot/data/universal_index"
+OUT       = "$HOME/openroot/data/universal_index"
 RAG_DB    = os.path.join(OUT, "agape_rag.db")
 TEXT_EXT  = {".py", ".md", ".txt", ".sh", ".json", ".rs", ".csv", ".tsv", ".yaml", ".yml", ".toml"}
 MAX_FILE  = 300_000      # bytes — skip monsters, they are build artifacts anyway
 CHUNK_SZ  = 1200         # chars per embedding chunk
-LIVE_ROOTS = ["/home/jesse/openroot", "/home/jesse/src/openroot"]
+LIVE_ROOTS = ["$HOME/openroot", "$HOME/src/openroot"]
 
 def canary(): print("[canary] paste intact | engine armed |", CHAT_MDL)
 

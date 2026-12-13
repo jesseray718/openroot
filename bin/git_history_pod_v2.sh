@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-[ -d /home/jesse/openroot ] || { echo "WRONG HOST - run on optiplex"; exit 1; }
+[ -d $HOME/openroot ] || { echo "WRONG HOST - run on optiplex"; exit 1; }
 MODE=${MODE:-live}
 TS=$(date -u +%Y%m%dT%H%M%SZ)
 OUT=$HOME/openroot/pods/git-history-$TS.pod.sqlite3
@@ -13,12 +13,12 @@ import hashlib, os, sqlite3, subprocess, sys
 mode, out, pods = sys.argv[1:5]
 
 repos = set()
-gh = "/home/jesse/github"
+gh = "$HOME/github"
 if os.path.isdir(gh):
     for d in sorted(os.listdir(gh)):
         if os.path.isdir(os.path.join(gh, d, ".git")):
             repos.add(os.path.abspath(os.path.join(gh, d)))
-repos.add("/home/jesse/openroot")
+repos.add("$HOME/openroot")
 
 total = 0; rows = []; seen = set()
 for repo in sorted(repos):

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # diag v2 — why did the thermal producer stop on 2026-11-07
 # read-only EXCEPT: restores or_health backup + one manual producer run
-cd /home/jesse/openroot || exit 0
+cd $HOME/openroot || exit 0
 set -u
 echo "============================================================"
 echo " DIAG v2  $(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -16,7 +16,7 @@ else
 fi
 echo ""
 echo "=== [2/6] does the cron target exist? ==="
-echo "cron runs: cd /home/jesse/openroot && bash run_ai_hybrid_loop_v1.sh >> outbox/ai_hybrid_loop/cron.log 2>&1"
+echo "cron runs: cd $HOME/openroot && bash run_ai_hybrid_loop_v1.sh >> outbox/ai_hybrid_loop/cron.log 2>&1"
 ls -la run_ai_hybrid_loop_v1.sh 2>/dev/null || echo "[FAIL] run_ai_hybrid_loop_v1.sh MISSING at repo root"
 ls -ld outbox 2>/dev/null || echo "[FAIL] outbox/ MISSING — cron redirect dies before the script runs"
 ls -ld data/outbox/ai_hybrid_loop 2>/dev/null && echo "[info] evidence dirs live under data/outbox/"

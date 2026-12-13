@@ -207,7 +207,7 @@ def main() -> int:
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     loc_p = sub.add_parser("locate", help="Find candidate pathway files and verifier scripts")
-    loc_p.add_argument("--search-root", type=Path, default=Path("/home/jesse/openroot"))
+    loc_p.add_argument("--search-root", type=Path, default=Path("$HOME/openroot"))
 
     seal_p = sub.add_parser("seal", help="Seal payload + hashes + verifier code into one bundle JSON")
     seal_p.add_argument("--pathway", type=Path, required=True, help="Path to pathway JSONL/JSON file")

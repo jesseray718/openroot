@@ -22,7 +22,7 @@ import hashlib, json, os, statistics, sqlite3, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/home/jesse/openroot")
+ROOT = Path("$HOME/openroot")
 DB = ROOT / "data/lessons.db"
 WORKROOT = ROOT / "workareas"
 CANARY = "WINFUSEV1"

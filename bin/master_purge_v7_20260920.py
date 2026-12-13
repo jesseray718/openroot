@@ -5,7 +5,7 @@
 #      via PATCH, then master delete through same mechanism
 # DRY-RUN default; CONFIRM=1 executes.
 import os, subprocess, datetime, pathlib, sys
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 CONFIRM = (os.environ.get("CONFIRM", "0") == "1")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 os.chdir(OPENROOT)

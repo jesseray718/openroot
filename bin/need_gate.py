@@ -25,7 +25,7 @@ def pane():
     home = str(Path.home())
     if home.startswith("/data/data/com.termux"):
         return "A15"
-    if home == "/home/jesse":
+    if home == "$HOME":
         return "SSH"
     return "OTHER"
 

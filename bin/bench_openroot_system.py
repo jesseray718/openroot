@@ -305,7 +305,7 @@ def main() -> int:
     parser.add_argument(
         "--inspect-sh",
         type=Path,
-        default=Path("/home/jesse/openroot/bin/inspect_workspace.sh"),
+        default=Path("$HOME/openroot/bin/inspect_workspace.sh"),
         help="Path to inspect_workspace.sh",
     )
     parser.add_argument("--samples", type=int, nargs="+", default=[120, 1000, 5000], help="Sample counts")

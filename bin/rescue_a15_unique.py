@@ -49,10 +49,10 @@ size_mb = TARBALL.stat().st_size / 1e6
 print(f"[rescue] tarball: {TARBALL} ({size_mb:.1f} MB)")
 
 # push to OptiPlex (phone->optiplex SSH is your reliable direction)
-r = subprocess.run(["scp", str(TARBALL), "optiplex:/home/jesse/openroot/data/"],
+r = subprocess.run(["scp", str(TARBALL), "optiplex:$HOME/openroot/data/"],
                    capture_output=True, text=True, timeout=300)
 if r.returncode == 0:
-    print("[rescue] pushed to optiplex:/home/jesse/openroot/data/ — "
+    print("[rescue] pushed to optiplex:$HOME/openroot/data/ — "
           "at-risk corpus now has 2-node redundancy")
 else:
     print(f"[warn] scp failed: {r.stderr.strip()[:200]}")

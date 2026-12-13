@@ -4,7 +4,7 @@
 sha256(shape)-keyed solution cache; recurrence = instant non-recompute restore."""
 import sys, os, re, sqlite3, hashlib, datetime
 
-ROOT = "/home/jesse/openroot"
+ROOT = "$HOME/openroot"
 DB = ROOT + "/data/mistakes.db"
 SOLDIR = ROOT + "/context_bridge/mistake_solutions"
 

@@ -8,7 +8,7 @@ import hashlib
 from pathlib import Path
 from datetime import datetime
 
-ROOT = Path("/home/jesse/openroot")
+ROOT = Path("$HOME/openroot")
 TODO_PATH = ROOT / "MASTER_TODO.md"
 GOALS_PATH = ROOT / "GOALS.md"
 HANDBOOK_PATH = ROOT / "HANDBOOK" / "USER_GUIDE.md"
@@ -78,14 +78,14 @@ J_useful per J_human (eta).
 ## System Map
 | Component | Location | Purpose |
 |-----------|----------|---------|
-| Axiom Engine | /home/jesse/src/openroot/ | Axioms, definitions, theorem proving (JSONL + SHA256 chains) |
-| Synthesis | /home/jesse/src/openroot/synthesis/synthesis.py | Contributions blockchain, capability registry |
-| Canonical Index | /home/jesse/openroot/canonical_index.db | SQLite knowledge base |
+| Axiom Engine | $HOME/src/openroot/ | Axioms, definitions, theorem proving (JSONL + SHA256 chains) |
+| Synthesis | $HOME/src/openroot/synthesis/synthesis.py | Contributions blockchain, capability registry |
+| Canonical Index | $HOME/openroot/canonical_index.db | SQLite knowledge base |
 | Thermal Calc | OpenCell-Thermal-System | Opencell absorber, labyrinth, Stirling sims |
-| Context Bridge | /home/jesse/openroot/context_bridge/ | Session handoffs with SHA256 seals |
+| Context Bridge | $HOME/openroot/context_bridge/ | Session handoffs with SHA256 seals |
 
 ## Directory Structure
-    /home/jesse/openroot/
+    $HOME/openroot/
     ├── bin/               # Executable scripts (onepass_v2.sh, agent.sh, etc.)
     ├── data/              # Handoffs, vault extracts, remine logs
     ├── HANDBOOK/          # This guide
@@ -106,7 +106,7 @@ Usage: AGENT_MODEL=openroot-coder bash bin/agent.sh <spec>
 
 ### synthesis.py
 Purpose: Capability registry, questionnaires, grants, contributions ledger.
-Paths (both nodes): /home/jesse/src/openroot/synthesis/synthesis.py and
+Paths (both nodes): $HOME/src/openroot/synthesis/synthesis.py and
 /data/data/com.termux/files/home/src/openroot/synthesis/synthesis.py
 
 ## Verification Gates

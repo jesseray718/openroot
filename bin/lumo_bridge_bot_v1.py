@@ -28,7 +28,7 @@ import hashlib, json, os, re, shutil, sqlite3, subprocess, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/home/jesse/openroot")
+ROOT = Path("$HOME/openroot")
 CANARY = "BRIDGEBOTV1"
 TRANSIENT = ("timeout", "connection refused", "timed out", "temporary failure",
              "urlopen error", "connection reset", "no route to host")

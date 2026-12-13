@@ -4,8 +4,8 @@
 import os, json, sqlite3, hashlib, glob, sys, time, urllib.request
 
 RUN_MODE = "EXECUTE" if os.environ.get("ASSIGN") == "1" else "DRY-RUN"
-OUT      = "/home/jesse/openroot/data/asset_inventory"
-ROOTS    = ["/home/jesse/openroot", "/home/jesse/src/openroot"]
+OUT      = "$HOME/openroot/data/asset_inventory"
+ROOTS    = ["$HOME/openroot", "$HOME/src/openroot"]
 OLLAMA   = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 CODER    = os.environ.get("CODER_MODEL", "qwen2.5-coder:7b")
 GRADER   = os.environ.get("GRADER_MODEL", "llama3.2:3b")

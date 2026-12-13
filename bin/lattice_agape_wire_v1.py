@@ -11,10 +11,10 @@ import hashlib, json, math, os, sqlite3, time
 from pathlib import Path
 from collections import defaultdict
 
-ROOT = Path("/home/jesse/openroot")
-POD  = Path("/home/jesse/pods/search/run_optiplex_4/pod.sqlite3")
-OUT  = Path("/home/jesse/pods/search/lattice_wire_receipt.json")
-V6   = Path("/home/jesse/agape_pod_search_v6.py")
+ROOT = Path("$HOME/openroot")
+POD  = Path("$HOME/pods/search/run_optiplex_4/pod.sqlite3")
+OUT  = Path("$HOME/pods/search/lattice_wire_receipt.json")
+V6   = Path("$HOME/agape_pod_search_v6.py")
 
 # ── Mathematical primitives ──────────────────────────────────────────────
 # R = 1.0  → zero coordination cost (Agape)
@@ -72,8 +72,8 @@ def P03_obtain_a_yield(con, question: str) -> dict:
 
 def P04_self_regulation(con) -> dict:
     """Feedback: HELD-style regression surface exists and is countable."""
-    held = Path("/home/jesse/pods/search/gold_held.tsv")
-    gold = Path("/home/jesse/pods/search/gold.tsv")
+    held = Path("$HOME/pods/search/gold_held.tsv")
+    gold = Path("$HOME/pods/search/gold.tsv")
     return {
         "held_exists": held.is_file(),
         "held_lines": sum(1 for l in held.open() if l.strip() and not l.startswith("#")) if held.is_file() else 0,
@@ -84,7 +84,7 @@ def P04_self_regulation(con) -> dict:
 def P05_renewable(con) -> dict:
     """Prefer living tree over archive extracts (path-priority observation)."""
     live = con.execute(
-        "SELECT count(*) FROM files WHERE path LIKE '/home/jesse/openroot/bin/%'"
+        "SELECT count(*) FROM files WHERE path LIKE '$HOME/openroot/bin/%'"
     ).fetchone()[0]
     dossier = con.execute(
         "SELECT count(*) FROM files WHERE path LIKE '%openroot-dossier%'"
@@ -121,7 +121,7 @@ def P08_integrate_not_segregate(con) -> dict:
         "SELECT count(*) FROM files WHERE path LIKE '%/a15/%' OR path LIKE '%Termux%' OR path LIKE '%sdcard%'"
     ).fetchone()[0]
     opti = con.execute(
-        "SELECT count(*) FROM files WHERE path LIKE '/home/jesse/openroot/%'"
+        "SELECT count(*) FROM files WHERE path LIKE '$HOME/openroot/%'"
     ).fetchone()[0]
     return {"a15_related": a15ish, "optiplex_tree": opti}
 

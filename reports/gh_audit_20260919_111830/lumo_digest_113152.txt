@@ -112,7 +112,7 @@ aerocement|thesis-restructure
 
 -- run log tail (last 25 lines)
 nohup: ignoring input
-[gate] start 2026-09-19T16:18:30Z CONFIRM=0 -> /home/jesse/openroot/reports/gh_audit_20260919_111830
+[gate] start 2026-09-19T16:18:30Z CONFIRM=0 -> $HOME/openroot/reports/gh_audit_20260919_111830
 [banked] inventory: 46 repos (default branches resolved, not assumed)
 [gate] scanning openroot
 [gate] scanning und-protocol

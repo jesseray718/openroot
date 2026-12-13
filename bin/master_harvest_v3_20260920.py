@@ -2,7 +2,7 @@
 # master_harvest_v3_20260920.py — READ-ONLY. Classify compare failures, bank master head
 # SHAs, hunt openroot master for the lost "todo automation v2.0" commit. Mutates NOTHING.
 import json, os, subprocess, sys, datetime, hashlib, pathlib
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 os.chdir(OPENROOT)
 print("[canary] OPENROOT-master-harvest-v3-20260920 paste intact")

@@ -2,8 +2,8 @@
 # bench_lite_v1.sh — Appendix-F stratified mini-bench, record-only.
 # Gates: pod present, ollama reachable, pipeline present. Receipts after.
 set -euo pipefail
-ROOT=${OPENROOT:-/home/jesse/openroot}
-POD=${POD:-/home/jesse/pods/cheatsheets-20261128-045116.pod.sqlite3}
+ROOT=${OPENROOT:-$HOME/openroot}
+POD=${POD:-$HOME/pods/cheatsheets-20261128-045116.pod.sqlite3}
 OLLAMA=${OLLAMA_URL:-http://127.0.0.1:11434}
 MODELS=${BENCH_MODELS:-"qwen2.5:3b granite4:1b"}
 ONLY=${BENCH_QUESTIONS:-}   # e.g. "Q01 Q05 Q10" for smoke runs

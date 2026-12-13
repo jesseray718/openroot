@@ -365,7 +365,7 @@ drawings and specs, hash-sealed, instead of verbal performances.
   `/api/version`); models present: `qwen2.5-coder:0.5b` (fresh) and
   `qwen2.5:1.5b` (2 weeks old). Default script model `smollm2:1.7b` NOT
   present — must set `MODELS_TRY` or pull it.
-- **Portability patch:** all four hardcoded `/home/jesse` sites in the driver
+- **Portability patch:** all four hardcoded `$HOME` sites in the driver
   replaced with `$HOME` forms (commit `7515ff0`; driver was previously
   untracked — this commit also brought it into the repo for the first time).
 - **Heredoc path bug (caught before runtime):** the sed produced broken

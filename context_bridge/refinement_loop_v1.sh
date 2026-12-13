@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eu
 export OLLAMA_HOST=http://localhost:11434
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 print_stage() { printf '[%s] %s\n' "$1" "$2"; }
 log_lesson() {
@@ -44,8 +44,8 @@ loop_until_pass() {
         attempt=$((attempt + 1))
         print_stage "attempt" "$attempt/$max_attempts"
         
-        if doc_exists "/home/jesse/openroot/data/${doc_ref}.txt"; then
-            context=$(cat "/home/jesse/openroot/data/${doc_ref}.txt" | head -50)
+        if doc_exists "$HOME/openroot/data/${doc_ref}.txt"; then
+            context=$(cat "$HOME/openroot/data/${doc_ref}.txt" | head -50)
         else
             context="NO_PREVIOUS_CONTEXT"
         fi
@@ -56,7 +56,7 @@ loop_until_pass() {
         
         print_stage "grade" "$grade"
         
-        echo "$content" > "/home/jesse/openroot/data/${doc_ref}_attempt${attempt}.txt"
+        echo "$content" > "$HOME/openroot/data/${doc_ref}_attempt${attempt}.txt"
         
         sqlite3 data/refinement.db "INSERT INTO iterations (doc_ref, attempt, content, grade) VALUES ('$doc_ref', $attempt, '$(echo "$content" | sed "s/'/''/g")', '$grade')"
         
@@ -81,7 +81,7 @@ loop_until_pass() {
         return 1
     fi
     
-    mv "/home/jesse/openroot/data/${doc_ref}_attempt${attempt}.txt" "/home/jesse/openroot/docs/${doc_ref}.md"
+    mv "$HOME/openroot/data/${doc_ref}_attempt${attempt}.txt" "$HOME/openroot/docs/${doc_ref}.md"
     print_stage "banked" "docs/${doc_ref}.md"
     return 0
 }

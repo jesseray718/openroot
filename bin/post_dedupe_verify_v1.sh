@@ -12,7 +12,7 @@ test -f "$QUAR/QUARANTINE_MANIFEST.json" && { echo "  OK manifest present"; PASS
 echo "== 2. Move targets actually absent from old paths =="
 python3 - <<'PY'
 import json, pathlib, sys
-q = pathlib.Path("/home/jesse/quarantine/pod_dedupe_20261202T031217Z")
+q = pathlib.Path("$HOME/quarantine/pod_dedupe_20261202T031217Z")
 m = json.loads((q / "QUARANTINE_MANIFEST.json").read_text())
 gone = [r for r in m if not pathlib.Path(r["moved_from"]).exists()]
 still = [r for r in m if pathlib.Path(r["moved_from"]).exists()]
@@ -33,7 +33,7 @@ PY
 echo "== 3. Canonical keepers still openable as sqlite =="
 python3 - <<'PY'
 import json, pathlib, sqlite3, sys
-d = json.loads(pathlib.Path("/home/jesse/openroot/receipts/pod_dedupe_20261202T031736Z.json").read_text())
+d = json.loads(pathlib.Path("$HOME/openroot/receipts/pod_dedupe_20261202T031736Z.json").read_text())
 keeps = sorted(set(p["keep"] for p in d["plan"]))
 bad = 0
 for k in keeps:

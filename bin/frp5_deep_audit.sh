@@ -4,7 +4,7 @@
 set -euo pipefail
 export GIT_PAGER=cat
 
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 CANARY="[canary] frp5 paste intact"
 
 cd "$REPO"

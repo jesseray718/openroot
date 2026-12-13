@@ -24,7 +24,7 @@ class ShellWorkflowTests(unittest.TestCase):
 
     def stage_script(self, name):
         source = (REPO_ROOT / "bin" / name).read_text()
-        source = source.replace("cd /home/jesse/openroot", 'cd "${OPENROOT_TEST_ROOT:-/home/jesse/openroot}"')
+        source = source.replace("cd $HOME/openroot", 'cd "${OPENROOT_TEST_ROOT:-$HOME/openroot}"')
         destination = self.bin_dir / name
         destination.write_text(source)
         destination.chmod(0o755)

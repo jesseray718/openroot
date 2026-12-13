@@ -4,7 +4,7 @@
 # Jesse Ray / OpenRoot | v1.0 | pairs with universal_index_pipeline.py
 import os, json, glob, sqlite3, hashlib, tarfile, zipfile, time, sys
 
-OUT   = "/home/jesse/openroot/data/universal_index"
+OUT   = "$HOME/openroot/data/universal_index"
 STAGE = os.path.join(OUT, "unpacked")
 
 def sha256_file(p):

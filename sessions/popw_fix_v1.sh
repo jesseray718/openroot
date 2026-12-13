@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -uo pipefail   # not -e: gather all findings in one pass
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 echo "=== [1/4] fix intel-rapel typo in popw_rapl_ots.sh ==="
 if grep -q "intel-rapel" popw_rapl_ots.sh; then

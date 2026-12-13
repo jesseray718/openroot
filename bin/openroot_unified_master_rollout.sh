@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
-cd /home/jesse/openroot
-export ROOT=/home/jesse/openroot
+cd $HOME/openroot
+export ROOT=$HOME/openroot
 export CORE_IP=100.122.169.43
 TS=$(date -u +%Y%m%dT%H%M%SZ)
 LOG=workareas/compost_logs/unified_master_${TS}.log

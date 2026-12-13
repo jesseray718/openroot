@@ -5,7 +5,7 @@
 # [canary] repo_clean_v1_CANARY_MARKER
 set -euo pipefail
 export GIT_PAGER=cat PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 CONFIRM="${CONFIRM:-0}"
 cd "$REPO"
 say(){ printf '[%s] %s\n' "$1" "$2"; }

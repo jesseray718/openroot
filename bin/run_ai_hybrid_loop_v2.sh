@@ -19,15 +19,15 @@ python3 bin/popw_thermal_ledger.py init >/dev/null
   echo "- host: $(hostname)"
   echo "- root: $ROOT"
   echo "- models: $MODELS_TRY"
-  echo "- pods dir: $(ls -d /home/jesse/pods 2>/dev/null || echo absent)"
+  echo "- pods dir: $(ls -d $HOME/pods 2>/dev/null || echo absent)"
   echo "- fulltext state: $(ls -d $HOME/.local/state/openroot-fulltext-v2 2>/dev/null || echo absent)"
 } > "$RECEIPT"
 
 echo "[v2] discovery against live pods + fulltext indexes"
 python3 - << 'PY'
 import json, os, time, urllib.request, sqlite3, re, collections, pathlib
-ROOT = pathlib.Path("/home/jesse/openroot")
-PODS = pathlib.Path("/home/jesse/pods")
+ROOT = pathlib.Path("$HOME/openroot")
+PODS = pathlib.Path("$HOME/pods")
 FTS_STATE = pathlib.Path.home() / ".local/state/openroot-fulltext-v2"
 MODELS = os.environ.get("MODELS_TRY", "qwen2.5-coder:0.5b").split()
 NQ = int(os.environ.get("NQ", "1"))
@@ -41,7 +41,7 @@ if FTS_STATE.exists():
         p = FTS_STATE / name
         if p.is_file():
             candidates.append(str(p))
-# 2. any pod.db under /home/jesse/pods
+# 2. any pod.db under $HOME/pods
 if PODS.exists():
     for p in sorted(PODS.rglob("pod.db")):
         candidates.append(str(p))
@@ -178,7 +178,7 @@ PY
 # Write PoPW record from the travel result
 python3 - << PY
 import json, pathlib, subprocess, os
-ROOT = pathlib.Path("/home/jesse/openroot")
+ROOT = pathlib.Path("$HOME/openroot")
 run = pathlib.Path(os.environ["RUN"])
 travel_path = run / "travel.json"
 if not travel_path.exists():
@@ -209,6 +209,6 @@ python3 bin/popw_thermal_ledger.py tip >> "$RECEIPT"
 echo "[v2] receipt: $RECEIPT"
 python3 bin/popw_thermal_ledger.py verify
 echo "[v2] cycle sealed next to pods"
-ls -la /home/jesse/pods 2>/dev/null | head -8 || echo "no /home/jesse/pods yet"
+ls -la $HOME/pods 2>/dev/null | head -8 || echo "no $HOME/pods yet"
 ls -la "$HOME/.local/state/openroot-fulltext-v2"/*.pod.sqlite3 2>/dev/null | head -5 || echo "no fulltext pods yet"
 exit 0

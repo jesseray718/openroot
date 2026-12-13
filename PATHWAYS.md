@@ -21,7 +21,7 @@ Evidence (sealed by hash):
 
 | file | bytes | sha256 |
 |---|---|---|
-| `/home/jesse/openroot/data/friction_report.json` | 444951 | `316c2a896960206d9d20ec71872e70d9...` |
+| `$HOME/openroot/data/friction_report.json` | 444951 | `316c2a896960206d9d20ec71872e70d9...` |
 
 ## #2 — friction-20261103-high-anchors
 
@@ -40,7 +40,7 @@ Evidence (sealed by hash):
 
 | file | bytes | sha256 |
 |---|---|---|
-| `/home/jesse/openroot/data/friction_report.json` | 445356 | `56f813d13dc36f5e71647ec865b52724...` |
+| `$HOME/openroot/data/friction_report.json` | 445356 | `56f813d13dc36f5e71647ec865b52724...` |
 
 ## #3 — ai-hybrid-force-fractal-20261104T124203Z
 
@@ -61,9 +61,9 @@ Evidence (sealed by hash):
 
 | file | bytes | sha256 |
 |---|---|---|
-| `/home/jesse/openroot/outbox/ai_hybrid_loop/20261104T124203Z/friction_report.json` | 250670 | `8542ca084f9b43829875a376dafa66b2...` |
-| `/home/jesse/openroot/outbox/ai_hybrid_loop/20261104T124203Z/QUESTION_TRAVEL.json` | 871 | `5f5bd9a33e56d69830aed85a9d2a2513...` |
-| `/home/jesse/openroot/outbox/ai_hybrid_loop/20261104T124203Z/PODS_FRACTAL.json` | 3752 | `c176709d442d14ca12f52617b4c16b75...` |
+| `$HOME/openroot/outbox/ai_hybrid_loop/20261104T124203Z/friction_report.json` | 250670 | `8542ca084f9b43829875a376dafa66b2...` |
+| `$HOME/openroot/outbox/ai_hybrid_loop/20261104T124203Z/QUESTION_TRAVEL.json` | 871 | `5f5bd9a33e56d69830aed85a9d2a2513...` |
+| `$HOME/openroot/outbox/ai_hybrid_loop/20261104T124203Z/PODS_FRACTAL.json` | 3752 | `c176709d442d14ca12f52617b4c16b75...` |
 
 ## #4 — intensity-chain-20261105T070124Z
 
@@ -84,8 +84,8 @@ Evidence (sealed by hash):
 
 | file | bytes | sha256 |
 |---|---|---|
-| `/home/jesse/openroot/outbox/intensity_chain_20261105T070124Z/INTENSITY_CHAIN.json` | 5273 | `09bcadcd3818a19850669a31de0d24e1...` |
-| `/home/jesse/openroot/outbox/intensity_chain_20261105T070124Z/CHAIN_RECEIPT.md` | 1236 | `7d92118d1273a737351a1ee1faef1fc6...` |
+| `$HOME/openroot/outbox/intensity_chain_20261105T070124Z/INTENSITY_CHAIN.json` | 5273 | `09bcadcd3818a19850669a31de0d24e1...` |
+| `$HOME/openroot/outbox/intensity_chain_20261105T070124Z/CHAIN_RECEIPT.md` | 1236 | `7d92118d1273a737351a1ee1faef1fc6...` |
 
 ---
 

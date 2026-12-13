@@ -7,7 +7,7 @@
 import os, subprocess, sys, platform
 from math import pi, sqrt
 
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 
 def say(tag, msg): print(f"[{tag}] {msg}")

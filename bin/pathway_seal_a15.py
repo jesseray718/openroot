@@ -194,7 +194,7 @@ def main() -> int:
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     p_find = sub.add_parser("find", help="List candidate pathway files under a directory")
-    p_find.add_argument("--root", type=Path, default=Path("/home/jesse/openroot"))
+    p_find.add_argument("--root", type=Path, default=Path("$HOME/openroot"))
 
     p_seal = sub.add_parser("seal", help="Seal payload + digests/Merkle + verifier code into one JSON bundle")
     p_seal.add_argument("--pathway", type=Path, required=True)

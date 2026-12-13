@@ -10,8 +10,8 @@ OLLAMA    = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 BIG_MDL   = os.environ.get("BIG_MODEL",  "qwen2.5-coder:7b")
 SMALL_MDL = os.environ.get("SMALL_MODEL", "qwen2.5:3b")
 ROUNDS    = int(os.environ.get("ROUNDS", "5"))
-OUT_DIR   = "/home/jesse/openroot/data/symposium"
-RAG_DB    = "/home/jesse/openroot/data/universal_index/agape_rag.db"
+OUT_DIR   = "$HOME/openroot/data/symposium"
+RAG_DB    = "$HOME/openroot/data/universal_index/agape_rag.db"
 REPORT    = os.path.join(OUT_DIR, "leverage_report_" +
                          datetime.now().strftime("%Y%m%d_%H%M%S") + ".md")
 

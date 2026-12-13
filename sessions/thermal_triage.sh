@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # thermal producer triage — read-only
-cd /home/jesse/openroot || exit 0
+cd $HOME/openroot || exit 0
 echo "--- thermal triage $(date -u +%Y-%m-%dT%H:%M:%SZ) ---"
 echo "[1] scripts referencing popw_thermal.jsonl:"
 grep -rln "popw_thermal.jsonl" --include="*.sh" --include="*.py" --include="*.js" . 2>/dev/null | grep -v thermal_triage | head -n 8

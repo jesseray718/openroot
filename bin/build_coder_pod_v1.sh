@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 POD=~/pods/coder_stack
 mkdir -p "$POD"/{linux,tailscale,python3,mesh,ethical_hacking,esp32,ideas}
 cat > "$POD/README.md" <<MD

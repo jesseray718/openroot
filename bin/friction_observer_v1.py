@@ -19,7 +19,7 @@ Findings (v1):
 
 Usage:
   python3 bin/friction_observer_v1.py
-  python3 bin/friction_observer_v1.py --root /home/jesse/openroot
+  python3 bin/friction_observer_v1.py --root $HOME/openroot
   python3 bin/friction_observer_v1.py --write-ledger data/friction_ledger.jsonl
   python3 bin/friction_observer_v1.py --json friction_report.json
   python3 bin/friction_observer_v1.py --self-test
@@ -35,7 +35,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-DEFAULT_ROOT = Path("/home/jesse/openroot")
+DEFAULT_ROOT = Path("$HOME/openroot")
 MAX_FILES = 4000
 MAX_FILE_BYTES = 300_000
 MAX_TOTAL_BYTES = 80_000_000

@@ -13,13 +13,13 @@ TS = datetime.now(timezone.utc).isoformat()
 def pane():
     h = str(Path.home())
     if h.startswith("/data/data/com.termux"): return "A15"
-    if h == "/home/jesse": return "SSH"
+    if h == "$HOME": return "SSH"
     return "OTHER"
 
 def die(msg): print(f"[gate] REFUSE: {msg}", file=sys.stderr); sys.exit(1)
 
 P = pane()
-ROOT = Path("/data/data/com.termux/files/home/openroot") if P == "A15" else Path("/home/jesse/openroot")
+ROOT = Path("/data/data/com.termux/files/home/openroot") if P == "A15" else Path("$HOME/openroot")
 OUTDIR = Path("/storage/emulated/0/openroot/outbox") if P == "A15" else ROOT / "outbox"
 DATADIR = ROOT / "data"
 for d in (ROOT / "bin", OUTDIR, DATADIR): d.mkdir(parents=True, exist_ok=True)

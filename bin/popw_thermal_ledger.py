@@ -3,7 +3,7 @@
 import json, hashlib, time, os, sys, pathlib
 from datetime import datetime, timezone
 
-ROOT = pathlib.Path(os.environ.get("OPENROOT_ROOT", "/home/jesse/openroot")).resolve()
+ROOT = pathlib.Path(os.environ.get("OPENROOT_ROOT", "$HOME/openroot")).resolve()
 LEDGER = ROOT / "ledger" / "popw_thermal.jsonl"
 NEWTON = ROOT / "ledger" / "newton_chain.jsonl"
 

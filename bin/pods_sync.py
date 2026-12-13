@@ -9,8 +9,8 @@ Sites (auto by pane):
   A15 live   /data/data/com.termux/files/home/pods
              /data/data/com.termux/files/home/openroot/pods
   A15 mirror /storage/emulated/0/openroot/pods                   (sdcard)
-  SSH live   /home/jesse/pods
-             /home/jesse/openroot/pods
+  SSH live   $HOME/pods
+             $HOME/openroot/pods
   SSH mirror /media/jesse/*/pods and /run/media/jesse/*/pods     (USB)
 
 Policy:
@@ -39,11 +39,11 @@ TS = time.strftime("%Y%m%dT%H%M%S") + "-" + str(os.getpid())
 BIG_DEFAULT = 64 * 1024 * 1024
 
 A15_HOME = "/data/data/com.termux/files/home"
-BOX_HOME = "/home/jesse"
+BOX_HOME = "$HOME"
 SDCARD_PODS = "/storage/emulated/0/openroot/pods"
 REMOTE_KEY = "/data/data/com.termux/files/home/.ssh/id_ed25519_optiplex"
-REMOTE_SELF = "/home/jesse/openroot/bin/pods_sync.py"
-REMOTE_LIVE_CANDIDATES = ["/home/jesse/pods", "/home/jesse/openroot/pods"]
+REMOTE_SELF = "$HOME/openroot/bin/pods_sync.py"
+REMOTE_LIVE_CANDIDATES = ["$HOME/pods", "$HOME/openroot/pods"]
 
 MEANING = {0: "clean", 1: "copy/verify failures", 2: "conflicts parked (human gate)",
            3: "remote unreachable"}

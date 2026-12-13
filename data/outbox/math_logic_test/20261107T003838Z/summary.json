@@ -33,6 +33,6 @@
     "qwen3:1.7b",
     "smollm2:1.7b"
   ],
-  "db": "/home/jesse/.local/state/openroot-fulltext-v2/knowledge.pod.sqlite3",
+  "db": "$HOME/.local/state/openroot-fulltext-v2/knowledge.pod.sqlite3",
   "suite": "math_science_logic_100_first12"
 }

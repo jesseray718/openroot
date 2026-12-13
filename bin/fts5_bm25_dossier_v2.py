@@ -8,8 +8,8 @@ STOPWORDS = {
     "by", "from", "into", "that", "this", "it", "as", "at", "be", "can"
 }
 PREFER_WEIGHTS = [
-    ("/home/jesse/openroot/bin/", 1.5),
-    ("/home/jesse/openroot/", 1.3),
+    ("$HOME/openroot/bin/", 1.5),
+    ("$HOME/openroot/", 1.3),
     ("cheatsheets", 1.25),
     ("knowledge.pod.sqlite3", 1.2),
 ]

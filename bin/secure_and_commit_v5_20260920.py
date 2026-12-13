@@ -4,7 +4,7 @@
 # DRY-RUN default; CONFIRM=1 executes commit. Human is the only commit gate before CONFIRM.
 import hashlib, pathlib, subprocess, datetime, os, sys
 
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 CONFIRM = (os.environ.get("CONFIRM", "0") == "1")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 os.chdir(OPENROOT)

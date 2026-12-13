@@ -8,7 +8,7 @@ import os
 import sys
 from unittest.mock import patch
 
-sys.path.insert(0, "/home/jesse/openroot/bin")
+sys.path.insert(0, "$HOME/openroot/bin")
 import llm_rag_integration
 
 class TestLLMRagIntegration(unittest.TestCase):

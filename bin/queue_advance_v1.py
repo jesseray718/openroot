@@ -6,7 +6,7 @@ comment via 7B, grades via 3B, gh posts only on CONFIRM=1. Dry-run default.
 import glob, json, os, re, subprocess, sys, time, urllib.request, sqlite3
 from datetime import datetime, timezone
 
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 CB = os.path.join(REPO, "context_bridge")
 OUT = os.path.join(REPO, "reports", "goals_draft")
 DB = os.path.join(REPO, "data", "queue_advance.db")

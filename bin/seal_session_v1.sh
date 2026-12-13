@@ -5,7 +5,7 @@
 # [canary] seal_session_v1_CANARY_MARKER
 set -euo pipefail
 export GIT_PAGER=cat PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 CONFIRM="${CONFIRM:-0}"
 cd "$REPO"
 say(){ printf '[%s] %s\n' "$1" "$2"; }
@@ -50,7 +50,7 @@ if grep -q '\[PHOTO\]' README.md 2>/dev/null; then
 else
   python3 - <<'PY_PHOTO'
 import re
-p = "/home/jesse/openroot/README.md"
+p = "$HOME/openroot/README.md"
 try: lines = open(p, encoding="utf-8").read().split("\n")
 except FileNotFoundError:
     print("[held] no README.md — skip PHOTO slot"); raise SystemExit

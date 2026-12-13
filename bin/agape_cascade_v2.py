@@ -17,7 +17,7 @@ import json, math
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/home/jesse/openroot")
+ROOT = Path("$HOME/openroot")
 EPS = 1e-9
 ALPHA = 0.35          # production per unit of aggregate capability
 GENS = 25

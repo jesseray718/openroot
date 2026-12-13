@@ -3,7 +3,7 @@
 # classifies the obvious, isolates the ambiguous for 7B batches | read-only
 import json, glob, os, hashlib, sys
 
-INV = "/home/jesse/openroot/data/asset_inventory"
+INV = "$HOME/openroot/data/asset_inventory"
 newest = max(glob.glob(f"{INV}/inventory_manifest_*.json"), key=os.path.getmtime)
 print("[canary] paste intact | manifest:", newest)
 

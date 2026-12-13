@@ -2,7 +2,7 @@
 set -euo pipefail
 set -eu
 export GIT_PAGER=cat PAGER=cat
-cd /home/jesse/openroot
+cd $HOME/openroot
 echo "[canary-head] goals_rebuild_v4 paste intact"
 
 REM=context_bridge/session-20260918_015240.md

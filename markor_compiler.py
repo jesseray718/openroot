@@ -17,9 +17,9 @@ from typing import List, Tuple
 
 # Configuration
 DEFAULT_DAYS = 1
-DEFAULT_OUTPUT = "/home/jesse/openroot/context_bridge/markor_daily_compile.md"
+DEFAULT_OUTPUT = "$HOME/openroot/context_bridge/markor_daily_compile.md"
 DEFAULT_MARKOR_PATHS = [
-    "/home/jesse/markor_notes",              # Local sync path
+    "$HOME/markor_notes",              # Local sync path
     "/data/data/net.gs.markor/files",        # Android internal (requires root/Termux)
     "/storage/emulated/0/Markor",            # Android SD card
 ]

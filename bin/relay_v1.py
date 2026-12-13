@@ -11,7 +11,7 @@ elif os.path.isdir("/data/data/com.termux/files/home/openroot"):
     DB_PATH = ("/data/data/com.termux/files/home/openroot"
                "/data/relay.db")
 else:
-    DB_PATH = "/home/jesse/openroot/data/relay.db"
+    DB_PATH = "$HOME/openroot/data/relay.db"
 OLLAMA = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 OPENROUTER_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 

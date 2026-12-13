@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -uo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 echo "=== [1/4] roll back diag v1 auto-fixes ==="
 for f in bin/or_health.sh bin/commit-cleanup.sh; do

@@ -228,7 +228,7 @@ def main() -> int:
     ap.add_argument("--timeout-s", type=float, default=180.0, help="Timeout in seconds for local AI or llama pipe")
     ap.add_argument("--dossier-out", type=Path, default=None)
     ap.add_argument("--bundle-out", type=Path, default=Path("/tmp/answer_dossier_a15.json"))
-    ap.add_argument("--ledger", type=Path, default=Path("/home/jesse/openroot/openroot-dossier/answer_seal_ledger.jsonl"))
+    ap.add_argument("--ledger", type=Path, default=Path("$HOME/openroot/openroot-dossier/answer_seal_ledger.jsonl"))
     args = ap.parse_args()
 
     terms, fts_expr, dossier, query_ms = retrieve_bm25_dossier(

@@ -6,7 +6,7 @@
 # [canary] fix_planetary_commit_v2_CANARY_MARKER
 import os, subprocess, sys, platform
 
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 
 def say(tag, msg): print(f"[{tag}] {msg}")

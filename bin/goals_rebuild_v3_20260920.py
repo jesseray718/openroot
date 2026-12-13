@@ -4,7 +4,7 @@
 #          2) context_bridge/session-*.md (Sept-16 remnants)
 # Salvaged husks excluded — proven empty by v1. Cap: 100 lines.
 import pathlib, datetime, re
-OPENROOT = pathlib.Path("/home/jesse/openroot")
+OPENROOT = pathlib.Path("$HOME/openroot")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 print("[canary] OPENROOT-goals-rebuild-v3-20260920 paste intact")
 report = []

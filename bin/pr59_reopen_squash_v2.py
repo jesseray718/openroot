@@ -4,7 +4,7 @@
 import json, os, subprocess, sys
 
 CONFIRM = os.environ.get("CONFIRM") == "1"
-RD = "/home/jesse/openroot"
+RD = "$HOME/openroot"
 
 def sh(*args):
     r = subprocess.run(args, capture_output=True, text=True, cwd=RD)

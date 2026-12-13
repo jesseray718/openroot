@@ -2,7 +2,7 @@
 """
 openroot_large_file_cleanup.py
 Removes large files from git history (>100MB) and prepares repo for push.
-Run on OptiPlex: /home/jesse/openroot/
+Run on OptiPlex: $HOME/openroot/
 """
 
 import subprocess
@@ -11,7 +11,7 @@ import os
 import hashlib
 from pathlib import Path
 
-REPO_ROOT = Path("/home/jesse/openroot")
+REPO_ROOT = Path("$HOME/openroot")
 LARGE_FILE_THRESHOLD = 50 * 1024 * 1024  # 50MB warning threshold
 GITHUB_HARD_LIMIT = 100 * 1024 * 1024   # 100MB hard limit
 

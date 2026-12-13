@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # safe_metered_cycle.sh — gate the producer: ollama health x3 backoff + 50min spacing.
 set -euo pipefail
-STAMP=/home/jesse/openroot/logs/.last_cycle_epoch
+STAMP=$HOME/openroot/logs/.last_cycle_epoch
 NOW=$(date +%s)
 if [ -f "$STAMP" ]; then
     AGE=$(( NOW - $(cat "$STAMP") ))
@@ -14,5 +14,5 @@ for i in 1 2 3; do
     echo "[retry] ollama down, backoff $((2**i))s"; sleep $((2**i)); HEALTHY=0
 done
 [ "${HEALTHY:-0}" -eq 1 ] || { echo "[FAIL] ollama unreachable"; exit 1; }
-bash /home/jesse/openroot/sessions/popw_rapl_ots.sh
+bash $HOME/openroot/sessions/popw_rapl_ots.sh
 date +%s > "$STAMP"

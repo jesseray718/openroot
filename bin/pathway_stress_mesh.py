@@ -467,7 +467,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(
         description="Stress-test pathway deduplication, Stage 1 S/A/D tidbit Merkle sealing, and verification."
     )
-    parser.add_argument("--root", type=Path, default=Path("/home/jesse/openroot"), help="Workspace root for Stage 0 dedup")
+    parser.add_argument("--root", type=Path, default=Path("$HOME/openroot"), help="Workspace root for Stage 0 dedup")
     parser.add_argument("--stress-lines", type=int, default=10000, help="Synthetic pathway lines to seal & recompute")
     parser.add_argument("--bundle-out", type=Path, default=None, help="Optional output path for the sealed stress bundle")
     args = parser.parse_args()

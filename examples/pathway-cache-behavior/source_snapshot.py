@@ -33,7 +33,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-DEFAULT_ROOT = Path("/home/jesse/openroot")
+DEFAULT_ROOT = Path("$HOME/openroot")
 DEFAULT_LEDGER = "data/pathway_cache.jsonl"
 MAX_STEPS = 64
 MAX_STEP_CHARS = 2000

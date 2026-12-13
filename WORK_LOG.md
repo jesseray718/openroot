@@ -334,3 +334,8 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - **/auth.txt added to .gitignore.
 - Squash SHA: a42f0d8c561e3908c51fce4734e7a7328d8e9f9c. Gates: verify.sh PASS (incl. check_tracked_secrets.py), no ledger/ changes.
 - Follow-up filed: filename-based denylist for check_tracked_secrets.py (content scan cannot catch masked gh dumps).
+
+### 2026-12-13T22:29:00Z — PR #231 untrack payloads (basis: measured)
+- git rm --cached data/fts_index.db (22M) + manifest.json (5.9M); /manifest.json added to .gitignore.
+- Fresh-clone rebuild path: python3 bin/init_knowledge_db.py. Note: bare 'data/' gitignore rule blocked the data/README_PAYLOADS.md add; doc relocated to docs/RUNTIME_DATA.md (this PR).
+- Class fix queued: narrow bare 'data/' ignore rule. Squash SHA: 38b8fd2aa4b9db24f7da93b816b640e1190d697c.

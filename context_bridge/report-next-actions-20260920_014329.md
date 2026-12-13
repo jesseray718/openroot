@@ -60,16 +60,16 @@
 
 == STAGE 5 [goals-rebuild] draft from context_bridge remnants ==
 [held] drafts written (NOT committed — human is the only commit gate):
-  /home/jesse/openroot/GOALS.rebuild.20260920_014329.md
-  /home/jesse/openroot/MASTER_TODO.rebuild.20260920_014329.md
-  salvage: /home/jesse/openroot/data/salvaged_tasks_20260920_014329.txt
-review, then: git add -N '/home/jesse/openroot/GOALS.rebuild.20260920_014329.md' '/home/jesse/openroot/MASTER_TODO.rebuild.20260920_014329.md'; git diff; commit with provenance message
+  $HOME/openroot/GOALS.rebuild.20260920_014329.md
+  $HOME/openroot/MASTER_TODO.rebuild.20260920_014329.md
+  salvage: $HOME/openroot/data/salvaged_tasks_20260920_014329.txt
+review, then: git add -N '$HOME/openroot/GOALS.rebuild.20260920_014329.md' '$HOME/openroot/MASTER_TODO.rebuild.20260920_014329.md'; git diff; commit with provenance message
 
 == STAGE 6 [handoff] ==
-6e3b56e1140047f2aede0a0d87ef4136bbae0e9676d43f10ef4b60fc50649201  /home/jesse/openroot/GOALS.rebuild.20260920_014329.md
-8fcac38dd96750c430635c3bc2f5c6a32951970739b90e00f86b050e1214b747  /home/jesse/openroot/MASTER_TODO.rebuild.20260920_014329.md
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /home/jesse/openroot/data/salvaged_tasks_20260920_014329.txt
-530b3808f3d34761c405d5bf5562f41cddcbc47000178fd0caa06886b6483d3a  /home/jesse/openroot/context_bridge/report-next-actions-20260920_014329.md
+6e3b56e1140047f2aede0a0d87ef4136bbae0e9676d43f10ef4b60fc50649201  $HOME/openroot/GOALS.rebuild.20260920_014329.md
+8fcac38dd96750c430635c3bc2f5c6a32951970739b90e00f86b050e1214b747  $HOME/openroot/MASTER_TODO.rebuild.20260920_014329.md
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  $HOME/openroot/data/salvaged_tasks_20260920_014329.txt
+530b3808f3d34761c405d5bf5562f41cddcbc47000178fd0caa06886b6483d3a  $HOME/openroot/context_bridge/report-next-actions-20260920_014329.md
 
 ## Handoff 20260920_014329
 mode=execute0
@@ -77,4 +77,4 @@ git HEAD: 89563927
 verified: report + drafts + diagnostics above; mutations gated by CONFIRM
 broken: none encountered
 next: review GOALS draft -> commit; read CI diagnostics -> close-vs-fix 5 unstable PRs; reissue stack_gate v3.1
-[banked] report sealed: /home/jesse/openroot/context_bridge/report-next-actions-20260920_014329.md
+[banked] report sealed: $HOME/openroot/context_bridge/report-next-actions-20260920_014329.md

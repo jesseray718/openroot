@@ -4,9 +4,9 @@
 import os, sys, json, glob, sqlite3, hashlib, time
 
 RUN_MODE = "EXECUTE" if os.environ.get("INDEX") == "1" else "DRY-RUN"
-ROOTS    = ["/home/jesse/openroot", "/home/jesse/src/openroot"]
-ARCHIVE  = "/home/jesse/openroot/OpenRootArchives"
-OUT      = "/home/jesse/openroot/data/universal_index"
+ROOTS    = ["$HOME/openroot", "$HOME/src/openroot"]
+ARCHIVE  = "$HOME/openroot/OpenRootArchives"
+OUT      = "$HOME/openroot/data/universal_index"
 TS       = int(time.time())
 
 MODELS = {

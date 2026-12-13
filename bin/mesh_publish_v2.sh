@@ -2,7 +2,7 @@
 set -euo pipefail
 set -eu
 export GIT_PAGER=cat PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 cd "$REPO"
 echo "[canary-head] mesh_publish_v2 paste intact"
 

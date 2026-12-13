@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT=/home/jesse/openroot
+ROOT=$HOME/openroot
 RUN=$ROOT/workareas/quiz-$(date -u +%Y%m%dT%H%M%SZ)
 mkdir -p "$RUN"
 mkdir -p "$ROOT/corpus/briefings"
@@ -26,14 +26,14 @@ cat > "$BRIEF" << 'BEOF'
   100.122.169.43 alias jesse@. Two devices, one tailnet, Syncthing folders
   (termlogs48 one-way phone->optiplex, openroot, mp38w-wrryj, default ~/Sync) - paused
   for staged unpause.
-- Key paths (optiplex): /home/jesse/openroot (hub), lib/openroot_tidbit/ (sealing
+- Key paths (optiplex): $HOME/openroot (hub), lib/openroot_tidbit/ (sealing
   substrate: schema, seal, merkle, stage0), bin/cell_schema.py (pods; BLAKE2b-256
   mislabeled 'blake3'), pods/cells.pod.sqlite3 (canonical), receipts/stage0/,
   ledger/ads_sealed_chain.jsonl (tip 538ae73a... OTS-stamped),
   ledger/receipts/ots/, corpus/dossiers/, openroot-dossier/ (cloned repo, PRs #2-#6),
   workareas/<UTC-stamped>/, WORK_LOG.md (append-only receipts).
 - Doctrine: gate first, receipts after; never destroy (park/supersede); payload never
-  in git (tips+receipts in git); no pushed-history rewrites; no /home/jesse absolute
+  in git (tips+receipts in git); no pushed-history rewrites; no $HOME absolute
   paths in public files; every claim names basis (measured/estimate/hypothesis);
   Landauer quoted with bits AND temperature (298.15K, 4,648-bit per-op floor);
   digest-flow rule (pod cells BLAKE2b-256, tidbits BLAKE3, composed sets SHA-256);

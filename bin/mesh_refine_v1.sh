@@ -7,7 +7,7 @@ set -euo pipefail
 # Drafts are UNCOMMITTED — human is the only commit gate.
 set -eu
 export GIT_PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 TS=$(date +%Y%m%d_%H%M%S)
 DB=$REPO/data/mesh_refine_v1.db
 LLM=http://localhost:11434/api/generate

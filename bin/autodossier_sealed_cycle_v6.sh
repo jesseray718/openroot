@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT=/home/jesse/openroot
+ROOT=$HOME/openroot
 LOCK=/tmp/openroot_autodossier.lock
 exec 9>"$LOCK"
 if ! flock -n 9; then
@@ -37,14 +37,14 @@ export GEN_MODEL="$GENM" VFY_MODEL="$VFYM" PATHWAY="$PW"
 echo "[cycle] 2/4 seal dossier output as a tidbit..."
 python3 - "$RUN" << 'PYEOF'
 import sys, json, time, hashlib, os, subprocess
-sys.path.insert(0, "/home/jesse/openroot/lib")
+sys.path.insert(0, "$HOME/openroot/lib")
 from openroot_tidbit import Tidbit, Content, Provenance, Semantics, Dependencies, Energy, Receipt, Kind, Basis, seal_record, verify_seal
 run = sys.argv[1]
 raw = open(f"{run}/dossier_raw.json", "rb").read()
 sha = hashlib.sha256(raw).hexdigest()
 import blake3
 b3 = blake3.blake3(raw).hexdigest()
-commit = subprocess.run(["git", "-C", "/home/jesse/openroot", "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
+commit = subprocess.run(["git", "-C", "$HOME/openroot", "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
 tags = ["autodossier", "v6", "pathway=" + os.environ["PATHWAY"][:16], "gen=" + os.environ["GEN_MODEL"], "vfy=" + os.environ["VFY_MODEL"], "llm_output_unverified"]
 t = Tidbit(id="", version=1, kind=Kind.receipt,
     content=Content(path="dossier_raw.json", sha256=sha, blake3=b3, size=len(raw), mtime=time.time()),
@@ -65,7 +65,7 @@ python3 - "$RUN" << 'PYEOF'
 import sys, json, time, hashlib
 run = sys.argv[1]
 s = json.load(open(f"{run}/sealed_tidbit.json"))
-chain_path = "/home/jesse/openroot/ledger/ads_sealed_chain.jsonl"
+chain_path = "$HOME/openroot/ledger/ads_sealed_chain.jsonl"
 prev = ""
 try:
     prev = [json.loads(l) for l in open(chain_path) if l.strip()][-1]["self_hash"]
@@ -82,7 +82,7 @@ PYEOF
 echo "[cycle] 4/4 local replay: re-verify seal from disk alone..."
 python3 - "$RUN" << 'PYEOF'
 import sys, json
-sys.path.insert(0, "/home/jesse/openroot/lib")
+sys.path.insert(0, "$HOME/openroot/lib")
 from openroot_tidbit import verify_seal
 s = json.load(open(f"{sys.argv[1]}/sealed_tidbit.json"))
 ok = verify_seal(s, s["id"])
