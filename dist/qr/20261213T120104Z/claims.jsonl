@@ -1,0 +1,5 @@
+{"id":"sessions-chain","claim":"rows=45 head=195ab97ff74c7aaa, blake2b-256 hash-chained, 3 independent verifiers (py, js, a15)","basis":"measured"}
+{"id":"pods-searchable","claim":"103 pod files, FTS5, 3181 q/s measured 2026-12-13","basis":"measured"}
+{"id":"kai-gold","claim":"kai9000 gold corpus podded: 71 cells after 4.5x dedupe of 2283 candidates","basis":"measured"}
+{"id":"closed-thermal-loop","claim":"zero-powered-parts climate loop: blackbody panel + buried wet open-cell aerocement labyrinth + stack effect","basis":"design_claim"}
+{"id":"synergetic-calculus","claim":"surplus-of-whole-over-parts as primary measurable; OpenRoot as its instrument","basis":"design_claim"}
