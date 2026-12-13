@@ -328,3 +328,9 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - 2026-12-13T12:26Z correction: PR #228 squash SHA recorded as f1798258 was WRONG (read from ghost 'origin'=dead openroot-dossier remote). True squash = 8239e6af9acb9f05a1256cc58fd9df79b7620290. basis=measured
 ### 20261213T150001Z — sovereign oscillator chain receipt (basis=measured)
 - chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+
+### 2026-12-13T22:21:07Z — PR #230 auth-dump removal (basis: measured)
+- Removed analysis/frp5_*/github/auth.txt (gh auth status dumps; token masked by gh, pattern-verified before removal).
+- **/auth.txt added to .gitignore.
+- Squash SHA: a42f0d8c561e3908c51fce4734e7a7328d8e9f9c. Gates: verify.sh PASS (incl. check_tracked_secrets.py), no ledger/ changes.
+- Follow-up filed: filename-based denylist for check_tracked_secrets.py (content scan cannot catch masked gh dumps).
