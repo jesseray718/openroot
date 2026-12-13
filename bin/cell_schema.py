@@ -3,7 +3,7 @@
 import sqlite3, sys, hashlib, json, os
 
 CMD = sys.argv[1] if len(sys.argv) > 1 else ""
-DB = sys.argv[2] if len(sys.argv) > 2 else os.environ.get("CELL_DB", "/home/jesse/openroot/pods/cells.pod.sqlite3")
+DB = sys.argv[2] if len(sys.argv) > 2 else os.environ.get("CELL_DB", "$HOME/openroot/pods/cells.pod.sqlite3")
 
 DDL = """
 CREATE TABLE IF NOT EXISTS cell (
@@ -82,7 +82,7 @@ if __name__ == "__main__":
         con.close()
     elif cmd == "ingest-ledger":
         con = open_db()
-        LEDGER = os.environ.get("CELL_LEDGER", "/home/jesse/openroot/ledger/popw_thermal.jsonl")
+        LEDGER = os.environ.get("CELL_LEDGER", "$HOME/openroot/ledger/popw_thermal.jsonl")
         kingdom = insert_cell(con, 4, "taxon", None, "Ledger: metered thermal and energy receipts, hash-chained, OTS-notarized.")
         con.execute("INSERT OR IGNORE INTO taxon VALUES (?,?,?,?)", ("kingdom", "Ledger", kingdom, "cell_fts"))
         prev = None

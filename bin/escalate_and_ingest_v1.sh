@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 set -uo pipefail   # not -e: gather all receipts in one pass
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 echo "=== [1/5] untar + learn OpenRouter docs pod ==="
 EX=/tmp/or_docs_extract
 rm -rf "$EX"; mkdir -p "$EX"
-tar xzf /home/jesse/openrouter_docs_pod_20261024.tar.gz -C "$EX" 2>/dev/null && echo "[untar] ok" || echo "[untar] FAILED"
+tar xzf $HOME/openrouter_docs_pod_20261024.tar.gz -C "$EX" 2>/dev/null && echo "[untar] ok" || echo "[untar] FAILED"
 N=0
 if [ -d "$EX/openrouter_docs_pod" ]; then
     # learn every md/json under 200KB as corpus cells (json bodies are excerpted)
@@ -17,8 +17,8 @@ if [ -d "$EX/openrouter_docs_pod" ]; then
 fi
 
 echo "=== [2/5] diff the two openrouter clients, adopt the one with a live price endpoint ==="
-OLD=/home/jesse/openroot-hardening-20261029T082733Z-57753/bin/openrouter_client_v1.py
-NEW=/home/jesse/openroot-readme-20261103T133848Z-168362/bin/openrouter_client_v1.py
+OLD=$HOME/openroot-hardening-20261029T082733Z-57753/bin/openrouter_client_v1.py
+NEW=$HOME/openroot-readme-20261103T133848Z-168362/bin/openrouter_client_v1.py
 diff -u "$OLD" "$NEW" | head -n 30 || true
 for v in "$NEW" "$OLD"; do
     if grep -q "api/v1/models\|pricing\|prompt.*price\|credits" "$v"; then echo "[candidate] $v mentions pricing endpoints"; fi
@@ -29,11 +29,11 @@ CELL_BODY="RULE route_ladder_v1: classification tier list. Tier 0: cache — que
 CELL_BODY="RULE verify_gate_v1: a Tier 2 or Tier 4 draft answer is not sealed until Tier 3 verifier confirms: (a) no invented package names, no invented API endpoints, no invented file paths not present in route_tids corpus; (b) numbers cited trace to route cells; (c) code answers pass bash -n or py_compile locally before sealing. Failure escalates one tier up or loops back with verifier complaints appended to prompt." python3 bin/corpus_expand_v1.py learn
 
 echo "=== [4/5] install hand-fixed safe_metered_cycle (correct 50min=3000s, real stamp file) ==="
-cat > /home/jesse/openroot/bin/safe_metered_cycle.sh <<'SM_EOF'
+cat > $HOME/openroot/bin/safe_metered_cycle.sh <<'SM_EOF'
 #!/usr/bin/env bash
 # safe_metered_cycle.sh — gate the producer: ollama health x3 backoff + 50min spacing.
 set -euo pipefail
-STAMP=/home/jesse/openroot/logs/.last_cycle_epoch
+STAMP=$HOME/openroot/logs/.last_cycle_epoch
 NOW=$(date +%s)
 if [ -f "$STAMP" ]; then
     AGE=$(( NOW - $(cat "$STAMP") ))
@@ -46,11 +46,11 @@ for i in 1 2 3; do
     echo "[retry] ollama down, backoff $((2**i))s"; sleep $((2**i)); HEALTHY=0
 done
 [ "${HEALTHY:-0}" -eq 1 ] || { echo "[FAIL] ollama unreachable"; exit 1; }
-bash /home/jesse/openroot/sessions/popw_rapl_ots.sh
+bash $HOME/openroot/sessions/popw_rapl_ots.sh
 date +%s > "$STAMP"
 SM_EOF
-chmod +x /home/jesse/openroot/bin/safe_metered_cycle.sh
-bash -n /home/jesse/openroot/bin/safe_metered_cycle.sh && echo "[gate] safe_metered_cycle syntax OK"
+chmod +x $HOME/openroot/bin/safe_metered_cycle.sh
+bash -n $HOME/openroot/bin/safe_metered_cycle.sh && echo "[gate] safe_metered_cycle syntax OK"
 
 echo "=== [5/5] verify: new terms retrievable, ladder cells searchable ==="
 CELL_WORD=ladder python3 bin/cell_schema.py fts-probe | tail -n 2

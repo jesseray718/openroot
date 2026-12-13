@@ -28,5 +28,5 @@ python3 promote_sandbox_claim_v1.py seal \
 ## Verify native test pathway ledger
 
 python3 bin/pathway_cache_v1.py verify \
-  --root /home/jesse/openroot \
+  --root $HOME/openroot \
   --ledger <release_dir>/test_pathway_cache.jsonl

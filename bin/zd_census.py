@@ -4,7 +4,7 @@
 # Extracts full records matching disambiguated phrases (no hex collisions).
 import json, sys
 
-STORE = "/home/jesse/src/openroot/axiom_engine/store"
+STORE = "$HOME/src/openroot/axiom_engine/store"
 FILES = ["axioms.jsonl", "definitions.jsonl", "postulates.jsonl", "theorems.jsonl"]
 # Phrases that CANNOT appear inside a sha256 hex digest
 PHRASES = ["zero-dimensional", "zero dimensional", "0-dimensional",

@@ -9,7 +9,7 @@ BR=feat/dossier-chain-verify
 
 echo "== GATE 0: hygiene scan over 45 unique commits =="
 DIRTY=0
-if git diff --name-only openroot/main...HEAD | xargs grep -l '/home/jesse' 2>/dev/null | grep -v -E '(WORK_LOG|\.md$)' ; then
+if git diff --name-only openroot/main...HEAD | xargs grep -l '$HOME' 2>/dev/null | grep -v -E '(WORK_LOG|\.md$)' ; then
   DIRTY=1
 fi
 if git diff --name-only openroot/main...HEAD | xargs grep -l -E '(ghp_[A-Za-z0-9]|gho_[A-Za-z0-9]|[0-9]+-[0-9a-f]{20,}@users\.noreply)' 2>/dev/null ; then

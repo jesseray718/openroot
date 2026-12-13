@@ -4,7 +4,7 @@
 # Dry-run default. CONFIRM=1 deletes CONTAINED branches only, per-branch, logged.
 set -euo pipefail
 export GIT_PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 GH_USER=jesseray718
 TS=$(date +%Y%m%d_%H%M%S)
 RPT=$REPO/analysis/frp8_${TS}

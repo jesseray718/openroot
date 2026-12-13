@@ -7,7 +7,7 @@
 import base64, json, os, socket, subprocess, sys, urllib.request
 from datetime import datetime, timezone
 
-OWNER = "jesseray718"; REPO_DIR = "/home/jesse/openroot"
+OWNER = "jesseray718"; REPO_DIR = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 MIN_LIC_BYTES = 30000
 

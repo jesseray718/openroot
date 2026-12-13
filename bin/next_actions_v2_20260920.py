@@ -3,7 +3,7 @@
 # widened GOALS/MASTER_TODO salvage. Dry-run default, CONFIRM=1 executes deletions.
 import json, os, subprocess, sys, datetime, hashlib, pathlib, re
 
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 os.chdir(OPENROOT)

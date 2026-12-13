@@ -193,7 +193,7 @@ bench/bin/podbench_runner_v1.py                   (portable runner)
 
 Sequence: commit on A15 → push → pull on OptiPlex (single-origin authorship; avoid a second accidental dual-write convergence). Receipt from each node stored under `bench/receipts/<run_id>.md` (receipts ARE source — they are the ledger).
 
-**Survey redaction note:** the survey embeds node paths (`/home/jesse`) and the public repo handle. If committing to public `main`, confirm that is acceptable; if not, a redacted variant can be sealed before first push. This spec is written to contain no node-specific paths.
+**Survey redaction note:** the survey embeds node paths (`$HOME`) and the public repo handle. If committing to public `main`, confirm that is acceptable; if not, a redacted variant can be sealed before first push. This spec is written to contain no node-specific paths.
 
 ## 8. Pre-Run Gate
 

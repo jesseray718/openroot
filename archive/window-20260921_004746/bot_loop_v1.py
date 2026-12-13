@@ -18,7 +18,7 @@ PIDFILE = OPENROOT / "bot_loop.pid"
 LOOP_INTERVAL_S = 300  # 5 min cadence
 OPTIPLEX_USER = "jesse"
 OPTIPLEX_HOST = "192.168.1.193"
-OPTIPLEX_BASE = "/home/jesse/openroot"
+OPTIPLEX_BASE = "$HOME/openroot"
 
 WATCHED = [
     "/sdcard/openroot/thermo_ledger/eta_moves.jsonl",

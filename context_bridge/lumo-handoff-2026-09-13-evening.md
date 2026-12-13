@@ -9,12 +9,12 @@ At session close, write YOUR handoff to the same folder in this same format.
 - Thermal Product API LIVE on OptiPlex :8788 — 31 endpoints, POST-only dispatcher
   (GET serves only /manifest). Compute VERIFIED: Carnot(400K/300K)=0.25 exact.
 - 128GB SanDisk import COMPLETE + verified: 119,518 files / 66.4GB at
-  /home/jesse/openroot/data/usb128-import-20260913 (count-exact, bytes within 3.6KB noise).
+  $HOME/openroot/data/usb128-import-20260913 (count-exact, bytes within 3.6KB noise).
 - Vault deep-crack PLAN MODE found 27,570 recoverable .py files across 13 archives
   (six giants 1.2-14.5GB in ~/archives + ~/archives/OpenRootArchives/20260810/*.tar.xz).
-- Vault EXTRACTION COMPLETED: all 27,570 files at /home/jesse/openroot/data/vault_extract.
+- Vault EXTRACTION COMPLETED: all 27,570 files at $HOME/openroot/data/vault_extract.
 - Canonical index FIRST PASS done: 7,076 files indexed / 2,826 unique hashes (60% dedup).
-  Correct DB: /home/jesse/openroot/data/canonical_index.db (NOT ~/openroot/canonical_index.db).
+  Correct DB: $HOME/openroot/data/canonical_index.db (NOT ~/openroot/canonical_index.db).
 - Re-index (second pass, folding vault_extract) was RUNNING at session close.
   Final unique-hash count UNKNOWN — "database is locked" error during check was BENIGN
   (writer holding lock). Do not kill; just re-query.
@@ -27,8 +27,8 @@ At session close, write YOUR handoff to the same folder in this same format.
   git pull --ff-only before pushing). Theorems commit: 7b04e48.
 
 ## KEY PATHS
-- Indexer: ~/openroot/bin/canonical_indexer.py (roots: /home/jesse/src,
-  /home/jesse/openroot, /sdcard/openroot; EXCLUDES .git/__pycache__/build/dist/salvage —
+- Indexer: ~/openroot/bin/canonical_indexer.py (roots: $HOME/src,
+  $HOME/openroot, /sdcard/openroot; EXCLUDES .git/__pycache__/build/dist/salvage —
   NOTE: import's dist/ folder is therefore UNINDEXED, revisit later).
 - Vault tools: vault_deep_crack.py (CONFIRM=1 gates extraction), vault_inventory.py.
 - API: thermal_product_server.py on :8788 (launched via nohup; zombie parent PID 299641

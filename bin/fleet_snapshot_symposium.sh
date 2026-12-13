@@ -3,8 +3,8 @@ set -euo pipefail
 # [canary] paste intact
 set -Eeuo pipefail
 
-ROOT=/home/jesse/openroot
-DB=/home/jesse/.local/share/openroot/ledger.db
+ROOT=$HOME/openroot
+DB=$HOME/.local/share/openroot/ledger.db
 OUTDIR=${ROOT}/data/fleet_snapshots
 mkdir -p "$OUTDIR"
 STAMP=$(date +%Y%m%d-%H%M%S)

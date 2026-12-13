@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # session_seal_v1.sh — commit 2026-11-17/18 session receipts, arm hourly producer.
 set -euo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 echo "=== [1/4] gate prep: keep the 905MB symlink out of git ==="
 grep -q "^universal_lattice_fts5.db$" .gitignore || echo "universal_lattice_fts5.db" >> .gitignore
@@ -19,6 +19,6 @@ git commit -m "session seal: popw rapl+ots metering live; cell store steps 1-2" 
 
 echo "=== [4/4] arm hourly producer ==="
 mkdir -p logs
-(crontab -l 2>/dev/null | grep -v popw_rapl_ots; echo "7 * * * * cd /home/jesse/openroot && bash popw_rapl_ots.sh >> logs/popw_cron.log 2>&1") | crontab -
+(crontab -l 2>/dev/null | grep -v popw_rapl_ots; echo "7 * * * * cd $HOME/openroot && bash popw_rapl_ots.sh >> logs/popw_cron.log 2>&1") | crontab -
 crontab -l | tail -n 1
 echo "[done] sealed + producing. R=1, c=0."

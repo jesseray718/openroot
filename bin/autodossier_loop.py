@@ -134,8 +134,8 @@ def main() -> int:
     ap.add_argument("--hypothesis-limit", type=int, default=8)
     ap.add_argument("--endpoint", type=str, default="http://127.0.0.1:8080/v1/chat/completions")
     ap.add_argument("--model", type=str, default="qwen2.5-coder-7b")
-    ap.add_argument("--out-dir", type=Path, default=Path("/home/jesse/openroot/openroot-dossier/autodossier"))
-    ap.add_argument("--ledger", type=Path, default=Path("/home/jesse/openroot/openroot-dossier/autodossier_ledger.jsonl"))
+    ap.add_argument("--out-dir", type=Path, default=Path("$HOME/openroot/openroot-dossier/autodossier"))
+    ap.add_argument("--ledger", type=Path, default=Path("$HOME/openroot/openroot-dossier/autodossier_ledger.jsonl"))
     args = ap.parse_args()
 
     t0 = time.perf_counter()

@@ -8,12 +8,12 @@ if [ ! -f "TASK.md" ]; then
 fi
 
 echo "==> Syncing TASK.md to OptiPlex..."
-scp TASK.md jesse@optiplex:/home/jesse/openroot/TASK.md
+scp TASK.md jesse@optiplex:$HOME/openroot/TASK.md
 
 echo "==> Running task loop on OptiPlex..."
 ssh jesse@optiplex bash -s << 'REMOTE_EXEC'
 set -Eeuo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 DB_PATH="${HOME}/.local/share/openroot/ledger.db"
 
@@ -25,8 +25,8 @@ if [ -z "$MODEL" ]; then
 fi
 echo "==> Using model: $MODEL"
 
-GOAL=$(grep -A 1 '^## Goal' /home/jesse/openroot/TASK.md | tail -n 1 | xargs)
-PROMPT_TEXT=$(cat /home/jesse/openroot/TASK.md)
+GOAL=$(grep -A 1 '^## Goal' $HOME/openroot/TASK.md | tail -n 1 | xargs)
+PROMPT_TEXT=$(cat $HOME/openroot/TASK.md)
 RECENT_CONTEXT=$(python3 tools/context_injector.py 2>/dev/null || echo "")
 
 SYS_PROMPT="You are an automated Git patch generation engine. Output ONLY a valid raw unified diff starting with diff --git on the first line. No markdown fences, no explanations, no chat text."
@@ -50,13 +50,13 @@ PAYLOAD=$(jq -n \
     options: { temperature: 0.2 }
   }')
 
-mkdir -p /home/jesse/openroot/data
+mkdir -p $HOME/openroot/data
 
 echo "==> Requesting patch from ${MODEL}..."
 HTTP_RAW=$(curl -s -w '\n%{http_code}' http://localhost:11434/api/generate -d "$PAYLOAD")
 HTTP_CODE=$(echo "$HTTP_RAW" | tail -n 1)
 BODY=$(echo "$HTTP_RAW" | sed '$d')
-echo "$BODY" > /home/jesse/openroot/data/last_raw_response.txt
+echo "$BODY" > $HOME/openroot/data/last_raw_response.txt
 
 if [ "$HTTP_CODE" != "200" ]; then
     echo "[held] HTTP ${HTTP_CODE} from Ollama. Body saved to data/last_raw_response.txt" >&2
@@ -69,20 +69,20 @@ if [ -z "$RAW_OUT" ] || [ "$RAW_OUT" = "null" ]; then
     exit 4
 fi
 
-echo "$RAW_OUT" | python3 tools/clean_patch.py > /home/jesse/openroot/data/ai.patch
-if [ ! -s /home/jesse/openroot/data/ai.patch ]; then
+echo "$RAW_OUT" | python3 tools/clean_patch.py > $HOME/openroot/data/ai.patch
+if [ ! -s $HOME/openroot/data/ai.patch ]; then
     echo "[rejected] patch extraction empty. Raw response in data/last_raw_response.txt" >&2
     exit 5
 fi
 
 # [gate-apply] validate BEFORE touching git - no orphan branches ever
-if git apply --check /home/jesse/openroot/data/ai.patch; then
+if git apply --check $HOME/openroot/data/ai.patch; then
     TASK_ID="TASK-$(date +%Y%m%d-%H%M%S)"
     BRANCH="ai/${TASK_ID}"
     REPO="$(basename "$(git rev-parse --show-toplevel 2>/dev/null || echo openroot)")"
     python3 tools/task-loop.py record "$TASK_ID" "$REPO" "$BRANCH" "$GOAL"
     git checkout -b "$BRANCH"
-    git apply /home/jesse/openroot/data/ai.patch
+    git apply $HOME/openroot/data/ai.patch
     python3 -m compileall -q . || true
     git add .
     git commit -m "feat: ${GOAL}"

@@ -18,7 +18,7 @@ import json, os, sqlite3, sys, time, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/home/jesse/openroot")
+ROOT = Path("$HOME/openroot")
 CANARY = "KWRTV1"
 EPS = 1e-6
 OLLAMA = "http://localhost:11434/api/generate"

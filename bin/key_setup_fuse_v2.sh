@@ -101,7 +101,7 @@ if [ -f bin/lb_loop_v2.py ]; then
 import sys
 sys.path.insert(0, "bin")
 import lb_loop_v2
-crash = 'Traceback (most recent call last): File "/home/jesse/openroot/bin/multi_router.py", line 248, in main for f in sorted(os.listdir(ob))[-3:]: FileNotFoundError: [Errno 2] No such file or directory: /home/jesse/openroot/lumo_lane/outbox'
+crash = 'Traceback (most recent call last): File "$HOME/openroot/bin/multi_router.py", line 248, in main for f in sorted(os.listdir(ob))[-3:]: FileNotFoundError: [Errno 2] No such file or directory: $HOME/openroot/lumo_lane/outbox'
 print(lb_loop_v2.fingerprint(crash))
 PYEOF
 )

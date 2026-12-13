@@ -3,7 +3,7 @@
 # then fleet master deletion (29 dangling) + master->main renames (7 default=master) from ledger.
 # Order: commits BEFORE remote mutations. DRY-RUN default; CONFIRM=1 executes everything.
 import json, os, pathlib, subprocess, datetime, sys
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 CONFIRM = (os.environ.get("CONFIRM", "0") == "1")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 LEDGER = pathlib.Path(OPENROOT, "data/master_heads_ledger_20260920_020335.json")

@@ -7,7 +7,7 @@
 import hashlib, os, platform, shutil, subprocess, sys
 from datetime import datetime, timezone
 
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 LOCAL_GPL = "/usr/share/common-licenses/GPL-3"
 

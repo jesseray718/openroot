@@ -3,7 +3,7 @@ set -euo pipefail
 set -eu
 export GIT_PAGER=cat PAGER=cat
 export OLLAMA_HOST=http://localhost:11434
-cd /home/jesse/openroot
+cd $HOME/openroot
 echo "[canary-head] profile_update_v1 paste intact"
 
 echo "[stage-0] gate — ensure gh is authenticated"
@@ -52,7 +52,7 @@ else
 fi
 
 echo "[stage-6] update README.md in openroot-canon with hero statement"
-cd /home/jesse/src/openroot 2>/dev/null || cd /home/jesse/openroot
+cd $HOME/src/openroot 2>/dev/null || cd $HOME/openroot
 CURRENT_README=$(head -5 README.md 2>/dev/null || echo "MISSING")
 cat > README.md <<README_EOF
 # OpenRoot
@@ -108,7 +108,7 @@ README_EOF
 echo "   [banked] README.md updated ($(wc -l < README.md) lines)"
 
 echo "[stage-7] update GitHub Pages site (jesseray718.github.io)"
-cd /home/jesse/openroot 2>/dev/null || true
+cd $HOME/openroot 2>/dev/null || true
 INDEX_EXISTS=0
 [ -f jesseray718.github.io/index.html ] || [ -f jesseray718.github.io/index.md ] && INDEX_EXISTS=1
 if [ "$INDEX_EXISTS" -eq 1 ]; then
@@ -164,8 +164,8 @@ sqlite3 data/lessons.db "INSERT INTO lessons (domain,mistake,root_cause,correcti
 echo "   [banked] lessons entry: profile_update_workflow"
 
 echo "[stage-10] final state + handoff"
-git -C /home/jesse/openroot log --oneline -1
-git -C /home/jesse/openroot status --short | head -5
+git -C $HOME/openroot log --oneline -1
+git -C $HOME/openroot status --short | head -5
 echo ""
 echo "=== HANDOFF ==="
 echo "verified: gh authenticated=$GH_OK | openroot-canon public=$(gh api repos/jesseray718/openroot-canon 2>/dev/null | jq -r '.visibility' || echo 'ERROR')"

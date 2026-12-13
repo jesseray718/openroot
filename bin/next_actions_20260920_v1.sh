@@ -4,7 +4,7 @@ set -euo pipefail
 # master->main renames (auto-detect), unstable-PR diagnostics, GOALS/MASTER_TODO draft rebuild.
 set -eu
 export GIT_PAGER=cat PAGER=cat
-OPENROOT=/home/jesse/openroot
+OPENROOT=$HOME/openroot
 CANARY_TEXT="[canary] OPENROOT-next-actions-v1-20260920 paste intact"
 echo "$CANARY_TEXT"
 tail -n 1 "$0" | grep -q '\[exit=0\]' || { echo "[gate] tail-line canary FAILED — paste truncated, abort"; exit 1; }

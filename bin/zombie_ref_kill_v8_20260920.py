@@ -4,7 +4,7 @@
 # branches + refs endpoints. Prints full API error bodies — no silent false-positives.
 # DRY-RUN default; CONFIRM=1 executes.
 import json, os, pathlib, subprocess, datetime, sys
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 CONFIRM = (os.environ.get("CONFIRM", "0") == "1")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 LEDGER = pathlib.Path(OPENROOT, "data/master_heads_ledger_20260920_020335.json")

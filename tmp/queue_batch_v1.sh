@@ -3,7 +3,7 @@
 # provenance: Lumo-authored paste 2026-09-20, targets VERIFIED STATE 2026-09-18
 set -euo pipefail
 export GIT_PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 cd "$REPO"
 log(){ printf '[%s] %s\n' "$1" "$2"; }
 
@@ -30,29 +30,29 @@ fi
 
 # --- Stage 2: rebuild GOALS.md + MASTER_TODO.md ---
 if [ ! -f GOALS.md ] || [ ! -f MASTER_TODO.md ]; then
-  RESTORE=$(find /home/jesse/openroot -maxdepth 3 -name 'setup_restore_v1.sh' -print -quit)
+  RESTORE=$(find $HOME/openroot -maxdepth 3 -name 'setup_restore_v1.sh' -print -quit)
   if [ -n "$RESTORE" ]; then
     log gate "running gate-verified setup_restore_v1.sh ($RESTORE)"
     bash "$RESTORE"
     log banked "restore executed — check GOALS.md/MASTER_TODO.md for the 18-task restructure remnants"
   else
     log held "setup_restore_v1.sh not found — skeleton rebuild from context_bridge remnants"
-    BRIDGE=/home/jesse/openroot/context_bridge
-    grep -h '^#\{1,2\} ' "$BRIDGE"/session-2026-09-16-*.md 2>/dev/null | sort -u | sed 's/^#* //' > /home/jesse/openroot/tmp/goals_remnants.txt
+    BRIDGE=$HOME/openroot/context_bridge
+    grep -h '^#\{1,2\} ' "$BRIDGE"/session-2026-09-16-*.md 2>/dev/null | sort -u | sed 's/^#* //' > $HOME/openroot/tmp/goals_remnants.txt
     TS=$(date -u +%Y-%m-%dT%H:%M:%SZ)
     {
       echo "# GOALS.md (auto-rebuilt skeleton v1 — $TS)"
       echo
       echo "> Recovered remnants from context_bridge/session-2026-09-16-*.md. Lost commit: 'todo automation v2.0' (18-task restructure). HUMAN CURATES."
       echo
-      sed 's/^/- [ ] /' /home/jesse/openroot/tmp/goals_remnants.txt
+      sed 's/^/- [ ] /' $HOME/openroot/tmp/goals_remnants.txt
     } > GOALS.md
     {
       echo "# MASTER_TODO.md (auto-rebuilt skeleton v1 — $TS)"
       echo
       echo "> Immediate queue v2026-09-18: (1) verify/commit bin/ [this script], (2) rebuild goals [this script], (3) support Reh1t PR #53, (4) pin 4 repos + README [PHOTO], (5) aerocement-panel-v0 repo, (6) SARE grant framing, (7) weekly onepass_v3.sh."
       echo
-      sed 's/^/- [ ] /' /home/jesse/openroot/tmp/goals_remnants.txt
+      sed 's/^/- [ ] /' $HOME/openroot/tmp/goals_remnants.txt
     } > MASTER_TODO.md
     git add GOALS.md MASTER_TODO.md
     STAGED=1
@@ -120,6 +120,6 @@ SESSION="context_bridge/session-$(date +%Y-%m-%d)-queuebatch.md"
   echo "- Entropy Check: no force operations without CONFIRM=1; human remains sole commit gate."
   echo "- Next Move: greet Reh1t's stale-clone PR with rebase guidance, not correction."
 } > "$SESSION"
-sha256sum "$SESSION" | tee -a /home/jesse/openroot/context_bridge/seed_master.log 2>/dev/null || sha256sum "$SESSION"
+sha256sum "$SESSION" | tee -a $HOME/openroot/context_bridge/seed_master.log 2>/dev/null || sha256sum "$SESSION"
 log banked "handoff written: $SESSION"
 echo "[exit=0]"

@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 HOME = pathlib.Path.home()
 OPENROOT = HOME / "openroot"
 OPTIPLEX = "jesse@192.168.1.193"
-OPTIPLEX_ROOT = "/home/jesse/openroot"
+OPTIPLEX_ROOT = "$HOME/openroot"
 
 MISTAKE_PATTERNS = [
     r"syntax error[^`\n]*", r"[A-Za-z0-9_.\-]+: command not found",

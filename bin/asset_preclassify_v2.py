@@ -3,7 +3,7 @@
 # then optional ASSIGN=1: chunked 7B propose-from-shelf -> 3B grade -> scribe gate
 import json, glob, os, hashlib, sys, time, urllib.request
 
-INV      = "/home/jesse/openroot/data/asset_inventory"
+INV      = "$HOME/openroot/data/asset_inventory"
 MODE     = "EXECUTE" if os.environ.get("ASSIGN") == "1" else "DRY-RUN"
 OLLAMA   = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 CODER    = os.environ.get("CODER_MODEL", "qwen2.5-coder:7b")

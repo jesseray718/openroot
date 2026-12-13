@@ -5,7 +5,7 @@ Usage: index | ask "<q>" | stage <file> | cache-report
 Provider order: GEMINI_API_KEY -> OPENROUTER_API_KEY -> local qwen2.5:3b."""
 import hashlib, json, os, re, sqlite3, subprocess, sys, time, urllib.request
 from pathlib import Path
-ROOT="/home/jesse/openroot"; DB=f"{ROOT}/data/qa_corpus.db"
+ROOT="$HOME/openroot"; DB=f"{ROOT}/data/qa_corpus.db"
 S="""CREATE TABLE IF NOT EXISTS chunks(id INTEGER PRIMARY KEY,path TEXT,heading TEXT,body TEXT,sig TEXT);
 CREATE VIRTUAL TABLE IF NOT EXISTS chunks_fts USING fts5(body,path UNINDEXED,heading UNINDEXED);
 CREATE TABLE IF NOT EXISTS answers(qhash TEXT PRIMARY KEY,question TEXT,answer TEXT,provider TEXT,joules REAL,ts TEXT,corpus_ver TEXT);"""

@@ -4,7 +4,7 @@
 # Skips repos where master=DEFAULT (those need default flip FIRST, handled separately).
 # DRY-RUN default; CONFIRM=1 executes.
 import json, os, pathlib, subprocess, datetime, sys
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 CONFIRM = (os.environ.get("CONFIRM", "0") == "1")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 os.chdir(OPENROOT)

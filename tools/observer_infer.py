@@ -2,7 +2,7 @@
 import json, os, socket, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
-LEDGER = Path("/home/jesse/openroot/closed-loop/ledger/eta-ledger.jsonl")
+LEDGER = Path("$HOME/openroot/closed-loop/ledger/eta-ledger.jsonl")
 PERIOD = float(os.environ.get("OPENROOT_OBSERVER_PERIOD", "300"))
 ONCE = "--once" in sys.argv
 def rapl():

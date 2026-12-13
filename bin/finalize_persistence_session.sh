@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eu
 
-REPO="/home/jesse/openroot"
+REPO="$HOME/openroot"
 cd "$REPO"
 
 echo "[gate] Locating writable backup storage..."
@@ -18,7 +18,7 @@ if [ -z "${USB_DIR:-}" ]; then
 else
     BACKUP_DEST="$USB_DIR/openroot_backup_$(date +%Y%m%d_%H%M%S).tar.zst"
     echo "[gate] Backing up OpenRoot to $BACKUP_DEST..."
-    tar --exclude="data/cache_embeddings.db" -I zstd -cf "$BACKUP_DEST" -C /home/jesse openroot || echo "[warn] USB backup completed with non-zero status (check space)"
+    tar --exclude="data/cache_embeddings.db" -I zstd -cf "$BACKUP_DEST" -C $HOME openroot || echo "[warn] USB backup completed with non-zero status (check space)"
     sync
     echo "[banked] Backup target processed: $BACKUP_DEST"
 fi
@@ -61,6 +61,6 @@ echo "===================================================="
 echo "PERSISTENCE LAYER COMPLETE"
 echo "===================================================="
 echo "Next AI session bootstrap:"
-echo "  ssh jesse@100.122.169.43 'bash /home/jesse/openroot/bin/boot_context.sh'"
+echo "  ssh jesse@100.122.169.43 'bash $HOME/openroot/bin/boot_context.sh'"
 echo ""
 echo "[exit=0]"

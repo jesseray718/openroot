@@ -22,7 +22,7 @@ WHAT IT IS NOT
 
 FIXES OVER v1
     1. Platform-aware root detection — runs on Termux and OptiPlex alike.
-       (v1 hardcoded /home/jesse/openroot and died on the phone.)
+       (v1 hardcoded $HOME/openroot and died on the phone.)
     2. Schema introspection — discovers real column names instead of
        assuming `size` and `hashed_at`. (v1 emitted 73 spurious warnings
        and read zero rows because of this.)
@@ -96,7 +96,7 @@ def detect_root(cli_root: str | None) -> Path:
         return Path(env).expanduser().resolve()
 
     home = Path.home()
-    for candidate in (home / "openroot", Path("/home/jesse/openroot")):
+    for candidate in (home / "openroot", Path("$HOME/openroot")):
         if (candidate / "data").is_dir():
             return candidate
 

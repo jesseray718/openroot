@@ -6,7 +6,7 @@
 import json, os, shutil, time
 
 CONFIRM = os.environ.get("COSMO_CONFIRM") == "1"
-STORE = "/home/jesse/src/openroot/axiom_engine/store"
+STORE = "$HOME/src/openroot/axiom_engine/store"
 ATTIC = os.path.join(STORE, "attic")
 
 RETIRE_FROM_THEOREMS = {"TH-0D-LIGHT", "TH-GENESIS-BLOCK-0A", "TH-WORLDLINE-COLLAPSE"}
@@ -75,4 +75,4 @@ for fn,rec in plan:
     with open(os.path.join(STORE,fn),"a") as f:
         f.write(json.dumps(rec,ensure_ascii=False)+"\n")
 print(f"[banked] migration executed. attic backup: theorems.jsonl.{ts}.cosmo-retired")
-print("[next] rebuild chain.jsonl, then: python3 /home/jesse/src/openroot/axiom_engine/chain_verify.py")
+print("[next] rebuild chain.jsonl, then: python3 $HOME/src/openroot/axiom_engine/chain_verify.py")

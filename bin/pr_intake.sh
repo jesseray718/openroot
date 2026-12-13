@@ -9,7 +9,7 @@ set -euo pipefail
 # DRY-RUN by default; CONFIRM=1 executes merge. Human is the only commit gate.
 set -eu
 export GIT_PAGER=cat
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 PR="${1:?usage: pr_intake.sh <PR#> <handle> <desc> [--thanks msg]}"
 HANDLE="${2:?need contributor handle}"

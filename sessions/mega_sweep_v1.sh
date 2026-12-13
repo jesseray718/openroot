@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # mega_sweep_v1.sh — one-trip completion sweep: verify, produce, expand, sync-prep, seal.
-cd /home/jesse/openroot
+cd $HOME/openroot
 export PATH="$HOME/.local/bin:$PATH"
 LOG="logs/mega_sweep.log"
 say(){ echo "[$(date -u +%FT%TZ)] $*" | tee -a "$LOG"; }
@@ -14,7 +14,7 @@ done
 
 say "=== [2/6] producer state: cron armed? ledger fresh? ==="
 crontab -l 2>/dev/null | grep -q popw_rapl_ots && say "[cron] armed" || {
-    (crontab -l 2>/dev/null | grep -v popw_rapl_ots; echo "7 * * * * cd /home/jesse/openroot && bash popw_rapl_ots.sh >> logs/popw_cron.log 2>&1") | crontab -
+    (crontab -l 2>/dev/null | grep -v popw_rapl_ots; echo "7 * * * * cd $HOME/openroot && bash popw_rapl_ots.sh >> logs/popw_cron.log 2>&1") | crontab -
     say "[cron] ARMED now"; }
 say "[cron] last lines:"; tail -n 2 logs/popw_cron.log 2>/dev/null || say "[cron] no log yet (first fire at next hh:07)"
 say "[ledger] tip:"; tail -n 1 ledger/popw_thermal.jsonl | python3 -c "import sys,json; b=json.load(sys.stdin); print(b[\"id\"], b[\"ts\"], b[\"payload\"].get(\"measured_joules\",\"-\"), \"J\")" 2>/dev/null || true

@@ -8,10 +8,10 @@ Usage: build+demo:    python3 embed_index_v1.py
 Table data/embeddings.db: chunks(sha256 PK, path, chunk, embedding BLOB)
 """
 import hashlib, json, math, os, sqlite3, sys
-sys.path.insert(0, "/home/jesse/openroot/bin")
+sys.path.insert(0, "$HOME/openroot/bin")
 from lumo_lib import embed
 
-ROOT = "/home/jesse/openroot"
+ROOT = "$HOME/openroot"
 DB = os.path.join(ROOT, "data", "embeddings.db")
 SKIP_DIRS = {".git", "venv", "node_modules", "__pycache__", ".aider",
              "dist", "attic", "salvage", "build", "data"}

@@ -2,7 +2,7 @@
 set -euo pipefail
 
 OPTIPLEX_HOST="${OPTIPLEX_HOST:-jesse@100.122.169.43}"
-REMOTE_LEDGER="${REMOTE_LEDGER:-/home/jesse/openroot/ledger/query_pathways.jsonl}"
+REMOTE_LEDGER="${REMOTE_LEDGER:-$HOME/openroot/ledger/query_pathways.jsonl}"
 LOCAL_LEDGER="${LOCAL_LEDGER:-$HOME/openroot/ledger/query_pathways.jsonl}"
 BACKUP_DIR="${BACKUP_DIR:-$HOME/openroot/ledger/backups}"
 

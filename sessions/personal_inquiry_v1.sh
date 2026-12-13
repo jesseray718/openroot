@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # personal_inquiry_v1.sh — 10 personal escalating questions, learned after each.
 set -euo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 export QPIPE_MODEL="${QPIPE_MODEL:-qwen2.5:3b}"
 ask_learn() {
     local num="$1"; local q="$2"

@@ -4,7 +4,7 @@
 import subprocess, os, sys, pathlib, shutil
 from datetime import datetime
 
-ROOT = "/home/jesse/openroot"
+ROOT = "$HOME/openroot"
 os.chdir(ROOT)
 HELD_FLAGS = []
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
@@ -125,7 +125,7 @@ def main():
             HELD_FLAGS.append("merge failed")
     else:
         print(" [gate] dry-run complete, zero holds.")
-        print(" Merge with: CONFIRM=1 python3 /home/jesse/openroot/bin/resolve_pr58_final.py")
+        print(" Merge with: CONFIRM=1 python3 $HOME/openroot/bin/resolve_pr58_final.py")
 
     print("[stage-7] session note -> context_bridge/")
     note_path = pathlib.Path("context_bridge/session-20260918_pr58-resolve-final.md")

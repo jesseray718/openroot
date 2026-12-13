@@ -4,7 +4,7 @@
 # plus a repo-wide sweep for task-checklist lines. f-strings throughout (bug-class fix).
 # DRAFTS ONLY — nothing committed, human is the gate.
 import pathlib, datetime, re, hashlib
-OPENROOT = pathlib.Path("/home/jesse/openroot")
+OPENROOT = pathlib.Path("$HOME/openroot")
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 print("[canary] OPENROOT-goals-rebuild-v2-20260920 paste intact")
 report = []

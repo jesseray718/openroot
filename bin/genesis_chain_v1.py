@@ -3,7 +3,7 @@
 import argparse, hashlib, json, os, sqlite3, sys, time
 from pathlib import Path
 
-REPO = Path(os.environ.get("OPENROOT_REPO", "/home/jesse/openroot"))
+REPO = Path(os.environ.get("OPENROOT_REPO", "$HOME/openroot"))
 CACHE_DB = REPO / "data" / "receipt_cache.db"
 GENESIS_LEDGER = REPO / "data" / "genesis_chain.jsonl"
 

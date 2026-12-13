@@ -3,7 +3,7 @@
 # Mechanism: after each ask, the answer is learned into the corpus (learned_cell),
 # so question N+1 autodossier retrieves question N answer as foundation. Receipts throughout.
 set -euo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 export QPIPE_MODEL="${QPIPE_MODEL:-qwen2.5:3b}"
 
 ask_learn() {

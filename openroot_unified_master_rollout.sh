@@ -23,7 +23,7 @@ echo "[2/7] Force one mesh payload"
 LATEST=$(ls -t workareas/release/mesh_sync_payload_*.tar.gz 2>/dev/null | head -1 || true)
 if [ -n "$LATEST" ]; then
   echo "  staging $LATEST"
-  scp -o ConnectTimeout=8 "$LATEST" jesse@$CORE_IP:/home/jesse/openroot/workareas/release/ \
+  scp -o ConnectTimeout=8 "$LATEST" jesse@$CORE_IP:$HOME/openroot/workareas/release/ \
     && echo "  [ok] transmitted" || echo "  [warn] scp failed (core offline?)"
 else
   echo "  no payload yet"

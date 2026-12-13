@@ -19,7 +19,8 @@ context_bridge/compost-2*.md
 context_bridge/court-v6-report-*.md
 context_bridge/permaculture-2*.md
 corpus/
-data/
+/data/thermodynamics/
+/data/thermo_ledger/
 data/attic/
 data/bot_loop.log
 data_bot_state.json

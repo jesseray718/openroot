@@ -144,7 +144,7 @@ not in the ledger
 FINAL:
 Based on the provided evidence, the commit that untracked the live FTS DB is commit `7515ff0`. This can be inferred from the following points:
 
-- The evidence mentions that commit `7515ff0` replaced hardcoded `/home/jesse` paths with `$HOME` forms in the driver.
+- The evidence mentions that commit `7515ff0` replaced hardcoded `$HOME` paths with `$HOME` forms in the driver.
 - The driver was previously untracked, and this commit brought it into the repository for the first time.
 
 Therefore, the answer to the question "Which commit untracked the live FTS DB and why?" is:
@@ -216,7 +216,7 @@ This inference is based on the context provided and the need to correct numbers 
 DRAFT:
 not in the ledger
 FINAL:
-Based on the provided evidence, the commit that holds `EVIDENCE_STATUS.md` is `7515ff0`. This commit is described as the one that replaced the hardcoded `/home/jesse` paths with `$HOME` forms in the driver, bringing the driver into the repository for the first time.
+Based on the provided evidence, the commit that holds `EVIDENCE_STATUS.md` is `7515ff0`. This commit is described as the one that replaced the hardcoded `$HOME` paths with `$HOME` forms in the driver, bringing the driver into the repository for the first time.
 
 The evidence does not explicitly state what `EVIDENCE_STATUS.md` records, but it can be inferred that it likely documents the state or status of the evidence related to the project. Given the context, it might record details such as the status of the portability patch, the heredoc path bug fix, or other relevant information.
 

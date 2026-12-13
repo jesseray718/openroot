@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT=/home/jesse/openroot
+ROOT=$HOME/openroot
 OUT=$ROOT/docs/WHITEPAPER_TAC_H.md
 [ -s "$OUT" ] && { echo "REFUSING: $OUT already exists (never destroy; supersede with a new version file)"; exit 1; }
 cat > "$OUT" << 'TEOF'
@@ -97,9 +97,9 @@ bash -n "$0" 2>/dev/null || true
 wc -c "$OUT"
 python3 - <<'PYEOF'
 import hashlib, time
-h = hashlib.sha256(open("/home/jesse/openroot/docs/WHITEPAPER_TAC_H.md","rb").read()).hexdigest()
+h = hashlib.sha256(open("$HOME/openroot/docs/WHITEPAPER_TAC_H.md","rb").read()).hexdigest()
 ts = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
 line = f"- {ts} WHITEPAPER TAC H written: docs/WHITEPAPER_TAC_H.md sha256={h} (additive appendix; thread #1 closed in H.5; pending v1.4 landing per correction-log entry 30)\n"
-open("/home/jesse/openroot/WORK_LOG.md","a").write(line)
+open("$HOME/openroot/WORK_LOG.md","a").write(line)
 print("receipt tipped:", line.strip()[:100], "...")
 PYEOF

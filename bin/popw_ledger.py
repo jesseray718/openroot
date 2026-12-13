@@ -8,7 +8,7 @@ never asserted as measured). Commands:
 """
 import glob, json, os, sqlite3, sys, time, urllib.request
 
-DB = "/home/jesse/openroot/data/popw_ledger.db"
+DB = "$HOME/openroot/data/popw_ledger.db"
 OLLAMA = os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
 TDP_W = float(os.environ.get("POPW_TDP_W", "65"))  # OptiPlex 3060 CPU TDP fallback
 TIMEOUT = int(os.environ.get("POPW_TIMEOUT", "400"))

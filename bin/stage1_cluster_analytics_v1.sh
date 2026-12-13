@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT=/home/jesse/openroot
+ROOT=$HOME/openroot
 RUN=$ROOT/workareas/stage1-analytics-$(date -u +%Y%m%dT%H%M%SZ)
 mkdir -p "$RUN"
 RECEIPT=$ROOT/receipts/stage0/stage0_dedupe_valid_20261130T052844Z.json

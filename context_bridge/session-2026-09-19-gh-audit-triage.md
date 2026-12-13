@@ -38,7 +38,7 @@ agape_score: pending
   `[gate] scanning aerocement` — suspected `gh api compare` nonzero exit
   under `set -e` in the branch loop.
 - **Required evidence before next fix attempt:**
-  `sed -n '30,36p' /home/jesse/openroot/bin/gh_audit_v2.sh`
+  `sed -n '30,36p' $HOME/openroot/bin/gh_audit_v2.sh`
 - Python auto-patch attempt FAILED silently (grep on tail showed no insertion).
 
 ## Actionable NOW (from partial data — no audit rerun required)

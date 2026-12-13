@@ -3,7 +3,7 @@
 # Duplicate-tree siblings are prune candidates; newest per tree kept. Duplicates carry ZERO unique work vs sibling.
 set -euo pipefail
 export GIT_PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 GH_USER=jesseray718
 TS=$(date +%Y%m%d_%H%M%S)
 RPT=$REPO/analysis/frp9_${TS}

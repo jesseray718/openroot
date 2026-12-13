@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # corpus_expand_v1.py — widen the autodossier corpus: pods, git history, pathways, docs.
 import sys, os, json, time, hashlib, subprocess
-sys.path.insert(0, "/home/jesse/openroot/bin")
+sys.path.insert(0, "$HOME/openroot/bin")
 import cell_schema
 
 def b3(s): return hashlib.blake2b(s.encode(), digest_size=32).hexdigest()
@@ -37,7 +37,7 @@ if MODE == "expand":
 
     # [1] Cornea kingdom: all pods + worktrees + docs as level-0 file cells
     ck = kingdom(con, "Cornea", "Cornea: local knowledge corpus — pods, docs, manuals, cheat sheets, guides, logic and proofs. Feeds autodossier Stage 1.")
-    dirs = ["/home/jesse/pods", "/home/jesse/openroot/docs", "/home/jesse/aperture-mesh"]
+    dirs = ["$HOME/pods", "$HOME/openroot/docs", "$HOME/aperture-mesh"]
     import glob
     files = []
     for d in dirs:
@@ -57,7 +57,7 @@ if MODE == "expand":
     # [2] Git history: every repo commit log becomes indexable cells
     gk = kingdom(con, "GitHist", "Git history of openroot and aperture-mesh: commits, messages, evolution. The ledger of code.")
     def gen_git():
-        for repo in ("/home/jesse/openroot", "/home/jesse/aperture-mesh"):
+        for repo in ("$HOME/openroot", "$HOME/aperture-mesh"):
             try:
                 out = subprocess.check_output(["git", "-C", repo, "log", "--all", "--pretty=format:%h|%ad|%an|%s"], timeout=60).decode()
             except Exception: continue
@@ -68,7 +68,7 @@ if MODE == "expand":
 
     # [3] Sealed pathways: past queries become retrievable knowledge
     pk = kingdom(con, "Pathways", "Sealed query pathways: questions asked, routes taken, answers sealed with measured joules.")
-    PWF = "/home/jesse/openroot/ledger/query_pathways.jsonl"
+    PWF = "$HOME/openroot/ledger/query_pathways.jsonl"
     def gen_pw():
         if os.path.exists(PWF):
             for l in open(PWF):

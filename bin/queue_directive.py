@@ -5,8 +5,8 @@
 import sqlite3
 import sys
 
-LEDGER = "/home/jesse/.local/share/openroot/ledger.db"
-TASK = "/home/jesse/openroot/TASK.md"
+LEDGER = "$HOME/.local/share/openroot/ledger.db"
+TASK = "$HOME/openroot/TASK.md"
 
 
 def main() -> int:

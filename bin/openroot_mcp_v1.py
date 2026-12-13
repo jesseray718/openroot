@@ -5,7 +5,7 @@ import sqlite3, subprocess
 from fastmcp import FastMCP
 
 mcp = FastMCP("openroot")
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 
 @mcp.tool()
 def fts_search(query: str, table: str = "theorem_fts") -> str:

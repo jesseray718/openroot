@@ -9,10 +9,10 @@ import sqlite3
 import json
 import math
 
-sys.path.insert(0, "/home/jesse/openroot/bin")
+sys.path.insert(0, "$HOME/openroot/bin")
 import lumo_lib
 
-ROOT = "/home/jesse/openroot"
+ROOT = "$HOME/openroot"
 DB = os.path.join(ROOT, "data", "embeddings.db")
 
 def retrieve_context(query, k=3):

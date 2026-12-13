@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 export GIT_PAGER=cat PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 WT=/tmp/wt-pr59
 PR=59
 CONFIRM="${CONFIRM:-0}"

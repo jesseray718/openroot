@@ -11,25 +11,25 @@
 #   - oversize DBs are flagged, not probed (accept no gigabyte floods)
 #   - corrupt/unreadable DBs are quarantined (reported, skipped) not fatal
 #   - inventory banked to ONE canonical path; failure = [held], never crash
-# Usage: python3 /home/jesse/openroot/bin/db_recon.py [keyword] [confirm]
+# Usage: python3 $HOME/openroot/bin/db_recon.py [keyword] [confirm]
 import os, sys, sqlite3, json, datetime
 
 CANARY = "paste intact"
 NODE = "optiplex3060"
 CANDIDATE_ROOTS = [
-    "/home/jesse/openroot/logs",
-    "/home/jesse/openroot/context_bridge",
-    "/home/jesse/openroot/data/ai_lumo-handoffs",
-    "/home/jesse/openroot",
-    "/home/jesse/src/openroot",
-    "/home/jesse/src/openroot-thesis",
+    "$HOME/openroot/logs",
+    "$HOME/openroot/context_bridge",
+    "$HOME/openroot/data/ai_lumo-handoffs",
+    "$HOME/openroot",
+    "$HOME/src/openroot",
+    "$HOME/src/openroot-thesis",
 ]
 EXCLUDE_DIRS = {".git", "salvage", "salvaged", "node_modules",
                 "build", "models", "venv", "attic"}
 MAX_DB_BYTES = 200 * 1024 * 1024   # flag, don't probe, above this
 KEYWORD = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else None
 CONFIRM = "confirm" in sys.argv
-BANK_DIR = "/home/jesse/openroot/context_bridge"
+BANK_DIR = "$HOME/openroot/context_bridge"
 BANK_NAME_PREFIX = "db_inventory"
 
 # ---------- STAGE 1: [observe] admission gate ----------

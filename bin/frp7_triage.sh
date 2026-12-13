@@ -2,7 +2,7 @@
 # frp7_triage.sh — surface held-PR detail, owned-vs-fork branches, prune candidates, bin/ manifest
 set -euo pipefail
 export GIT_PAGER=cat
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 GH_USER=jesseray718
 TS=$(date +%Y%m%d_%H%M%S)
 RPT=$REPO/analysis/frp7_${TS}

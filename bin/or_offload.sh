@@ -2,7 +2,7 @@
 # v3: absolute dest + raw ssh pipe fallback (immune to SFTP quirks)
 set -uo pipefail
 ROOT="${OPENROOT_ROOT:-$HOME/openroot}"
-CORE_IP="100.122.169.43"; CORE_USER="jesse"; DEST="/home/jesse/pods/a15_offload"
+CORE_IP="100.122.169.43"; CORE_USER="jesse"; DEST="$HOME/pods/a15_offload"
 if [ ! -d /data/data/com.termux ]; then echo "[offload] core node — nothing to push."; exit 0; fi
 cd "$ROOT"
 mkdir -p data/outbox syncthing_stage

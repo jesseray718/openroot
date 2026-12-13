@@ -1,5 +1,5 @@
 === OpenRoot gh_audit digest 2026-09-19T16:42:41Z ===
-report_dir: /home/jesse/openroot/reports/gh_audit_20260919_114045
+report_dir: $HOME/openroot/reports/gh_audit_20260919_114045
 -- repo inventory (name|default|archived|updated|desc|license) (46 lines)
 openroot	main	false	2026-09-19T13:51:05Z	Off-grid passive solar + opencell concrete thermal systems — open hardware, permaculture computation, PoPW-verified	NONE
 und-protocol	main	false	2026-09-18T01:09:33Z	Universal Native Descriptor (und) — high-density symbolic protocol for offline edge LLMs + Newton Chain thermodynamic verification. Zero-heap C + pure Python.	NONE
@@ -111,7 +111,7 @@ aerocement|thesis-restructure
 -- hygiene flags (no license/desc) (0 lines)
 
 -- run log tail (last 25 lines)
-[gate] start 2026-09-19T16:40:45Z CONFIRM=0 -> /home/jesse/openroot/reports/gh_audit_20260919_114045
+[gate] start 2026-09-19T16:40:45Z CONFIRM=0 -> $HOME/openroot/reports/gh_audit_20260919_114045
 [banked] inventory: 46 repos (default branches resolved, not assumed)
 [gate] scanning openroot
 [gate] scanning und-protocol

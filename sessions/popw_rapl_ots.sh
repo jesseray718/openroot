@@ -2,7 +2,7 @@
 # popw_rapl_ots.sh v3 — env-var handoff to popw_util.py. No inline Python, no escapes.
 set -euo pipefail
 export PATH="$HOME/.local/bin:$PATH"
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 LEDGER="ledger/popw_thermal.jsonl"
 RECEIPTS="ledger/receipts/ots"

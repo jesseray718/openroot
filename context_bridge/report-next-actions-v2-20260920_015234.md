@@ -41,9 +41,9 @@
 [banked] on-disk remnant found: GOALS.md (1172 bytes) — diff vs draft before overwrite
 [banked] on-disk remnant found: MASTER_TODO.md (1624 bytes) — diff vs draft before overwrite
 [banked] on-disk remnant found: TASK.md (257 bytes) — diff vs draft before overwrite
-[banked] 16 sources scanned -> 0 unique tasks -> /home/jesse/openroot/data/salvaged_tasks_v2_20260920_015234.txt
+[banked] 16 sources scanned -> 0 unique tasks -> $HOME/openroot/data/salvaged_tasks_v2_20260920_015234.txt
 [gate] salvage sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  [EMPTY — 18-task restructure is a permanent known-loss; rebuild from boot-seed queue]
-[held] /home/jesse/openroot/MASTER_TODO.rebuild.v2.md written (0 tasks), staged add-N — human commit gate applies
+[held] $HOME/openroot/MASTER_TODO.rebuild.v2.md written (0 tasks), staged add-N — human commit gate applies
 
 ## Handoff 20260920_015234
 mode=DRY-RUN

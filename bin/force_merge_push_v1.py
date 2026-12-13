@@ -6,7 +6,7 @@
 # [canary] force_merge_push_CANARY_MARKER
 import os, subprocess, sys, platform
 
-REPO = "/home/jesse/openroot"
+REPO = "$HOME/openroot"
 CONFIRM = os.environ.get("CONFIRM", "0") == "1"
 
 def say(tag, msg): print(f"[{tag}] {msg}")

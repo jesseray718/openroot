@@ -28,7 +28,7 @@
 [held] jesseray718/black-locust-rmh: SHAs gone — master head dangling: 542b0124
 [held] jesseray718/AeroCement_Ecosystem: SHAs gone — master head dangling: 13a9f344
 [held] jesseray718/civilization2.0: SHAs gone — master head dangling: 7155853e
-[banked] master-head ledger sealed (36 repos): /home/jesse/openroot/data/master_heads_ledger_20260920_020335.json
+[banked] master-head ledger sealed (36 repos): $HOME/openroot/data/master_heads_ledger_20260920_020335.json
 [gate] tally: unrelated-history=0 dangling=29 other=0 clean=0
 == STAGE B [harvest] openroot master — lost todo-v2.0 hunt ==
 [held] cannot list openroot master commits :: gh: Not Found (HTTP 404)

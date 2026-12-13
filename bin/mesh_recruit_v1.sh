@@ -3,7 +3,7 @@ set -euo pipefail
 set -eu
 export GIT_PAGER=cat PAGER=cat
 export OLLAMA_HOST=http://localhost:11434
-REPO=/home/jesse/openroot
+REPO=$HOME/openroot
 cd "$REPO"
 echo "[canary-head] mesh_recruit_v1 paste intact"
 

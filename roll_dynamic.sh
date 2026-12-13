@@ -7,7 +7,7 @@ set -euo pipefail
 
 TARGET="${TARGET:-optiplex}"
 SRC_ROOT="/data/data/com.termux/files/home"
-DST_ROOT="/home/jesse"
+DST_ROOT="$HOME"
 MODE="${1:-dry}"
 
 mkdir -p "$HOME/tmp"

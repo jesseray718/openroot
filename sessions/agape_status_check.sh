@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Agape mesh status: cheap, read-only, never exits nonzero on missing optional pieces.
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 echo "--- Agape Status $(date -u +%Y-%m-%dT%H:%M:%SZ) ---"
 

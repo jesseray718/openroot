@@ -9,7 +9,7 @@ import json, time, argparse
 from datetime import datetime, timezone
 from pathlib import Path
 
-BASE = Path("/home/jesse/openroot")
+BASE = Path("$HOME/openroot")
 OUT = BASE / "data" / "superlinear" / "rapl_samples.jsonl"
 SYS_UJ = "/sys/class/powercap/intel-rapl:0/energy_uj"
 SYS_MAX = "/sys/class/powercap/intel-rapl:0/max_energy_range_uj"

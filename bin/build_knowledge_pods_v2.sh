@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 echo "=== [0/6] correction first: OpenRouter pricing endpoint ==="
 CELL_BODY="CORRECTION: OpenRouter DOES expose model pricing. GET https://openrouter.ai/api/v1/models returns the full catalog JSON; each model entry contains a pricing object with prompt (input) and completion (output) per-token costs in USD. This was verified live 2026-09-20 by jesse from the actual API and encoded in openrouter_client_v1.py, whose header lists e.g. mistralai/mistral-nemo at 0.019/0.03 dollars per million tokens (tier 2 of the LB loop). Cache discipline: fetch once when online, store to a rates pod keyed by model id, autodossier tier-0.5b then selects best cost-per-capability offline. The earlier claim that no such endpoint exists was a grounding miss, not a fact." python3 bin/corpus_expand_v1.py learn >/dev/null
 echo "[ok] correction cell sealed"
 
-PODS=/home/jesse/pods
+PODS=$HOME/pods
 echo "=== [1/6] POD: prompt_engineering ==="
 mkdir -p "$PODS"/prompt_engineering/{patterns,antipatterns,few_shot,evaluation}
 cat > "$PODS/prompt_engineering/README.md" <<MD

@@ -4,7 +4,7 @@
 set -euo pipefail
 export GIT_PAGER=cat
 GH_USER=jesseray718
-ORIG_REPO=/home/jesse/openroot
+ORIG_REPO=$HOME/openroot
 TS=$(date +%Y%m%d_%H%M%S)
 RPT=$ORIG_REPO/analysis/frp6_${TS}
 mkdir -p "$RPT"

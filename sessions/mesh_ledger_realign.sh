@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd /home/jesse/openroot
+cd $HOME/openroot
 
 LEDGER_PATH="ledger/popw_thermal.jsonl"
 if [ -f "$LEDGER_PATH" ]; then

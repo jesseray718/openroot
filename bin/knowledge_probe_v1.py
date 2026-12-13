@@ -12,7 +12,7 @@ v1.1 fix: no rowid dependence — explicit column lists, enumerate matches.
 """
 import datetime, glob, hashlib, json, os, re, sqlite3, subprocess, urllib.request
 
-ROOT = "/home/jesse/openroot"
+ROOT = "$HOME/openroot"
 DATA_DIR = os.path.join(ROOT, "data")
 CACHE_DB = os.path.join(DATA_DIR, "proof_cache.db")
 REPORT_PATH = os.path.join(ROOT, "analysis",

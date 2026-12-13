@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT=/home/jesse/openroot
+ROOT=$HOME/openroot
 RUN=$ROOT/workareas/ads-sealed-$(date -u +%Y%m%dT%H%M%SZ)
 mkdir -p "$RUN"
 export OPENROOT=$ROOT
@@ -20,7 +20,7 @@ echo "[cycle] dossier: $DOSSIER_FILE"
 echo "[cycle] 2/4 seal the dossier output as a tidbit..."
 python3 - "$RUN" << 'PYEOF'
 import sys, json, time, hashlib, os
-sys.path.insert(0, "/home/jesse/openroot/lib")
+sys.path.insert(0, "$HOME/openroot/lib")
 from openroot_tidbit import Tidbit, Content, Provenance, Semantics, Dependencies, Energy, Receipt, Kind, Basis, seal_record, verify_seal
 run = sys.argv[1]
 raw = open(f"{run}/dossier_raw.json", "rb").read()
@@ -30,7 +30,7 @@ b3 = subprocess.run(["python3","-c","import blake3,sys;print(blake3.blake3(open(
                    capture_output=True, text=True, check=True).stdout.strip()
 t = Tidbit(id="", version=1, kind=Kind.receipt,
     content=Content(path="dossier_raw.json", sha256=sha, blake3=b3, size=len(raw), mtime=time.time()),
-    provenance=Provenance(repo="openroot", commit=subprocess.run(["git","-C","/home/jesse/openroot","rev-parse","--short","HEAD"],capture_output=True,text=True).stdout.strip(), snapshot_root="", file_blake3=b3),
+    provenance=Provenance(repo="openroot", commit=subprocess.run(["git","-C","$HOME/openroot","rev-parse","--short","HEAD"],capture_output=True,text=True).stdout.strip(), snapshot_root="", file_blake3=b3),
     semantics=Semantics(source="worklog+manifest", action="generate+verify", destination="sealed_receipt", tags=["autodossier","v1"]),
     dependencies=Dependencies(), energy=Energy(),
     receipt=Receipt(basis=Basis.measured))
@@ -47,7 +47,7 @@ python3 - "$RUN" << 'PYEOF'
 import sys, json, time, hashlib
 run = sys.argv[1]
 s = json.load(open(f"{run}/sealed_tidbit.json"))
-chain_path = "/home/jesse/openroot/ledger/ads_sealed_chain.jsonl"
+chain_path = "$HOME/openroot/ledger/ads_sealed_chain.jsonl"
 prev = ""
 try:
     prev = [json.loads(l) for l in open(chain_path) if l.strip()][-1]["self_hash"]
@@ -67,7 +67,7 @@ PYEOF
 echo "[cycle] 4/4 replay test: re-verify the seal from disk alone..."
 python3 - "$RUN" << 'PYEOF'
 import sys, json
-sys.path.insert(0, "/home/jesse/openroot/lib")
+sys.path.insert(0, "$HOME/openroot/lib")
 from openroot_tidbit import verify_seal
 run = sys.argv[1]
 s = json.load(open(f"{run}/sealed_tidbit.json"))

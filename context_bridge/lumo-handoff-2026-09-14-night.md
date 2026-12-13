@@ -7,7 +7,7 @@ write YOUR handoff to this folder, same format, append to the ledger.
 - Canonical index FINAL: 34,265 files / 11,108 unique hashes (67% dedup).
 - Top yield cohort: aerocement triad (aerocement_calc.py, aero_thermal_model.py,
   aerocement_ledger.py) — 674 unique modules scored -> yield_ranking.csv.
-- openroot-product built at /home/jesse/src/openroot-product: FastAPI thermal
+- openroot-product built at $HOME/src/openroot-product: FastAPI thermal
   API :8790 (old 8788 untouched), PoPW api_usage hash-chain metering, keys db.
 - agape_distribution.py LIVE: uplift-first surplus allocator (bottom nodes ->
   threshold, contributor 3x brake, 10% legacy endowment, uniform remainder),
@@ -31,7 +31,7 @@ write YOUR handoff to this folder, same format, append to the ledger.
 - Status: pending
 ## KEY PATHS
 - ~/openroot/bin/: yield_rank, grant_radar2, popw_tax_ledger, bootstrap_grok_tarball
-- /home/jesse/src/openroot-product + /home/jesse/src/openroot-product-grok
+- $HOME/src/openroot-product + $HOME/src/openroot-product-grok
 - DBs under ~/openroot/data/: canonical_index, grant_tracker, poww_tax_ledger, api_keys
 ## CRITICAL LESSONS
 1. Verify pasted code with py_compile before judging it broken on target —

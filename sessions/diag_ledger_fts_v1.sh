@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # diag_ledger_fts_v1.sh — one-trip diagnosis + safe fixes. READ-ONLY except noted.
 # Fixes applied only where certain: none touch payloads or history.
-cd /home/jesse/openroot
+cd $HOME/openroot
 set -u   # no -e: collect ALL findings in one run
 
 echo "============================================================"
@@ -10,7 +10,7 @@ echo "============================================================"
 
 echo ""
 echo "=== [1/6] locate every popw ledger with real sizes ==="
-find . /home/jesse -name "popw_thermal.jsonl" -size +0 2>/dev/null | sort -u | while read -r f; do
+find . $HOME -name "popw_thermal.jsonl" -size +0 2>/dev/null | sort -u | while read -r f; do
     printf "%s  lines=%s  bytes=%s\n" "$f" "$(wc -l < "$f")" "$(stat -c %s "$f")"
 done
 
@@ -19,8 +19,8 @@ echo "=== [2/6] JSON-parse every ledger tip (ground truth) ==="
 python3 - <<PYEOF
 import json, glob, os, datetime, time
 seen = set()
-for p in sorted(glob.glob("/home/jesse/openroot/**/popw_thermal.jsonl", recursive=True)) + \
-         sorted(glob.glob("/home/jesse/*/popw_thermal.jsonl")):
+for p in sorted(glob.glob("$HOME/openroot/**/popw_thermal.jsonl", recursive=True)) + \
+         sorted(glob.glob("$HOME/*/popw_thermal.jsonl")):
     if p in seen or not os.path.getsize(p): continue
     seen.add(p)
     with open(p) as f:
@@ -44,7 +44,7 @@ grep -n "popw\|ledger/" bin/or_health.sh | head -n 25
 
 echo ""
 echo "=== [4/6] FIX if or_health points at a wrong/stale path ==="
-GOOD="$(find /home/jesse/openroot -name popw_thermal.jsonl -size +0 2>/dev/null | head -n 1)"
+GOOD="$(find $HOME/openroot -name popw_thermal.jsonl -size +0 2>/dev/null | head -n 1)"
 BADPATH="$(grep -oE "[^\" ]*popw_thermal\.jsonl" bin/or_health.sh | head -n 1)"
 if [ -n "$GOOD" ] && [ -n "$BADPATH" ] && [ "$BADPATH" != "$GOOD" ] && [ ! -f "$BADPATH" ]; then
     cp bin/or_health.sh bin/or_health.sh.bak.diagv1

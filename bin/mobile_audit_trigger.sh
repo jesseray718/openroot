@@ -21,7 +21,7 @@ HOST=$(hostname)
 pkill -f gh_audit_v2 2>/dev/null || true
 sleep 2
 rm -f /tmp/gh_audit_run4.log
-nohup bash /home/jesse/openroot/bin/gh_audit_v2.sh > /tmp/gh_audit_run4.log 2>&1 &
+nohup bash $HOME/openroot/bin/gh_audit_v2.sh > /tmp/gh_audit_run4.log 2>&1 &
 REMOTE_PID=$!
 disown
 sleep 8

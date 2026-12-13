@@ -4,13 +4,13 @@
 import os, re, html, time
 
 SRC_DIRS = [
-    ("/home/jesse/openroot/HANDBOOK",        "Handbook"),
-    ("/home/jesse/src/openroot",             "Main Repo"),
-    ("/home/jesse/openroot/src/openroot-thesis/code/python", "Thesis Code"),
+    ("$HOME/openroot/HANDBOOK",        "Handbook"),
+    ("$HOME/src/openroot",             "Main Repo"),
+    ("$HOME/openroot/src/openroot-thesis/code/python", "Thesis Code"),
 ]
 PRIORITY  = ["README.md", "HANDBOOK.md", "USER_GUIDE.md", "OPENROOT-THESIS-v3.md",
              "SUPPORT.md", "GOALS.md", "CONTRIBUTING.md"]
-OUT_HTML  = "/home/jesse/openroot/data/core_view/index.html"
+OUT_HTML  = "$HOME/openroot/data/core_view/index.html"
 MAX_FILES = 60            # hard cap — view stays fast on phone
 MAX_CHARS = 40_000        # per doc, truncated with marker
 
@@ -76,7 +76,7 @@ for i, (path, label) in enumerate(collected):
     if len(raw) > MAX_CHARS:
         raw, trunc = raw[:MAX_CHARS], "\n\n*(truncated — open source file for full doc)*"
     anchor = "doc%d" % i
-    toc.append(f'<li><a href="#{anchor}">{html.escape(os.path.relpath(path, "/home/jesse"))}</a></li>')
+    toc.append(f'<li><a href="#{anchor}">{html.escape(os.path.relpath(path, "$HOME"))}</a></li>')
     parts.append(f'<section id="{anchor}"><div class="tag">{label} · '
                  f'{time.strftime("%Y-%m-%d", time.localtime(os.path.getmtime(path)))}'
                  f'</div>{md_to_html(raw + trunc)}</section>')

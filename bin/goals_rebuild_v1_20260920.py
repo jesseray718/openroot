@@ -5,7 +5,7 @@
 # Stage C: emit GOALS.rebuild + MASTER_TODO.rebuild DRAFTS (verbatim tasks, no invention) —
 #          human reviews; nothing auto-committed (human is the only commit gate).
 import pathlib, datetime, hashlib
-OPENROOT = "/home/jesse/openroot"
+OPENROOT = "$HOME/openroot"
 STAMP = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 print("[canary] OPENROOT-goals-rebuild-v1-20260920 paste intact")
 report = []
@@ -14,7 +14,7 @@ def say(m):
 
 say("== STAGE A [hunt] setup_restore_v1.sh ==")
 hits = []
-for root in [OPENROOT, "/home/jesse/src/openroot", "/home/jesse"]:
+for root in [OPENROOT, "$HOME/src/openroot", "$HOME"]:
     p = pathlib.Path(root)
     if p.is_dir():
         for f in p.rglob("setup_restore*"):
