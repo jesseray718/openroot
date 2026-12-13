@@ -147,6 +147,9 @@ Removed material is preserved at tags: `archive/attic-20261207-0336`, `archive/p
 <!-- END:REPO-MAP -->
 
 ## Recent Milestones
+### 2026-12-13
+- Offline operating manual v1 + QR bootstrap v2 (chain head=195ab97ff74c7aaa rows=45)
+
 
 ### 2026-12-10
 **FULLY OPERATIONAL TWO-NODE VERIFIED SYSTEM + PUBLIC FRONT DOOR**
