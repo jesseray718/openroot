@@ -392,3 +392,6 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 
 ### 2026-12-14
 - **Pod harvester oscillator v1 shipped (PR #241)** — pure-FTS5 question storm over 117 pods, baseline YIELD 95.26% at 25 ms/question / 39.5 q/s with zero model calls; 24x disk-contention latency finding recorded; formula + repeatable receipt documented in docs/POD_OSCILLATOR_FORMULA.md. basis=measured.
+
+### 2026-12-14
+- **Pod harvester oscillator v1 shipped (PR #241)** — pure-FTS5 question storm over 117 pods, baseline YIELD 95.26% at 25 ms/question / 39.5 q/s with zero model calls; 24x disk-contention latency finding recorded; formula + repeatable receipt documented in docs/POD_OSCILLATOR_FORMULA.md. basis=measured.
