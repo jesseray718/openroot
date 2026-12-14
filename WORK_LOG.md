@@ -354,3 +354,11 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-14 finalize polish
 - PR #236 merged (squash a3ccae3), basis=measured
 - pulse.sh shipped; 130-guard; context_bridge prune (45 renames)
+
+### 2026-12-14 glossary v1 — glossary-ground
+- GLOSSARY.md built: 28 terms grounded in knowledge.pod.sqlite3 (FTS5 evidence quotes)
+- basis=measured
+
+### 2026-12-14 glossary v1 — glossary-readme
+- README: glossary deep-reading link added
+- basis=measured
