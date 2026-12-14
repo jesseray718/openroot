@@ -350,3 +350,7 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-14 links exclusion re-pin
 - PR #235 squash 54a9ead, basis=measured
 - check_markdown_links.py: README.draft.md sha256 re-pinned after #233 edit (hash-pin working as designed)
+
+### 2026-12-14 finalize polish
+- PR #236 merged (squash a3ccae3), basis=measured
+- pulse.sh shipped; 130-guard; context_bridge prune (45 renames)
