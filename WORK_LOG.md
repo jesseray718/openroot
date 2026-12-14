@@ -339,3 +339,10 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - git rm --cached data/fts_index.db (22M) + manifest.json (5.9M); /manifest.json added to .gitignore.
 - Fresh-clone rebuild path: python3 bin/init_knowledge_db.py. Note: bare 'data/' gitignore rule blocked the data/README_PAYLOADS.md add; doc relocated to docs/RUNTIME_DATA.md (this PR).
 - Class fix queued: narrow bare 'data/' ignore rule. Squash SHA: 38b8fd2aa4b9db24f7da93b816b640e1190d697c.
+
+### 2026-12-14 frontdoor numbers fix
+- PR #233 merged (squash 84fcc92), basis=measured
+- Resolved 12.91 kWh/m2 vs 5.2 insolation "contradiction": mode-labeling error (RMH fuel basis, 10 m2 array)
+- Fixed stale lines: contributions ledger :171, README.draft badge + target
+- Spec rule 8 added: eta_raw denominator pinned (banked hot / 24h incident)
+- CREDIBILITY_NOTES.md: resolved framing, status CLOSED
