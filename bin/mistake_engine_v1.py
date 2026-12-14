@@ -3,6 +3,7 @@
 """Mistake composter v1 — real-time terminal mistake ingestion.
 sha256(shape)-keyed solution cache; recurrence = instant non-recompute restore."""
 import sys, os, re, sqlite3, hashlib, datetime
+if len(sys.argv) >= 3 and sys.argv[1] == "hook" and sys.argv[2] == "130": sys.exit(0)  # SIGINT-130-guard
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = ROOT + "/data/mistakes.db"
