@@ -346,3 +346,7 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - Fixed stale lines: contributions ledger :171, README.draft badge + target
 - Spec rule 8 added: eta_raw denominator pinned (banked hot / 24h incident)
 - CREDIBILITY_NOTES.md: resolved framing, status CLOSED
+
+### 2026-12-14 links exclusion re-pin
+- PR #235 squash 54a9ead, basis=measured
+- check_markdown_links.py: README.draft.md sha256 re-pinned after #233 edit (hash-pin working as designed)
