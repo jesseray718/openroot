@@ -168,7 +168,7 @@ efficiency — is structurally forbidden, not merely discouraged.
 | System | Purpose | Ledger Metric | Status |
 |--------|---------|---------------|--------|
 | AeroDisk | Dual energy/RF dish geometry | kWh captured + packets relayed | Spec |
-| AeroCement H-003 | Solar-thermal cascade | 12.91 kWh/m² nightly (sim) | Sim validated |
+| AeroCement H-003 | Solar-thermal cascade | 12.91 kWh/night per 10 m² array (RMH fuel basis, sim) | Sim validated |
 | Cloud 9 Vacuum Tensegrity | Buoyant backbone node | Net lift N vs. heating watts | Prototype |
 | Wood Dish Satellite | RF reflector, low-cost node | Link-days sustained, cost/km | Buildable |
 | Geodesic Frequency Math | Planet-scale node placement | Equal-arc spacing, strut counts | Verified |
