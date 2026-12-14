@@ -22,7 +22,7 @@ EXCLUSIONS = (
             "Pinned draft contains two known broken links, ./CODE_OF_CONDUCT.md "
             "and ./LICENSE; exclusion hides them but does not fix them."
         ),
-        "sha256": "518b6643428d443338cdcfb65ee6be3715b8b57fdbf6331e8f8b2170634eb2ce",
+        "sha256": "2fecdff41fe4f6fe123e2ce331e147b830ecf4bc5e6d4d84fd8936a377bdc8d5",
     },
 )
 
