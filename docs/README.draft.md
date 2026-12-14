@@ -10,7 +10,7 @@
 ## Status Badges
 
 [![Proof of Physical Work](https://img.shields.io/badge/PoPW-8.13M%20ACRE-brightgreen?style=flat-square&logo=bitcoin)]  
-[![Thermal Ledger](https://img.shields.io/badge/Thermal%20Ledger-12.91%20kWh/m²%2Fnight-blue?style=flat-square&logo=thermal)]  
+[![Thermal Ledger](https://img.shields.io/badge/Thermal%20Ledger-12.91%20kWh%2Fnight%20per%2010%20m%C2%B2%20array-blue?style=flat-square&logo=thermal)]  
 [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281/zenodo.21225683-589632?style=flat-square&logo=zenodo)]  
 [![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-orange?style=flat-square&logo=gnu)]  
 [![ACRE Token](https://img.shields.io/badge/ACRE-16.27M%20cumulative-purple?style=flat-square&logo=solana)]  
@@ -85,7 +85,7 @@ Utility of a delivered benefit scales with (1 − recipient_percentile)² — th
 - **Volumetric blackbody concrete** — 95%+ solar absorption
 - **Passive stack-effect circulation** — no pumps
 - **Subterranean thermal storage** — 35°F cooling from 120°F inlet
-- **Target:** 12.91 kWh/m² nightly capture (validated simulation)
+- **Target:** 12.91 kWh/night per 10 m² array (RMH fuel basis, sim); solar Mode A honest budget ~0.94 kWh/m²/day banked heat+cold
 - **Status:** Simulation complete, physical prototype needed
 
 ### ② Black Locust Coppice + Rocket Mass Heater

@@ -106,6 +106,9 @@ the corrected Stirling envelope still applies at the extraction end:
    vacuum-gap jacket is measured to raise it.
 7. H-003 nightly capture labeled **per 10 m² array** (12.91 kWh/night =>
    1.29 kWh/m²/night).
+8. **eta_raw denominator is fixed:** eta_raw = kWh(hot) banked / kWh incident on
+   aperture over the full run (24 h). Any other denominator (post-duct flux,
+   sun-hours-only) is reported as a separate named metric, never as eta_raw.
 
 ---
 
