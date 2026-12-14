@@ -378,3 +378,7 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-14 next-steps — mistakes-pod
 - mistakes-gold-v1 pod built: sealed solution corpus podded as FTS5 cells under ~/openroot/pods/golden
 - basis=measured
+
+### 2026-12-14 next-steps — challenge-ship
+- PR #238 merged (squash 1751cf6): recompute packet + receipts live on main
+- basis=measured
