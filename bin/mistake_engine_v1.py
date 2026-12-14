@@ -4,7 +4,7 @@
 sha256(shape)-keyed solution cache; recurrence = instant non-recompute restore."""
 import sys, os, re, sqlite3, hashlib, datetime
 
-ROOT = "$HOME/openroot"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = ROOT + "/data/mistakes.db"
 SOLDIR = ROOT + "/context_bridge/mistake_solutions"
 
