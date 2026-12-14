@@ -366,3 +366,15 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-14 glossary v1 — glossary-receipt
 - PR #237 merged (squash 838b631); glossary + README links live on main
 - basis=measured
+
+### 2026-12-14 next-steps — challenge-packet
+- docs/challenge/RECOMPUTE_CHALLENGE_54.md written: mode-labeling resolution + Mode A inputs + deliverables invitation
+- basis=measured
+
+### 2026-12-14 next-steps — challenge-issue
+- recompute challenge posted to GitHub issues as the stranger-friendly entry point (no hardware required)
+- basis=measured
+
+### 2026-12-14 next-steps — mistakes-pod
+- mistakes-gold-v1 pod built: sealed solution corpus podded as FTS5 cells under ~/openroot/pods/golden
+- basis=measured
