@@ -159,3 +159,7 @@ Removed material is preserved at tags: `archive/attic-20261207-0336`, `archive/p
 - Energy-measured AI: RAPL-metered (~12–16 kJ per local model call); hybrid routing proven — FTS5 bot beats the local 7B model on lookups at ~0 J (graded 0.33 vs 0.00; honestly below gate, v3 rerun queued).
 - QR bootstrap camera-verified cross-phone; OpenTimestamps receipts pending Bitcoin confirmation.
 - Inter-AI meta-workflow published (PR #221): any AI, any person, can run the intake/convergence protocol.
+
+## Glossary
+
+New to the vocabulary? Start at [docs/GLOSSARY.md](docs/GLOSSARY.md) — every term, plain language, evidence-quoted.
