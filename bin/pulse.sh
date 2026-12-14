@@ -18,8 +18,18 @@ try:
     t = time.time()
     c = sqlite3.connect(f"file:{p}?mode=ro", uri=True)
     c.execute("PRAGMA query_only=ON")
-    n = c.execute("SELECT count(*) FROM words WHERE words MATCH ?",
-                  ("aerocement OR blake2b",)).fetchone()[0]
+    tbl = None
+    for cand in ("cells_fts", "words", "cell_fts"):
+        try:
+            c.execute(f"SELECT count(*) FROM {cand}").fetchone()
+            tbl = cand
+            break
+        except sqlite3.OperationalError:
+            pass
+    if tbl is None:
+        raise sqlite3.OperationalError("no FTS table found in pod")
+    q = f"SELECT count(*) FROM {tbl} WHERE {tbl} MATCH ?"
+    n = c.execute(q, ("aerocement OR blake2b OR heredoc",)).fetchone()[0]
     print(f"fts: {n} hits, {int((time.time()-t)*1000)}ms ({os.path.basename(p)})")
     if n == 0: print("WARN: zero hits — index empty?")
 except sqlite3.OperationalError as e:
