@@ -362,3 +362,7 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-14 glossary v1 — glossary-readme
 - README: glossary deep-reading link added
 - basis=measured
+
+### 2026-12-14 glossary v1 — glossary-receipt
+- PR #237 merged (squash 838b631); glossary + README links live on main
+- basis=measured
