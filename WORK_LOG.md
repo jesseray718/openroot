@@ -398,3 +398,5 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - correction: an earlier draft receipt cited squash 1b8064f (PR #246) in error; PR #247 true squash is 8073cc4; the draft never reached main
 
 - fix: README hero issues link absolute URL, PR #248 squash f1a7195 (basis=measured, 20261215T201413Z)
+
+- review-request issues opened: mix #249, permeability #250, thermal #251; brief linked via PR #252 squash b84116f (basis=measured, 20261215T202141Z)
