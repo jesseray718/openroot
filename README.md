@@ -1,5 +1,32 @@
 # OpenRoot
 
+**AeroCement Commons: open research into whether low-cost foamed cement can
+make locally buildable shelter and passive thermal systems practical.**
+
+We publish designs, tests, and failures so others can reproduce and improve
+them. OpenRoot is the evidence infrastructure: local-first knowledge pods,
+full-text search, and hash-chained receipts so every result can be traced to
+its sources and checked on your own machine.
+
+**Current stage: promising concepts and preliminary work. Material properties
+and system performance still need independent testing — see the
+[claims table](docs/CLAIMS_TABLE.md).**
+
+## Start here
+- [Research brief](docs/RESEARCH_BRIEF_AEROCEMENT.md) — the one-page summary of hypothesis, first experiment, and help requested
+- [Claims table](docs/CLAIMS_TABLE.md) — what is external, observed, hypothesis, or replicated
+- [Operating manual](docs/OPERATING_MANUAL_v1.md) — run the local pod/search/verify workflow
+- [Whitepaper](docs/) — full architecture
+
+## Path
+**Materials research -> tested components -> tested thermal system -> open designs others can adapt**
+
+Anyone can: **[See the experiment](docs/RESEARCH_BRIEF_AEROCEMENT.md)** /
+**[Help test it](../../issues)** / **[Explore the long-term vision](docs/)**
+
+---
+
+
 Local-first knowledge pods: SHA-256-sealed corpora, FTS5 + Nomic hybrid retrieval, grounded local-model answers, correction-ledger evaluation.
 
 Site: [OpenRoot overview](https://jesseray718.github.io/openroot/) · [Open the OpenRoot Chain Viewer](https://screenshot-to-scene-9489.lovable.app)
