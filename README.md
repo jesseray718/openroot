@@ -22,7 +22,7 @@ and system performance still need independent testing — see the
 **Materials research -> tested components -> tested thermal system -> open designs others can adapt**
 
 Anyone can: **[See the experiment](docs/RESEARCH_BRIEF_AEROCEMENT.md)** /
-**[Help test it](../../issues)** / **[Explore the long-term vision](docs/)**
+**[Help test it](https://github.com/jesseray718/openroot/issues)** / **[Explore the long-term vision](docs/)**
 
 ---
 
