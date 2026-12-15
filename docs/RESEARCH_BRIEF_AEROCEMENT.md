@@ -49,10 +49,10 @@ and compressive strength?
    measured energy balance with defined system boundaries.
 
 ## Exact help requested
-1. Materials/cement lab: review the mix-comparison protocol (Issue TBD).
+1. Materials/cement lab: review the mix-comparison protocol (#249).
 2. Building science / HVAC: review the thermal test boundary and whether
-   stack-effect draft can overcome total loop resistance (Issue TBD).
-3. Open-hardware builders: review documentation reproducibility (Issue TBD).
+2. Building science / HVAC: review the thermal test boundary and whether stack-effect draft can overcome total loop resistance (#251).
+3. Open-hardware builders: review documentation reproducibility (#250).
 
 ## Status
 Concepts and preliminary designs; material properties and system
