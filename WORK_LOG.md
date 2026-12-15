@@ -396,3 +396,5 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-15
 - frontdoor overhaul v1: research brief + claims table + README hero, PR #247 squash 8073cc4 (basis=measured, MODE=live 20261215T200129Z)
 - correction: an earlier draft receipt cited squash 1b8064f (PR #246) in error; PR #247 true squash is 8073cc4; the draft never reached main
+
+- fix: README hero issues link absolute URL, PR #248 squash f1a7195 (basis=measured, 20261215T201413Z)
