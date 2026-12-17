@@ -400,3 +400,10 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 - fix: README hero issues link absolute URL, PR #248 squash f1a7195 (basis=measured, 20261215T201413Z)
 
 - review-request issues opened: mix #249, permeability #250, thermal #251; brief linked via PR #252 squash b84116f (basis=measured, 20261215T202141Z)
+### 2026-12-17 — coder crew end-to-end GREEN (basis=measured)
+- `DISPATCH COMPLETE: done=1 bounced=0`, verifier score=10 (dispatch-20261217T092038Z)
+- Fixed layers: enqueue guard (autohealer-spam rejection), urllib client replacing curl
+  (curl POSTs return nothing in this env — forensic-20261216T200026Z.log), chat-completions
+  endpoint + system context, ask_seat stdin fix + dead BODY-line removal, grading prompt.
+- Doctrine added: no curl POSTs for model calls; embedded-python-in-bash gets BOTH
+  bash -n and an extracted py_compile gate; machine-written sed needs dry-run gating.
