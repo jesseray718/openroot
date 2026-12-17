@@ -407,3 +407,7 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
   endpoint + system context, ask_seat stdin fix + dead BODY-line removal, grading prompt.
 - Doctrine added: no curl POSTs for model calls; embedded-python-in-bash gets BOTH
   bash -n and an extracted py_compile gate; machine-written sed needs dry-run gating.
+
+### 2026-12-17 — ship receipt
+- PR #253 squash-merged, SHA 7c8e510c05bee45989b7b52cb01d1fea5afed875, feat/crew-pyclient-guard (basis=measured)
+- Crew patches live on main: task_queue_v1.py guard + crew_dispatch_v1.sh urllib client
