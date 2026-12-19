@@ -1,0 +1,1948 @@
+{
+  "ts": "20261213T153657Z",
+  "pods": 144,
+  "elapsed_s": 63.02,
+  "rows": [
+    {
+      "n": 1,
+      "q": "cherry-pick --skip",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 1003.9,
+      "top_pods": [
+        [
+          "evidence-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "q": "cherry-pick --continue",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 145.3,
+      "top_pods": [
+        [
+          "evidence-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "q": "git reflog",
+      "hits": 5,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 340.1,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          2
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          2
+        ],
+        [
+          "cells.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "q": "merge-base",
+      "hits": 34,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1263.8,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          10
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          7
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          7
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "q": "rebase --onto",
+      "hits": 18,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 377.1,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          4
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          4
+        ],
+        [
+          "cells.pod.sqlite3",
+          2
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "q": "git rebase --continue",
+      "hits": 27,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 171.9,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          7
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          7
+        ],
+        [
+          "cheatsheets-20261127-211739.pod.sqlite3",
+          5
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "q": "non-fast-forward",
+      "hits": 84,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1841.6,
+      "top_pods": [
+        [
+          "model-v2.pod.sqlite3",
+          20
+        ],
+        [
+          "cells.pod.sqlite3",
+          13
+        ],
+        [
+          "ledger-v2.pod.sqlite3",
+          10
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "q": "push --force-with-lease",
+      "hits": 11,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1972.4,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          4
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          4
+        ],
+        [
+          "cheatsheets-20261127-211739.pod.sqlite3",
+          2
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "q": "ghost origin",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 226.9,
+      "top_pods": [
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "q": "openroot-dossier",
+      "hits": 132,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 519.9,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          36
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          35
+        ],
+        [
+          "cheatsheets-20261127-211739.pod.sqlite3",
+          20
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "q": "WORK_LOG.md",
+      "hits": 55,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 2519.0,
+      "top_pods": [
+        [
+          "core-docs-v2-20261130T113601Z.pod.sqlite3",
+          11
+        ],
+        [
+          "core-docs-20261130T113502Z.pod.sqlite3",
+          10
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          9
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "q": "newton_chain.jsonl",
+      "hits": 52,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 750.5,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          12
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          12
+        ],
+        [
+          "opencell-v1.pod.sqlite3",
+          8
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "q": "popw_thermal.jsonl",
+      "hits": 22,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 566.3,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          7
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          6
+        ],
+        [
+          "core-docs-v2-20261130T113601Z.pod.sqlite3",
+          3
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "q": "sessions chain",
+      "hits": 49,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 141.1,
+      "top_pods": [
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          49
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "q": "seal_session_v1.py",
+      "hits": 0,
+      "artifact_hits": 223,
+      "verdict": "ARTIFACT_ZERO",
+      "ms": 1433.9,
+      "top_pods": []
+    },
+    {
+      "n": 16,
+      "q": "verify_sessions_v1.py",
+      "hits": 0,
+      "artifact_hits": 222,
+      "verdict": "ARTIFACT_ZERO",
+      "ms": 42.5,
+      "top_pods": []
+    },
+    {
+      "n": 17,
+      "q": "payload_sha",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 857.3,
+      "top_pods": [
+        [
+          "records-v3.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 18,
+      "q": "prev_head",
+      "hits": 49,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 37.3,
+      "top_pods": [
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          49
+        ]
+      ]
+    },
+    {
+      "n": 19,
+      "q": "record_digest",
+      "hits": 3,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 1774.7,
+      "top_pods": [
+        [
+          "core-docs-v2-20261130T113601Z.pod.sqlite3",
+          2
+        ],
+        [
+          "research-docs-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 20,
+      "q": "rows_now=52",
+      "hits": 0,
+      "artifact_hits": 74,
+      "verdict": "ARTIFACT_ZERO",
+      "ms": 1054.4,
+      "top_pods": []
+    },
+    {
+      "n": 21,
+      "q": "19ac09f698b32a41",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 1087.3,
+      "top_pods": []
+    },
+    {
+      "n": 22,
+      "q": "8239e6af",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 469.2,
+      "top_pods": []
+    },
+    {
+      "n": 23,
+      "q": "f1798258",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 657.9,
+      "top_pods": [
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 24,
+      "q": "open timestamps",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 2054.9,
+      "top_pods": []
+    },
+    {
+      "n": 25,
+      "q": "ots receipt",
+      "hits": 2,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 633.8,
+      "top_pods": [
+        [
+          "git-history-20261213T043636Z.pod.sqlite3",
+          2
+        ]
+      ]
+    },
+    {
+      "n": 26,
+      "q": "aerocement",
+      "hits": 5229,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 66.5,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          1126
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          1068
+        ],
+        [
+          "links-v2.pod.sqlite3",
+          343
+        ]
+      ]
+    },
+    {
+      "n": 27,
+      "q": "open-cell",
+      "hits": 832,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 202.4,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          232
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          228
+        ],
+        [
+          "sha256-v2.pod.sqlite3",
+          25
+        ]
+      ]
+    },
+    {
+      "n": 28,
+      "q": "thermal labyrinth",
+      "hits": 172,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 164.9,
+      "top_pods": [
+        [
+          "replayed-v1.pod.sqlite3",
+          35
+        ],
+        [
+          "records-v1.pod.sqlite3",
+          29
+        ],
+        [
+          "effect-v1.pod.sqlite3",
+          15
+        ]
+      ]
+    },
+    {
+      "n": 29,
+      "q": "stack effect",
+      "hits": 698,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 800.2,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          244
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          240
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          34
+        ]
+      ]
+    },
+    {
+      "n": 30,
+      "q": "desiccant",
+      "hits": 1097,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 197.0,
+      "top_pods": [
+        [
+          "model-v2.pod.sqlite3",
+          263
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          230
+        ],
+        [
+          "answers-v2.pod.sqlite3",
+          78
+        ]
+      ]
+    },
+    {
+      "n": 31,
+      "q": "blackbody",
+      "hits": 582,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 51.7,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          135
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          126
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          34
+        ]
+      ]
+    },
+    {
+      "n": 32,
+      "q": "cold-capture",
+      "hits": 3,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 298.2,
+      "top_pods": [
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "kai9000-gold-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "thermal-closed-loop-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 33,
+      "q": "stirling",
+      "hits": 1594,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 563.5,
+      "top_pods": [
+        [
+          "model-v2.pod.sqlite3",
+          491
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          490
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          34
+        ]
+      ]
+    },
+    {
+      "n": 34,
+      "q": "activated carbon",
+      "hits": 663,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 825.3,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          214
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          210
+        ],
+        [
+          "evidence-v2.pod.sqlite3",
+          43
+        ]
+      ]
+    },
+    {
+      "n": 35,
+      "q": "rocket mass heater",
+      "hits": 478,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1451.8,
+      "top_pods": [
+        [
+          "links-v2.pod.sqlite3",
+          104
+        ],
+        [
+          "index-v2.pod.sqlite3",
+          36
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          35
+        ]
+      ]
+    },
+    {
+      "n": 36,
+      "q": "black locust",
+      "hits": 1321,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 143.6,
+      "top_pods": [
+        [
+          "model-v2.pod.sqlite3",
+          199
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          196
+        ],
+        [
+          "links-v2.pod.sqlite3",
+          92
+        ]
+      ]
+    },
+    {
+      "n": 37,
+      "q": "robinetin",
+      "hits": 2,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 90.6,
+      "top_pods": [
+        [
+          "black-locust-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "worldsave-battery-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 38,
+      "q": "zirconia",
+      "hits": 18,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1459.7,
+      "top_pods": [
+        [
+          "aerocement-thermal-labyrinth-v1.pod.sqlite3",
+          15
+        ],
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "worldsave-battery-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 39,
+      "q": "AR glass fiber",
+      "hits": 23,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1440.4,
+      "top_pods": [
+        [
+          "aperture-v1.pod.sqlite3",
+          3
+        ],
+        [
+          "opencell-v1.pod.sqlite3",
+          3
+        ],
+        [
+          "index-v2.pod.sqlite3",
+          3
+        ]
+      ]
+    },
+    {
+      "n": 40,
+      "q": "650 kg",
+      "hits": 21,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1206.2,
+      "top_pods": [
+        [
+          "aerocement-thermal-labyrinth-v1.pod.sqlite3",
+          17
+        ],
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "thermal-closed-loop-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 41,
+      "q": "embodied carbon",
+      "hits": 3,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 955.2,
+      "top_pods": [
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "golden_sealed_precompiled_packets.sqlite3",
+          1
+        ],
+        [
+          "index-v2.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 42,
+      "q": "carbon-negative",
+      "hits": 391,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 997.9,
+      "top_pods": [
+        [
+          "replayed-v1.pod.sqlite3",
+          35
+        ],
+        [
+          "links-v2.pod.sqlite3",
+          32
+        ],
+        [
+          "records-v1.pod.sqlite3",
+          31
+        ]
+      ]
+    },
+    {
+      "n": 43,
+      "q": "permaculture",
+      "hits": 1481,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 390.4,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          149
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          147
+        ],
+        [
+          "fts5-v2.pod.sqlite3",
+          124
+        ]
+      ]
+    },
+    {
+      "n": 44,
+      "q": "heirloom seed",
+      "hits": 241,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 244.5,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          88
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          88
+        ],
+        [
+          "evidence-v2.pod.sqlite3",
+          13
+        ]
+      ]
+    },
+    {
+      "n": 45,
+      "q": "aquaponics",
+      "hits": 630,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 92.1,
+      "top_pods": [
+        [
+          "model-v2.pod.sqlite3",
+          182
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          181
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          34
+        ]
+      ]
+    },
+    {
+      "n": 46,
+      "q": "tilapia",
+      "hits": 128,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 359.3,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          52
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          52
+        ],
+        [
+          "store-v1.pod.sqlite3",
+          8
+        ]
+      ]
+    },
+    {
+      "n": 47,
+      "q": "coppice",
+      "hits": 653,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 815.9,
+      "top_pods": [
+        [
+          "fts5-v2.pod.sqlite3",
+          73
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          72
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          70
+        ]
+      ]
+    },
+    {
+      "n": 48,
+      "q": "wet bulb",
+      "hits": 308,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1304.6,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          57
+        ],
+        [
+          "links-v2.pod.sqlite3",
+          56
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          46
+        ]
+      ]
+    },
+    {
+      "n": 49,
+      "q": "worldsave battery",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 66.0,
+      "top_pods": [
+        [
+          "worldsave-battery-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 50,
+      "q": "closed thermal loop",
+      "hits": 4,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 864.1,
+      "top_pods": [
+        [
+          "black-locust-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 51,
+      "q": "optiplex3060",
+      "hits": 565,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1473.6,
+      "top_pods": [
+        [
+          "fts5-v2.pod.sqlite3",
+          122
+        ],
+        [
+          "sha256-v2.pod.sqlite3",
+          76
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          39
+        ]
+      ]
+    },
+    {
+      "n": 52,
+      "q": "a15",
+      "hits": 2532,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 852.0,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          816
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          148
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          145
+        ]
+      ]
+    },
+    {
+      "n": 53,
+      "q": "termux",
+      "hits": 2175,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 920.0,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          189
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          185
+        ],
+        [
+          "links-v2.pod.sqlite3",
+          106
+        ]
+      ]
+    },
+    {
+      "n": 54,
+      "q": "shizuku",
+      "hits": 210,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 443.9,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          43
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          39
+        ],
+        [
+          "hot-v1.pod.sqlite3",
+          10
+        ]
+      ]
+    },
+    {
+      "n": 55,
+      "q": "kai9000",
+      "hits": 1070,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 121.8,
+      "top_pods": [
+        [
+          "links-v2.pod.sqlite3",
+          169
+        ],
+        [
+          "sha256-v2.pod.sqlite3",
+          68
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          48
+        ]
+      ]
+    },
+    {
+      "n": 56,
+      "q": "podroid",
+      "hits": 69,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 42.7,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          30
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          30
+        ],
+        [
+          "store-v1.pod.sqlite3",
+          8
+        ]
+      ]
+    },
+    {
+      "n": 57,
+      "q": "alpine",
+      "hits": 423,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 639.2,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          44
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          34
+        ],
+        [
+          "cells.pod.sqlite3",
+          32
+        ]
+      ]
+    },
+    {
+      "n": 58,
+      "q": "ssh",
+      "hits": 3355,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 272.8,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          764
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          573
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          571
+        ]
+      ]
+    },
+    {
+      "n": 59,
+      "q": "llama.cpp",
+      "hits": 959,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1434.0,
+      "top_pods": [
+        [
+          "links-v2.pod.sqlite3",
+          90
+        ],
+        [
+          "sha256-v2.pod.sqlite3",
+          54
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          34
+        ]
+      ]
+    },
+    {
+      "n": 60,
+      "q": "llama-server",
+      "hits": 291,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 943.0,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          32
+        ],
+        [
+          "qwen-v1.pod.sqlite3",
+          14
+        ],
+        [
+          "cached-v1.pod.sqlite3",
+          13
+        ]
+      ]
+    },
+    {
+      "n": 61,
+      "q": "llama-cli",
+      "hits": 96,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 301.7,
+      "top_pods": [
+        [
+          "links-v2.pod.sqlite3",
+          13
+        ],
+        [
+          "cached-v1.pod.sqlite3",
+          8
+        ],
+        [
+          "pathway-v1.pod.sqlite3",
+          7
+        ]
+      ]
+    },
+    {
+      "n": 62,
+      "q": "gguf",
+      "hits": 691,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 296.4,
+      "top_pods": [
+        [
+          "sha256-v2.pod.sqlite3",
+          43
+        ],
+        [
+          "hash-v2.pod.sqlite3",
+          38
+        ],
+        [
+          "index-v1.pod.sqlite3",
+          35
+        ]
+      ]
+    },
+    {
+      "n": 63,
+      "q": "mistral",
+      "hits": 222,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 335.1,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          33
+        ],
+        [
+          "qwen-v1.pod.sqlite3",
+          17
+        ],
+        [
+          "answers-v1.pod.sqlite3",
+          16
+        ]
+      ]
+    },
+    {
+      "n": 64,
+      "q": "qwen",
+      "hits": 406,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 484.4,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          80
+        ],
+        [
+          "qwen-v3.pod.sqlite3",
+          54
+        ],
+        [
+          "qwen-v1.pod.sqlite3",
+          40
+        ]
+      ]
+    },
+    {
+      "n": 65,
+      "q": "qr bootstrap",
+      "hits": 64,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 742.9,
+      "top_pods": [
+        [
+          "cheater-python-toolbelt-v1.pod.sqlite3",
+          31
+        ],
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          27
+        ],
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          4
+        ]
+      ]
+    },
+    {
+      "n": 66,
+      "q": "reticulum",
+      "hits": 566,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 459.1,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          240
+        ],
+        [
+          "links-v2.pod.sqlite3",
+          45
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          37
+        ]
+      ]
+    },
+    {
+      "n": 67,
+      "q": "lxmf",
+      "hits": 376,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 420.2,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          171
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          37
+        ],
+        [
+          "cheater-python-toolbelt-v1.pod.sqlite3",
+          33
+        ]
+      ]
+    },
+    {
+      "n": 68,
+      "q": "esp32",
+      "hits": 186,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 511.9,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          52
+        ],
+        [
+          "cells.pod.sqlite3",
+          18
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          13
+        ]
+      ]
+    },
+    {
+      "n": 69,
+      "q": "lora",
+      "hits": 404,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 98.1,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          70
+        ],
+        [
+          "cells.pod.sqlite3",
+          56
+        ],
+        [
+          "pathway-v2.pod.sqlite3",
+          19
+        ]
+      ]
+    },
+    {
+      "n": 70,
+      "q": "tailscale",
+      "hits": 254,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 361.3,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          47
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          45
+        ],
+        [
+          "cells.pod.sqlite3",
+          42
+        ]
+      ]
+    },
+    {
+      "n": 71,
+      "q": "offload",
+      "hits": 137,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 1334.2,
+      "top_pods": [
+        [
+          "index-v2.pod.sqlite3",
+          21
+        ],
+        [
+          "cells.pod.sqlite3",
+          11
+        ],
+        [
+          "matches-v2.pod.sqlite3",
+          10
+        ]
+      ]
+    },
+    {
+      "n": 72,
+      "q": "ram-cache",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 1505.9,
+      "top_pods": [
+        [
+          "cached-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 73,
+      "q": "systemd",
+      "hits": 100,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 364.1,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          22
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          19
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          18
+        ]
+      ]
+    },
+    {
+      "n": 74,
+      "q": "blender",
+      "hits": 4,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 190.6,
+      "top_pods": [
+        [
+          "cascade-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "energy-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "thermal-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 75,
+      "q": "openroot_qr_verify_v2.sh",
+      "hits": 0,
+      "artifact_hits": 3,
+      "verdict": "ARTIFACT_ZERO",
+      "ms": 200.2,
+      "top_pods": []
+    },
+    {
+      "n": 76,
+      "q": "fts5",
+      "hits": 917,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 635.5,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          188
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          187
+        ],
+        [
+          "cheater-python-toolbelt-v1.pod.sqlite3",
+          87
+        ]
+      ]
+    },
+    {
+      "n": 77,
+      "q": "bm25",
+      "hits": 148,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 276.4,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          78
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          31
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          30
+        ]
+      ]
+    },
+    {
+      "n": 78,
+      "q": "golden pod",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 205.1,
+      "top_pods": []
+    },
+    {
+      "n": 79,
+      "q": "cheater pod",
+      "hits": 125,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 77.9,
+      "top_pods": [
+        [
+          "cheater-python-toolbelt-v1.pod.sqlite3",
+          49
+        ],
+        [
+          "blake2b-v1.pod.sqlite3",
+          36
+        ],
+        [
+          "blake2b-v2.pod.sqlite3",
+          36
+        ]
+      ]
+    },
+    {
+      "n": 80,
+      "q": "MANIFEST.sha256",
+      "hits": 53,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 219.9,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          18
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          17
+        ],
+        [
+          "core-docs-v2-20261130T113601Z.pod.sqlite3",
+          4
+        ]
+      ]
+    },
+    {
+      "n": 81,
+      "q": "blake2b",
+      "hits": 544,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 39.0,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          98
+        ],
+        [
+          "cheater-python-toolbelt-v1.pod.sqlite3",
+          95
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          84
+        ]
+      ]
+    },
+    {
+      "n": 82,
+      "q": "blake3",
+      "hits": 5942,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 64.9,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          2128
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          2111
+        ],
+        [
+          "cheatsheets-20261127-211739.pod.sqlite3",
+          1525
+        ]
+      ]
+    },
+    {
+      "n": 83,
+      "q": "sha256",
+      "hits": 8043,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 40.0,
+      "top_pods": [
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          2597
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          2571
+        ],
+        [
+          "cheatsheets-20261127-211739.pod.sqlite3",
+          1565
+        ]
+      ]
+    },
+    {
+      "n": 84,
+      "q": "merkle",
+      "hits": 896,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 112.7,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          94
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          65
+        ],
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          57
+        ]
+      ]
+    },
+    {
+      "n": 85,
+      "q": "mistake_engine_v1.py",
+      "hits": 16,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 657.1,
+      "top_pods": [
+        [
+          "aerocement-v1.pod.sqlite3",
+          3
+        ],
+        [
+          "keyword-v1.pod.sqlite3",
+          3
+        ],
+        [
+          "pathway-v1.pod.sqlite3",
+          2
+        ]
+      ]
+    },
+    {
+      "n": 86,
+      "q": "compost",
+      "hits": 237,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 496.8,
+      "top_pods": [
+        [
+          "hash-v2.pod.sqlite3",
+          52
+        ],
+        [
+          "model-v2.pod.sqlite3",
+          52
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          17
+        ]
+      ]
+    },
+    {
+      "n": 87,
+      "q": "basis=measured",
+      "hits": 65,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 438.6,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          26
+        ],
+        [
+          "core-docs-v2-20261130T113601Z.pod.sqlite3",
+          16
+        ],
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          11
+        ]
+      ]
+    },
+    {
+      "n": 88,
+      "q": "design_intent",
+      "hits": 11,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 996.6,
+      "top_pods": [
+        [
+          "cells.pod.sqlite3",
+          5
+        ],
+        [
+          "thermal-closed-loop-v1.pod.sqlite3",
+          2
+        ],
+        [
+          "black-locust-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 89,
+      "q": "conceptual_definition",
+      "hits": 2,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 288.7,
+      "top_pods": [
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "worldsave-battery-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 90,
+      "q": "hype gate",
+      "hits": 355,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 710.6,
+      "top_pods": [
+        [
+          "fts5-v2.pod.sqlite3",
+          62
+        ],
+        [
+          "replayed-v1.pod.sqlite3",
+          38
+        ],
+        [
+          "sha256-v2.pod.sqlite3",
+          38
+        ]
+      ]
+    },
+    {
+      "n": 91,
+      "q": "superlinear_factor",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 183.7,
+      "top_pods": [
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 92,
+      "q": "agape oscillator",
+      "hits": 6,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 489.5,
+      "top_pods": [
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          4
+        ],
+        [
+          "git-history-20261213T043636Z.pod.sqlite3",
+          2
+        ]
+      ]
+    },
+    {
+      "n": 93,
+      "q": "sovereign oscillator",
+      "hits": 2,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 705.2,
+      "top_pods": [
+        [
+          "concepts-synergetic-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 94,
+      "q": "autodossier.py",
+      "hits": 12,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 789.5,
+      "top_pods": [
+        [
+          "cheatsheets-20261127-211206.pod.sqlite3",
+          4
+        ],
+        [
+          "cheatsheets-20261128-045116.pod.sqlite3",
+          4
+        ],
+        [
+          "core-docs-20261130T113502Z.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 95,
+      "q": "openroot_workbench.py",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 69.6,
+      "top_pods": []
+    },
+    {
+      "n": 96,
+      "q": "dense precompile",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 503.8,
+      "top_pods": []
+    },
+    {
+      "n": 97,
+      "q": "recompute match",
+      "hits": 0,
+      "artifact_hits": 0,
+      "verdict": "TRUE_GAP",
+      "ms": 219.7,
+      "top_pods": []
+    },
+    {
+      "n": 98,
+      "q": "zero-recompute",
+      "hits": 116,
+      "artifact_hits": 0,
+      "verdict": "STRONG",
+      "ms": 484.2,
+      "top_pods": [
+        [
+          "reticulum-lxmf-sealedbundles-v1.pod.sqlite3",
+          86
+        ],
+        [
+          "core-docs-v2-20261130T113601Z.pod.sqlite3",
+          13
+        ],
+        [
+          "research-docs-v1.pod.sqlite3",
+          7
+        ]
+      ]
+    },
+    {
+      "n": 99,
+      "q": "evidence index",
+      "hits": 3,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 1757.9,
+      "top_pods": [
+        [
+          "records-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "stores-v1.pod.sqlite3",
+          1
+        ],
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    },
+    {
+      "n": 100,
+      "q": "frontdoor",
+      "hits": 1,
+      "artifact_hits": 0,
+      "verdict": "ok",
+      "ms": 199.4,
+      "top_pods": [
+        [
+          "ledger-reflections-v1.pod.sqlite3",
+          1
+        ]
+      ]
+    }
+  ]
+}
