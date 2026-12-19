@@ -1,0 +1,1456 @@
+{
+ "pods": 142,
+ "questions": [
+  {
+   "q": "\"kai9000\"",
+   "cells": 1069,
+   "ms": 82.2
+  },
+  {
+   "q": "\"thermal labyrinth\"",
+   "cells": 170,
+   "ms": 39.3
+  },
+  {
+   "q": "\"aerocement\"",
+   "cells": 5224,
+   "ms": 36.8
+  },
+  {
+   "q": "\"open-cell\"",
+   "cells": 831,
+   "ms": 51.3
+  },
+  {
+   "q": "\"stack effect\"",
+   "cells": 697,
+   "ms": 38.2
+  },
+  {
+   "q": "\"desiccant\"",
+   "cells": 1096,
+   "ms": 670.2
+  },
+  {
+   "q": "\"blackbody\"",
+   "cells": 582,
+   "ms": 66.6
+  },
+  {
+   "q": "\"cold-capture\"",
+   "cells": 3,
+   "ms": 326.1
+  },
+  {
+   "q": "\"rocket mass heater\"",
+   "cells": 477,
+   "ms": 167.3
+  },
+  {
+   "q": "\"black locust\"",
+   "cells": 1318,
+   "ms": 912.2
+  },
+  {
+   "q": "\"zirconia\"",
+   "cells": 16,
+   "ms": 87.8
+  },
+  {
+   "q": "\"AR glass fiber\"",
+   "cells": 23,
+   "ms": 919.8
+  },
+  {
+   "q": "\"blake2b\"",
+   "cells": 542,
+   "ms": 66.7
+  },
+  {
+   "q": "\"blake3\"",
+   "cells": 5942,
+   "ms": 123.0
+  },
+  {
+   "q": "\"sha256\"",
+   "cells": 8036,
+   "ms": 120.9
+  },
+  {
+   "q": "\"merkle\"",
+   "cells": 896,
+   "ms": 213.0
+  },
+  {
+   "q": "\"openroot\"",
+   "cells": 27683,
+   "ms": 46.7
+  },
+  {
+   "q": "\"sessions chain\"",
+   "cells": 0,
+   "ms": 427.2
+  },
+  {
+   "q": "\"seal_session\"",
+   "cells": 371,
+   "ms": 1229.5
+  },
+  {
+   "q": "\"payload_sha\"",
+   "cells": 1,
+   "ms": 564.7
+  },
+  {
+   "q": "\"prev_head\"",
+   "cells": 0,
+   "ms": 736.4
+  },
+  {
+   "q": "\"record_digest\"",
+   "cells": 3,
+   "ms": 559.1
+  },
+  {
+   "q": "\"canonical json\"",
+   "cells": 200,
+   "ms": 457.9
+  },
+  {
+   "q": "\"hype gate\"",
+   "cells": 355,
+   "ms": 354.0
+  },
+  {
+   "q": "\"basis=measured\"",
+   "cells": 53,
+   "ms": 988.2
+  },
+  {
+   "q": "\"design_intent\"",
+   "cells": 10,
+   "ms": 231.5
+  },
+  {
+   "q": "\"conceptual_definition\"",
+   "cells": 1,
+   "ms": 756.2
+  },
+  {
+   "q": "\"superlinear\"",
+   "cells": 119,
+   "ms": 66.7
+  },
+  {
+   "q": "\"synergetic calculus\"",
+   "cells": 37,
+   "ms": 36.9
+  },
+  {
+   "q": "\"surplus\"",
+   "cells": 631,
+   "ms": 482.4
+  },
+  {
+   "q": "\"turing tidbit\"",
+   "cells": 33,
+   "ms": 1903.7
+  },
+  {
+   "q": "\"pod bench\"",
+   "cells": 2,
+   "ms": 678.4
+  },
+  {
+   "q": "\"fts5\"",
+   "cells": 908,
+   "ms": 229.9
+  },
+  {
+   "q": "\"bm25\"",
+   "cells": 147,
+   "ms": 321.1
+  },
+  {
+   "q": "\"dossier\"",
+   "cells": 533,
+   "ms": 212.0
+  },
+  {
+   "q": "\"golden pod\"",
+   "cells": 0,
+   "ms": 193.5
+  },
+  {
+   "q": "\"cheater pod\"",
+   "cells": 123,
+   "ms": 62.1
+  },
+  {
+   "q": "\"manifest\"",
+   "cells": 1795,
+   "ms": 106.1
+  },
+  {
+   "q": "\"receipt\"",
+   "cells": 1300,
+   "ms": 37.1
+  },
+  {
+   "q": "\"git-history pod\"",
+   "cells": 0,
+   "ms": 314.2
+  },
+  {
+   "q": "\"newton chain\"",
+   "cells": 284,
+   "ms": 145.5
+  },
+  {
+   "q": "\"popw\"",
+   "cells": 805,
+   "ms": 316.6
+  },
+  {
+   "q": "\"rapl\"",
+   "cells": 127,
+   "ms": 261.7
+  },
+  {
+   "q": "\"joules\"",
+   "cells": 1675,
+   "ms": 176.0
+  },
+  {
+   "q": "\"open timestamps\"",
+   "cells": 0,
+   "ms": 338.1
+  },
+  {
+   "q": "\"ots receipt\"",
+   "cells": 2,
+   "ms": 221.5
+  },
+  {
+   "q": "\"reticulum\"",
+   "cells": 564,
+   "ms": 326.0
+  },
+  {
+   "q": "\"lxmf\"",
+   "cells": 374,
+   "ms": 202.9
+  },
+  {
+   "q": "\"esp32\"",
+   "cells": 186,
+   "ms": 815.9
+  },
+  {
+   "q": "\"lora\"",
+   "cells": 404,
+   "ms": 101.8
+  },
+  {
+   "q": "\"tailscale\"",
+   "cells": 254,
+   "ms": 463.9
+  },
+  {
+   "q": "\"termux\"",
+   "cells": 2173,
+   "ms": 266.6
+  },
+  {
+   "q": "\"optiplex\"",
+   "cells": 1171,
+   "ms": 236.7
+  },
+  {
+   "q": "\"a15\"",
+   "cells": 2523,
+   "ms": 1001.8
+  },
+  {
+   "q": "\"llama.cpp\"",
+   "cells": 958,
+   "ms": 655.3
+  },
+  {
+   "q": "\"qwen\"",
+   "cells": 406,
+   "ms": 248.2
+  },
+  {
+   "q": "\"openrouter\"",
+   "cells": 526,
+   "ms": 40.3
+  },
+  {
+   "q": "\"gguf\"",
+   "cells": 690,
+   "ms": 285.9
+  },
+  {
+   "q": "\"qr bootstrap\"",
+   "cells": 60,
+   "ms": 394.3
+  },
+  {
+   "q": "\"operating manual\"",
+   "cells": 58,
+   "ms": 96.8
+  },
+  {
+   "q": "\"thesis\"",
+   "cells": 1166,
+   "ms": 119.5
+  },
+  {
+   "q": "\"evidence index\"",
+   "cells": 2,
+   "ms": 1302.8
+  },
+  {
+   "q": "\"frontdoor\"",
+   "cells": 0,
+   "ms": 64.5
+  },
+  {
+   "q": "\"obsidian vault\"",
+   "cells": 0,
+   "ms": 581.2
+  },
+  {
+   "q": "\"intake prompt\"",
+   "cells": 1,
+   "ms": 111.4
+  },
+  {
+   "q": "\"mistake engine\"",
+   "cells": 48,
+   "ms": 535.3
+  },
+  {
+   "q": "\"compost\"",
+   "cells": 237,
+   "ms": 253.8
+  },
+  {
+   "q": "\"ship green squash\"",
+   "cells": 0,
+   "ms": 330.5
+  },
+  {
+   "q": "\"gh pr merge\"",
+   "cells": 76,
+   "ms": 199.8
+  },
+  {
+   "q": "\"squash sha\"",
+   "cells": 18,
+   "ms": 37.1
+  },
+  {
+   "q": "\"work log\"",
+   "cells": 88,
+   "ms": 248.2
+  },
+  {
+   "q": "\"offload\"",
+   "cells": 135,
+   "ms": 199.0
+  },
+  {
+   "q": "\"quarantine\"",
+   "cells": 587,
+   "ms": 155.7
+  },
+  {
+   "q": "\"stage0\"",
+   "cells": 17,
+   "ms": 51.6
+  },
+  {
+   "q": "\"dedupe\"",
+   "cells": 448,
+   "ms": 36.8
+  },
+  {
+   "q": "\"sha256-deduped\"",
+   "cells": 0,
+   "ms": 37.3
+  },
+  {
+   "q": "\"human continuity\"",
+   "cells": 46,
+   "ms": 37.4
+  },
+  {
+   "q": "\"operators manual\"",
+   "cells": 63,
+   "ms": 37.4
+  },
+  {
+   "q": "\"phi-spiral\"",
+   "cells": 25,
+   "ms": 37.0
+  },
+  {
+   "q": "\"mission-command\"",
+   "cells": 171,
+   "ms": 255.6
+  },
+  {
+   "q": "\"design brief\"",
+   "cells": 3,
+   "ms": 388.8
+  },
+  {
+   "q": "\"revH\"",
+   "cells": 102,
+   "ms": 224.5
+  },
+  {
+   "q": "\"carbon-negative\"",
+   "cells": 391,
+   "ms": 37.2
+  },
+  {
+   "q": "\"embodied carbon\"",
+   "cells": 3,
+   "ms": 36.4
+  },
+  {
+   "q": "\"650 kg\"",
+   "cells": 20,
+   "ms": 111.1
+  },
+  {
+   "q": "\"permaculture\"",
+   "cells": 1480,
+   "ms": 246.8
+  },
+  {
+   "q": "\"observe and interact\"",
+   "cells": 87,
+   "ms": 1372.1
+  },
+  {
+   "q": "\"sovereign oscillator\"",
+   "cells": 1,
+   "ms": 281.4
+  },
+  {
+   "q": "\"agape oscillator\"",
+   "cells": 2,
+   "ms": 223.9
+  },
+  {
+   "q": "\"permaculture principles\"",
+   "cells": 475,
+   "ms": 164.1
+  },
+  {
+   "q": "\"emergence\"",
+   "cells": 386,
+   "ms": 36.1
+  },
+  {
+   "q": "\"word census\"",
+   "cells": 0,
+   "ms": 36.8
+  },
+  {
+   "q": "\"keyword cluster\"",
+   "cells": 2,
+   "ms": 280.4
+  },
+  {
+   "q": "\"registry\"",
+   "cells": 2953,
+   "ms": 121.2
+  },
+  {
+   "q": "\"aerodisc\"",
+   "cells": 13,
+   "ms": 41.1
+  },
+  {
+   "q": "\"cloud9\"",
+   "cells": 129,
+   "ms": 36.1
+  },
+  {
+   "q": "\"geodesic\"",
+   "cells": 752,
+   "ms": 280.8
+  },
+  {
+   "q": "\"ferrocement\"",
+   "cells": 1307,
+   "ms": 147.7
+  },
+  {
+   "q": "\"opencell absorber\"",
+   "cells": 354,
+   "ms": 475.8
+  },
+  {
+   "q": "\"value\"",
+   "cells": 9165,
+   "ms": 733.8
+  },
+  {
+   "q": "\"jesseray718\"",
+   "cells": 3029,
+   "ms": 272.0
+  },
+  {
+   "q": "\"files\"",
+   "cells": 14948,
+   "ms": 150.5
+  },
+  {
+   "q": "\"context_bridge\"",
+   "cells": 1947,
+   "ms": 395.7
+  },
+  {
+   "q": "\"master\"",
+   "cells": 3328,
+   "ms": 37.1
+  },
+  {
+   "q": "\"status\"",
+   "cells": 8581,
+   "ms": 218.0
+  },
+  {
+   "q": "\"context\"",
+   "cells": 6954,
+   "ms": 64.3
+  },
+  {
+   "q": "\"source\"",
+   "cells": 8788,
+   "ms": 239.5
+  },
+  {
+   "q": "\"bridge\"",
+   "cells": 3098,
+   "ms": 56.1
+  },
+  {
+   "q": "\"sdcard-sync\"",
+   "cells": 3392,
+   "ms": 273.0
+  },
+  {
+   "q": "\"active\"",
+   "cells": 3757,
+   "ms": 1183.2
+  },
+  {
+   "q": "\"category\"",
+   "cells": 10247,
+   "ms": 222.9
+  },
+  {
+   "q": "\"metric\"",
+   "cells": 1085,
+   "ms": 171.6
+  },
+  {
+   "q": "\"registered\"",
+   "cells": 1273,
+   "ms": 74.8
+  },
+  {
+   "q": "\"field\"",
+   "cells": 3710,
+   "ms": 38.4
+  },
+  {
+   "q": "\"author\"",
+   "cells": 2440,
+   "ms": 430.4
+  },
+  {
+   "q": "\"remains\"",
+   "cells": 2084,
+   "ms": 75.0
+  },
+  {
+   "q": "\"governor-01\"",
+   "cells": 208,
+   "ms": 588.6
+  },
+  {
+   "q": "\"theory\"",
+   "cells": 382,
+   "ms": 40.3
+  },
+  {
+   "q": "\"consistent\"",
+   "cells": 1128,
+   "ms": 262.4
+  },
+  {
+   "q": "\"amount\"",
+   "cells": 1065,
+   "ms": 270.9
+  },
+  {
+   "q": "\"block_hash\"",
+   "cells": 226,
+   "ms": 259.8
+  },
+  {
+   "q": "\"claim_id\"",
+   "cells": 187,
+   "ms": 612.1
+  },
+  {
+   "q": "\"escrow\"",
+   "cells": 171,
+   "ms": 104.3
+  },
+  {
+   "q": "\"context_field\"",
+   "cells": 129,
+   "ms": 38.5
+  },
+  {
+   "q": "\"context_value\"",
+   "cells": 183,
+   "ms": 39.1
+  },
+  {
+   "q": "\"validation_rule\"",
+   "cells": 133,
+   "ms": 174.4
+  },
+  {
+   "q": "\"human_joule_estimate\"",
+   "cells": 142,
+   "ms": 63.9
+  },
+  {
+   "q": "\"content_preview\"",
+   "cells": 136,
+   "ms": 163.1
+  },
+  {
+   "q": "\"royalty_pct\"",
+   "cells": 129,
+   "ms": 61.8
+  },
+  {
+   "q": "\"royalty_cap_acre\"",
+   "cells": 129,
+   "ms": 91.1
+  },
+  {
+   "q": "\"validated_ts\"",
+   "cells": 149,
+   "ms": 372.5
+  },
+  {
+   "q": "\"refuted_ts\"",
+   "cells": 130,
+   "ms": 81.9
+  },
+  {
+   "q": "\"jesse\"",
+   "cells": 24973,
+   "ms": 138.4
+  },
+  {
+   "q": "\"directory_tree\"",
+   "cells": 96,
+   "ms": 320.9
+  },
+  {
+   "q": "\"github\"",
+   "cells": 32811,
+   "ms": 641.6
+  },
+  {
+   "q": "\"https\"",
+   "cells": 12084,
+   "ms": 173.5
+  },
+  {
+   "q": "\"default\"",
+   "cells": 11950,
+   "ms": 90.8
+  },
+  {
+   "q": "\"const\"",
+   "cells": 2143,
+   "ms": 54.7
+  },
+  {
+   "q": "\"delete\"",
+   "cells": 7419,
+   "ms": 36.7
+  },
+  {
+   "q": "\"skills\"",
+   "cells": 2296,
+   "ms": 236.5
+  },
+  {
+   "q": "\"library\"",
+   "cells": 4677,
+   "ms": 254.8
+  },
+  {
+   "q": "\"foundation_map\"",
+   "cells": 141,
+   "ms": 117.3
+  },
+  {
+   "q": "\"manual\"",
+   "cells": 3304,
+   "ms": 37.7
+  },
+  {
+   "q": "\"purposes\"",
+   "cells": 1217,
+   "ms": 45.9
+  },
+  {
+   "q": "\"banked\"",
+   "cells": 1991,
+   "ms": 311.8
+  },
+  {
+   "q": "\"kai-sandbox\"",
+   "cells": 2820,
+   "ms": 160.1
+  },
+  {
+   "q": "\"salvage\"",
+   "cells": 1347,
+   "ms": 80.2
+  },
+  {
+   "q": "\"repo-root\"",
+   "cells": 1568,
+   "ms": 219.1
+  },
+  {
+   "q": "\"return\"",
+   "cells": 8428,
+   "ms": 37.5
+  },
+  {
+   "q": "\"preview\"",
+   "cells": 2623,
+   "ms": 36.6
+  },
+  {
+   "q": "\"branch\"",
+   "cells": 7647,
+   "ms": 150.7
+  },
+  {
+   "q": "\"bytes\"",
+   "cells": 8488,
+   "ms": 222.0
+  },
+  {
+   "q": "\"sync-from-kai\"",
+   "cells": 810,
+   "ms": 40.5
+  },
+  {
+   "q": "\"models\"",
+   "cells": 4154,
+   "ms": 275.8
+  },
+  {
+   "q": "\"required\"",
+   "cells": 7238,
+   "ms": 38.9
+  },
+  {
+   "q": "\"hostname\"",
+   "cells": 885,
+   "ms": 133.1
+  },
+  {
+   "q": "\"llama\"",
+   "cells": 2035,
+   "ms": 73.1
+  },
+  {
+   "q": "\"purpose\"",
+   "cells": 1859,
+   "ms": 36.4
+  },
+  {
+   "q": "\"modified\"",
+   "cells": 1559,
+   "ms": 139.1
+  },
+  {
+   "q": "\"failed\"",
+   "cells": 4052,
+   "ms": 281.7
+  },
+  {
+   "q": "\"decision\"",
+   "cells": 1747,
+   "ms": 120.1
+  },
+  {
+   "q": "\"projects\"",
+   "cells": 6183,
+   "ms": 76.3
+  },
+  {
+   "q": "\"exist\"",
+   "cells": 3675,
+   "ms": 36.8
+  },
+  {
+   "q": "\"lines\"",
+   "cells": 5205,
+   "ms": 119.0
+  },
+  {
+   "q": "\"present\"",
+   "cells": 2010,
+   "ms": 121.5
+  },
+  {
+   "q": "\"copilot\"",
+   "cells": 3615,
+   "ms": 85.2
+  },
+  {
+   "q": "\"ambiguous\"",
+   "cells": 375,
+   "ms": 143.4
+  },
+  {
+   "q": "\"staged\"",
+   "cells": 2002,
+   "ms": 36.1
+  },
+  {
+   "q": "\"exists\"",
+   "cells": 4138,
+   "ms": 114.2
+  },
+  {
+   "q": "\"foundation_map_20260726_183722\"",
+   "cells": 44,
+   "ms": 1332.9
+  },
+  {
+   "q": "\"inbox\"",
+   "cells": 325,
+   "ms": 292.9
+  },
+  {
+   "q": "\"tools\"",
+   "cells": 6366,
+   "ms": 184.3
+  },
+  {
+   "q": "\"absent\"",
+   "cells": 1291,
+   "ms": 151.7
+  },
+  {
+   "q": "\"master_todo\"",
+   "cells": 1533,
+   "ms": 59.8
+  },
+  {
+   "q": "\"friction_triage\"",
+   "cells": 57,
+   "ms": 120.2
+  },
+  {
+   "q": "\"seq_id\"",
+   "cells": 71,
+   "ms": 184.4
+  },
+  {
+   "q": "\"ledger\"",
+   "cells": 4788,
+   "ms": 37.6
+  },
+  {
+   "q": "\"rescue_staging\"",
+   "cells": 67,
+   "ms": 37.9
+  },
+  {
+   "q": "\"analysis\"",
+   "cells": 4873,
+   "ms": 70.7
+  },
+  {
+   "q": "\"build\"",
+   "cells": 8218,
+   "ms": 65.0
+  },
+  {
+   "q": "\"origin\"",
+   "cells": 3090,
+   "ms": 56.8
+  },
+  {
+   "q": "\"optiplex3060\"",
+   "cells": 563,
+   "ms": 36.4
+  },
+  {
+   "q": "\"python\"",
+   "cells": 3225,
+   "ms": 90.8
+  },
+  {
+   "q": "\"still\"",
+   "cells": 3287,
+   "ms": 37.2
+  },
+  {
+   "q": "\"quality\"",
+   "cells": 3354,
+   "ms": 56.8
+  },
+  {
+   "q": "\"haproxy\"",
+   "cells": 18,
+   "ms": 55.6
+  },
+  {
+   "q": "\"subdir\"",
+   "cells": 169,
+   "ms": 200.8
+  },
+  {
+   "q": "\"float\"",
+   "cells": 1355,
+   "ms": 204.7
+  },
+  {
+   "q": "\"objects\"",
+   "cells": 2677,
+   "ms": 138.3
+  },
+  {
+   "q": "\"model\"",
+   "cells": 6644,
+   "ms": 99.4
+  },
+  {
+   "q": "\"readme\"",
+   "cells": 4387,
+   "ms": 70.5
+  },
+  {
+   "q": "\"python-quality\"",
+   "cells": 437,
+   "ms": 36.7
+  },
+  {
+   "q": "\"print\"",
+   "cells": 4272,
+   "ms": 36.4
+  },
+  {
+   "q": "\"draft\"",
+   "cells": 3597,
+   "ms": 150.5
+  },
+  {
+   "q": "\"failure\"",
+   "cells": 3628,
+   "ms": 44.0
+  },
+  {
+   "q": "\"opencell-thermal-system\"",
+   "cells": 1008,
+   "ms": 160.1
+  },
+  {
+   "q": "\"rebuild\"",
+   "cells": 1914,
+   "ms": 36.0
+  },
+  {
+   "q": "\"compare\"",
+   "cells": 2160,
+   "ms": 223.4
+  },
+  {
+   "q": "\"local\"",
+   "cells": 25730,
+   "ms": 98.8
+  },
+  {
+   "q": "\"thermal\"",
+   "cells": 4934,
+   "ms": 36.1
+  },
+  {
+   "q": "\"found\"",
+   "cells": 3785,
+   "ms": 36.5
+  },
+  {
+   "q": "\"goals\"",
+   "cells": 2317,
+   "ms": 81.6
+  },
+  {
+   "q": "\"imports_summary\"",
+   "cells": 36,
+   "ms": 244.6
+  },
+  {
+   "q": "\"preview-delete\"",
+   "cells": 23,
+   "ms": 37.1
+  },
+  {
+   "q": "\"size_t\"",
+   "cells": 656,
+   "ms": 161.5
+  },
+  {
+   "q": "\"before\"",
+   "cells": 8803,
+   "ms": 251.1
+  },
+  {
+   "q": "\"check\"",
+   "cells": 7824,
+   "ms": 145.4
+  },
+  {
+   "q": "\"session\"",
+   "cells": 3745,
+   "ms": 36.1
+  },
+  {
+   "q": "\"tasks\"",
+   "cells": 3532,
+   "ms": 110.7
+  },
+  {
+   "q": "\"commit\"",
+   "cells": 9285,
+   "ms": 120.1
+  },
+  {
+   "q": "\"uint32_t\"",
+   "cells": 272,
+   "ms": 132.0
+  },
+  {
+   "q": "\"issue\"",
+   "cells": 6538,
+   "ms": 252.9
+  },
+  {
+   "q": "\"token\"",
+   "cells": 6716,
+   "ms": 640.9
+  },
+  {
+   "q": "\"system\"",
+   "cells": 9877,
+   "ms": 543.4
+  },
+  {
+   "q": "\"cross_refs\"",
+   "cells": 59,
+   "ms": 212.8
+  },
+  {
+   "q": "\"research\"",
+   "cells": 1927,
+   "ms": 36.2
+  },
+  {
+   "q": "\"false\"",
+   "cells": 5474,
+   "ms": 95.5
+  },
+  {
+   "q": "\"scripts\"",
+   "cells": 3091,
+   "ms": 135.1
+  },
+  {
+   "q": "\"sdcard\"",
+   "cells": 3804,
+   "ms": 36.0
+  },
+  {
+   "q": "\"sections\"",
+   "cells": 4642,
+   "ms": 92.7
+  },
+  {
+   "q": "\"import\"",
+   "cells": 4086,
+   "ms": 137.6
+  },
+  {
+   "q": "\"target\"",
+   "cells": 4675,
+   "ms": 55.5
+  },
+  {
+   "q": "\"cmakefiles\"",
+   "cells": 269,
+   "ms": 36.2
+  },
+  {
+   "q": "\"openroot-ws\"",
+   "cells": 36,
+   "ms": 146.9
+  },
+  {
+   "q": "\"static\"",
+   "cells": 1827,
+   "ms": 89.1
+  },
+  {
+   "q": "\"stage\"",
+   "cells": 3198,
+   "ms": 36.3
+  },
+  {
+   "q": "\"agent\"",
+   "cells": 4170,
+   "ms": 157.8
+  },
+  {
+   "q": "\"placeholder\"",
+   "cells": 3612,
+   "ms": 155.6
+  },
+  {
+   "q": "\"unstable\"",
+   "cells": 545,
+   "ms": 165.8
+  },
+  {
+   "q": "\"detail\"",
+   "cells": 4629,
+   "ms": 125.4
+  },
+  {
+   "q": "\"heading\"",
+   "cells": 5088,
+   "ms": 64.8
+  },
+  {
+   "q": "\"vector\"",
+   "cells": 1405,
+   "ms": 59.2
+  },
+  {
+   "q": "\"stub_doc\"",
+   "cells": 3033,
+   "ms": 198.1
+  },
+  {
+   "q": "\"severity\"",
+   "cells": 4118,
+   "ms": 70.6
+  },
+  {
+   "q": "\"server\"",
+   "cells": 5754,
+   "ms": 181.8
+  },
+  {
+   "q": "\"security\"",
+   "cells": 18491,
+   "ms": 178.2
+  },
+  {
+   "q": "\"int32_t\"",
+   "cells": 225,
+   "ms": 88.9
+  },
+  {
+   "q": "\"clone\"",
+   "cells": 2799,
+   "ms": 62.8
+  },
+  {
+   "q": "\"repos\"",
+   "cells": 5371,
+   "ms": 36.1
+  },
+  {
+   "q": "\"first\"",
+   "cells": 7974,
+   "ms": 201.3
+  },
+  {
+   "q": "\"state\"",
+   "cells": 27206,
+   "ms": 125.5
+  },
+  {
+   "q": "\"admin\"",
+   "cells": 3635,
+   "ms": 261.0
+  },
+  {
+   "q": "\"rename\"",
+   "cells": 860,
+   "ms": 95.1
+  },
+  {
+   "q": "\"tests\"",
+   "cells": 5017,
+   "ms": 127.8
+  },
+  {
+   "q": "\"settings\"",
+   "cells": 9508,
+   "ms": 38.9
+  },
+  {
+   "q": "\"gap measured\"",
+   "cells": 0,
+   "ms": 170.7
+  },
+  {
+   "q": "\"probe v1\"",
+   "cells": 276,
+   "ms": 290.6
+  },
+  {
+   "q": "\"invalidated\"",
+   "cells": 866,
+   "ms": 227.1
+  },
+  {
+   "q": "\"ghost origin\"",
+   "cells": 0,
+   "ms": 106.3
+  },
+  {
+   "q": "\"openroot-dossier\"",
+   "cells": 128,
+   "ms": 36.8
+  },
+  {
+   "q": "\"non-fast-forward\"",
+   "cells": 84,
+   "ms": 38.2
+  },
+  {
+   "q": "\"rebase --continue\"",
+   "cells": 39,
+   "ms": 36.7
+  },
+  {
+   "q": "\"stash push\"",
+   "cells": 0,
+   "ms": 36.2
+  },
+  {
+   "q": "\"WORK_LOG\"",
+   "cells": 88,
+   "ms": 78.9
+  },
+  {
+   "q": "\"all green\"",
+   "cells": 10,
+   "ms": 551.7
+  },
+  {
+   "q": "\"base branch policy\"",
+   "cells": 0,
+   "ms": 453.8
+  },
+  {
+   "q": "\"--admin\"",
+   "cells": 3635,
+   "ms": 36.4
+  },
+  {
+   "q": "\"codeql\"",
+   "cells": 6804,
+   "ms": 128.0
+  },
+  {
+   "q": "\"codere rabbit\"",
+   "cells": 0,
+   "ms": 62.5
+  },
+  {
+   "q": "\"b998114370bb90c8\"",
+   "cells": 3,
+   "ms": 106.0
+  },
+  {
+   "q": "\"e68275af7bb9f484\"",
+   "cells": 0,
+   "ms": 37.1
+  },
+  {
+   "q": "\"3af40ebed24dbf48\"",
+   "cells": 0,
+   "ms": 60.8
+  },
+  {
+   "q": "\"5a431a3a8c9e7bbf\"",
+   "cells": 0,
+   "ms": 642.1
+  },
+  {
+   "q": "\"195ab97ff74c7aaa\"",
+   "cells": 0,
+   "ms": 456.4
+  },
+  {
+   "q": "\"3e8e13f8108e8990\"",
+   "cells": 0,
+   "ms": 211.1
+  },
+  {
+   "q": "\"8239e6af\"",
+   "cells": 0,
+   "ms": 307.9
+  },
+  {
+   "q": "\"rows_now=46\"",
+   "cells": 0,
+   "ms": 583.2
+  },
+  {
+   "q": "\"it only exists in a chat window\"",
+   "cells": 1,
+   "ms": 660.4
+  },
+  {
+   "q": "\"dense precompile\"",
+   "cells": 0,
+   "ms": 218.0
+  },
+  {
+   "q": "\"packet ground\"",
+   "cells": 0,
+   "ms": 156.7
+  },
+  {
+   "q": "\"query pathway\"",
+   "cells": 78,
+   "ms": 1547.6
+  },
+  {
+   "q": "\"verify_pathway_chain\"",
+   "cells": 0,
+   "ms": 206.4
+  },
+  {
+   "q": "\"recompute match\"",
+   "cells": 0,
+   "ms": 43.6
+  },
+  {
+   "q": "\"flood harvest\"",
+   "cells": 90,
+   "ms": 62.2
+  },
+  {
+   "q": "\"conductor\"",
+   "cells": 48,
+   "ms": 55.4
+  },
+  {
+   "q": "\"hypothesis eval\"",
+   "cells": 0,
+   "ms": 77.3
+  },
+  {
+   "q": "\"superlinear_factor\"",
+   "cells": 1,
+   "ms": 35.9
+  },
+  {
+   "q": "\"capability audit\"",
+   "cells": 6,
+   "ms": 279.8
+  },
+  {
+   "q": "\"fulltext state\"",
+   "cells": 4,
+   "ms": 71.2
+  },
+  {
+   "q": "\"cells.pod\"",
+   "cells": 747,
+   "ms": 37.0
+  },
+  {
+   "q": "\"answer key\"",
+   "cells": 24,
+   "ms": 264.7
+  },
+  {
+   "q": "\"bench10\"",
+   "cells": 0,
+   "ms": 52.4
+  },
+  {
+   "q": "\"worldsave battery\"",
+   "cells": 0,
+   "ms": 51.7
+  },
+  {
+   "q": "\"research-doc\"",
+   "cells": 43,
+   "ms": 53.8
+  },
+  {
+   "q": "\"labyrinth-cooling\"",
+   "cells": 114,
+   "ms": 59.1
+  },
+  {
+   "q": "\"argf-durability\"",
+   "cells": 11,
+   "ms": 208.6
+  },
+  {
+   "q": "\"double-skin-catenary\"",
+   "cells": 11,
+   "ms": 124.1
+  },
+  {
+   "q": "\"dish-mesh-reflector\"",
+   "cells": 11,
+   "ms": 37.1
+  },
+  {
+   "q": "\"cascade-heatbalance\"",
+   "cells": 11,
+   "ms": 36.5
+  },
+  {
+   "q": "\"cardboard-membrane\"",
+   "cells": 17,
+   "ms": 102.9
+  }
+ ],
+ "total_s": 63.6
+}

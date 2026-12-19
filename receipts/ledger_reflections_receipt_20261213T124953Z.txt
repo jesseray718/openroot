@@ -1,0 +1,3 @@
+ledger-reflections-v1: sessions chain (48 rows) + WORK_LOG blocks podded as searchable cells
+gap measured by mass probe 20261213T124246Z: 'sessions chain'=0 hits across 142 pods, chain heads 0, rows_now 0
+8c61759ab54d54ec80f835dd8925fcbe852059bb95589294950fe582c446571f  /home/jesse/openroot/pods/golden/ledger-reflections-v1.pod.sqlite3
