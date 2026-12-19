@@ -332,3 +332,48 @@ Title (from GitHub): docs: showcase working system, proven capabilities, adoptio
 ### 2026-12-14 finalize polish
 - PR #236 merged (squash a3ccae3), basis=measured
 - pulse.sh shipped; composter 130-guard; context_bridge prune (45 renames); 6 solutions sealed
+### 20261214T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+### 20261215T061651Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+### 20261215T062329Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+### 20261215T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+### 20261216T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+
+### 2026-12-17 — coder crew end-to-end GREEN (basis=measured)
+- `DISPATCH COMPLETE: done=1 bounced=0`, verifier score=10 (dispatch-20261217T092038Z)
+- Fixed layers: enqueue guard (autohealer-spam rejection), urllib client replacing curl
+  (curl POSTs return nothing in this env — forensic-20261216T200026Z.log), chat-completions
+  endpoint + system context, ask_seat stdin fix + dead BODY-line removal, grading prompt.
+- Doctrine added: no curl POSTs for model calls; embedded-python-in-bash gets BOTH
+  bash -n and an extracted py_compile gate; machine-written sed needs dry-run gating.
+### 20261217T150001Z — sovereign oscillator chain receipt (basis=measured)
+- chain=INTACT proven=23 head_ph=f0718b7f7587 source=bin/sovereign_receipt_v1.sh
+
+### 2026-12-18 — writeback v1 promotion (basis=measured)
+- graded_answers_v1 pod: cells labeled 'graded_task_answer_NOT_verified_fact'
+- gate: DONE + bot score>=6 in note; idempotent via promotions PK
+- pod sha256 prefix: 09ec50aa75661c87, promotion run 20261218T152041Z
+
+### 2026-12-18 — writeback v1 promotion (basis=measured)
+- graded_answers_v1 pod: cells labeled 'graded_task_answer_NOT_verified_fact'
+- gate: DONE + bot score>=6 in note; idempotent via promotions PK
+- pod sha256 prefix: 09ec50aa75661c87, promotion run 20261218T152124Z
+
+### 2026-12-18 — writeback v1 promotion (basis=measured)
+- graded_answers_v1 pod: cells labeled 'graded_task_answer_NOT_verified_fact'
+- gate: DONE + bot score>=6 in note; idempotent via promotions PK
+- pod sha256 prefix: 3f2c78cc18a461ec, promotion run 20261218T152539Z
+
+### 2026-12-18 - writeback v1 complete (basis=measured)
+- FTS rebuild over 2 cells, canary run, idempotency re-run
+- pod sha256 prefix: 3f2c78cc18a461ec at 20261218T152538Z
+- cells labeled 'graded_task_answer_NOT_verified_fact'
+
+### 2026-12-18 - writeback v2 (basis=measured)
+- D14 retention: dispatcher now writes full $REPLY to workarea/$ID.reply
+- promoter v2 sources .reply files; queue note is provenance only
+- existing 2 tasks unrecoverable (answers not retained pre-D14) - accepted
