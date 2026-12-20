@@ -3,7 +3,7 @@
 import sqlite3, sys, hashlib, json, os
 
 CMD = sys.argv[1] if len(sys.argv) > 1 else ""
-DB = sys.argv[2] if len(sys.argv) > 2 else os.environ.get("CELL_DB", "$HOME/openroot/pods/cells.pod.sqlite3")
+DB = os.path.expanduser(sys.argv[2] if len(sys.argv) > 2 else os.environ.get("CELL_DB", "~/openroot/pods/cells.pod.sqlite3"))
 
 DDL = """
 CREATE TABLE IF NOT EXISTS cell (
