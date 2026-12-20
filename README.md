@@ -24,7 +24,7 @@ By aerating standard Portland cement with a thixotropic surfactant gel (public b
 
 **Full working papers in this ecosystem:**
 * **Physical Architecture & Thermodynamics:** `docs/claim_aerocement_whitepaper.md` (and [`docs/AEROCEMENT_COMMONS.md`](docs/AEROCEMENT_COMMONS.md))
-* **Verification Substrate Whitepaper:** `OpenRoot: Sealed Tidbits, Verifiable Knowledge, and the Architecture of Trusted Zero-Recompute` (v1.5, with Correction Log & Appendix H Tac) — [`WHITEPAPER_v1.5.md`](WHITEPAPER_v1.5.md)
+* **Verification Substrate Whitepaper:** `OpenRoot: Sealed Tidbits, Verifiable Knowledge, and the Architecture of Trusted Zero-Recompute` (v1.5, with Correction Log & Appendix H Tac) — [`WHITEPAPER_v1.5.md`](docs/WHITEPAPER_v1.5.md)
 
 ### System Architecture (Two Drivers, Separated Reservoirs)
 
