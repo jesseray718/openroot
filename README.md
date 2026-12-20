@@ -1,5 +1,15 @@
 # OpenRoot
 
+<!-- BEGIN:VERIFIED-RECEIPTS -->
+## Verified Receipts & Merge Status (2026-12-19)
+- **Mainline:** `main` synced with `origin/main` at `34fd4491b3b9894fbc778e7581044df5c504c8cf` (PR `#258` squash-merged); `ledger/newton_chain.jsonl` verified through `block_id: 2566` (`9092988dd979`).
+- **Flagship pod:** `~/openroot/pods/cells.pod.sqlite3` (`pragma quick_check` ok, `page_count: 69673`, `freelist: 0`, SHA-256 `1ade0ee0b5a2e182581c1ba24cd6cb5ada3936e88e9021616d98a88983ebe0b1`).
+- **Bundles & offloads:** `grant-bundle-v2-20261220T011426Z.tar.gz` (`24c52170...`), `README.consolidated.md` (`829a17ba...`), `golden-attic-v1-20261219T225818Z.tar.zst` (`53b50ac6...`), `openroot-untracked-20261219T231111Z.tar.zst` (SHA-256 + `zstd -t` OK).
+- **Retrieval gate:** `grade-lift-1a` mean `0.517` across 26 golden pods (`>= 0.500` threshold).
+- **Boundary:** Integrity hashes and ledger chains prove byte continuity and ordering, not physical, thermal, or factual proof.
+<!-- END:VERIFIED-RECEIPTS -->
+
+
 **AeroCement Commons: open research into whether low-cost foamed cement can
 make locally buildable shelter and passive thermal systems practical.**
 
