@@ -1,202 +1,114 @@
-# OpenRoot
+# OpenRoot — Infrastructure for AeroCement Commons
 
-<!-- BEGIN:VERIFIED-RECEIPTS -->
-## Verified Receipts & Merge Status (2026-12-19)
-- **Mainline:** `main` synced with `origin/main` at `34fd4491b3b9894fbc778e7581044df5c504c8cf` (PR `#258` squash-merged); `ledger/newton_chain.jsonl` verified through `block_id: 2566` (`9092988dd979`).
-- **Flagship pod:** `~/openroot/pods/cells.pod.sqlite3` (`pragma quick_check` ok, `page_count: 69673`, `freelist: 0`, SHA-256 `1ade0ee0b5a2e182581c1ba24cd6cb5ada3936e88e9021616d98a88983ebe0b1`).
-- **Bundles & offloads:** `grant-bundle-v2-20261220T011426Z.tar.gz` (`24c52170...`), `README.consolidated.md` (`829a17ba...`), `golden-attic-v1-20261219T225818Z.tar.zst` (`53b50ac6...`), `openroot-untracked-20261219T231111Z.tar.zst` (SHA-256 + `zstd -t` OK).
-- **Retrieval gate:** `grade-lift-1a` mean `0.517` across 26 golden pods (`>= 0.500` threshold).
-- **Boundary:** Integrity hashes and ledger chains prove byte continuity and ordering, not physical, thermal, or factual proof.
-<!-- END:VERIFIED-RECEIPTS -->
+**OpenRoot is the local-first, hash-anchored verification layer for AeroCement Commons** — an open-source physical infrastructure and energy architecture built around a single cheap, castable mineral material: open-cell, carbon-doped, fibre-reinforced foamed cement ("aerocement").
 
-
-**AeroCement Commons: open research into whether low-cost foamed cement can
-make locally buildable shelter and passive thermal systems practical.**
-
-We publish designs, tests, and failures so others can reproduce and improve
-them. OpenRoot is the evidence infrastructure: local-first knowledge pods,
-full-text search, and hash-chained receipts so every result can be traced to
-its sources and checked on your own machine.
-
-**Current stage: promising concepts and preliminary work. Material properties
-and system performance still need independent testing — see the
-[claims table](docs/CLAIMS_TABLE.md).**
-
-## Start here
-- [Research brief](docs/RESEARCH_BRIEF_AEROCEMENT.md) — the one-page summary of hypothesis, first experiment, and help requested
-- [Claims table](docs/CLAIMS_TABLE.md) — what is external, observed, hypothesis, or replicated
-- [Operating manual](docs/OPERATING_MANUAL_v1.md) — run the local pod/search/verify workflow
-- [Whitepaper](docs/) — full architecture
-
-## Path
-**Materials research -> tested components -> tested thermal system -> open designs others can adapt**
-
-Anyone can: **[See the experiment](docs/RESEARCH_BRIEF_AEROCEMENT.md)** /
-**[Help test it](https://github.com/jesseray718/openroot/issues)** / **[Explore the long-term vision](docs/)**
+> **Current evidence boundary:** All physical energy and material performance figures below are **model-derived and unmeasured** (`hypothesis_pending_bench` / `OPEN`). The digital verification stack (hash chains, Merkle tidbits, OTS anchoring, cross-device replay) is **measured and operational**. Hashes prove integrity and provenance — never physical truth.
 
 ---
 
+## 1. The Thesis: One Cheap Material, Four Functions
 
-Local-first knowledge pods: SHA-256-sealed corpora, FTS5 + Nomic hybrid retrieval, grounded local-model answers, correction-ledger evaluation.
+Roughly half of global final energy consumption is heat below 100 °C — space heating, hot water, cooking, drying, and comfort cooling — while ~700 million people lack grid access and electrochemical batteries remain two orders of magnitude more expensive per kWh than thermal storage.
 
-Site: [OpenRoot overview](https://jesseray718.github.io/openroot/) · [Open the OpenRoot Chain Viewer](https://screenshot-to-scene-9489.lovable.app)
+By aerating standard Portland cement with a thixotropic surfactant gel (public baseline: NightHawkInLight, Dec 2025), doping it with activated carbon (target alpha ≈ epsilon ≈ 0.98), and reinforcing it with alkali-resistant glass fibre (>= 20% Zr, 2–5% by volume), air flows **through** the bulk matrix rather than around it (estimated 500–2,000 m²/m³ internal surface area).
 
-## Why it matters
+**One material serves four roles:**
+1. **Volumetric solar absorber** (modular collector panels; stagnation capped near 127 °C by the gray absorber — accepted deliberately for low cost and local repairability)
+2. **Thermal store** (diurnal buffer: 15 m³ wet matrix ≈ 16 MJ/K, buffering ~200 kWh over a 45 K swing)
+3. **Evaporative wick** (underground labyrinth: pre-dried air flashed down to <= 20 °C outlet via adiabatic saturation)
+4. **Structure** (castable, locally manufacturable, repairable from cement, sand, carbon, and surfactant)
 
-OpenRoot pairs a receipts-first knowledge commons (sealed, chained, FTS-searchable pods) with
-open hardware for shelter: the Closed Thermal Loop - desiccant-dried air through a wet
-open-cell aerocement labyrinth into cold storage, through a solar absorber panel or a
-black-locust rocket mass heater into hot storage, pumped by nothing but stack effect.
-basis=design_intent; measurement protocols in docs/research/.
+---
 
-## What OpenRoot is
+## 2. The Whitepaper & Theoretical Physics (Full Text)
 
-One trunk for shelter, heat, and compute you can stand up on a phone and a used PC:
+**Full working papers in this ecosystem:**
+* **Physical Architecture & Thermodynamics:** `docs/claim_aerocement_whitepaper.md` (and [`docs/AEROCEMENT_COMMONS.md`](docs/AEROCEMENT_COMMONS.md))
+* **Verification Substrate Whitepaper:** `OpenRoot: Sealed Tidbits, Verifiable Knowledge, and the Architecture of Trusted Zero-Recompute` (v1.5, with Correction Log & Appendix H Tac) — [`WHITEPAPER_v1.5.md`](WHITEPAPER_v1.5.md)
 
-- **Compute** — a local 7B coder runs on an OptiPlex; the phone (Termux) is the client over a Tailscale SSH tunnel. No cloud inference, ever. Inference passes through a sealed pathway ledger (plan - execute - verify - seal).
-- **Proof-of-physical-work** — an append-only, hash-linked JSONL ledger. Seals are verified in microseconds; work is only recomputed on seal failure. `v1.2.1-popw-ledger`.
-- **Mesh** — two-node Syncthing v2 mesh (a15 + OptiPlex) over the tailnet, per-file BLAKE3 seals planned, SQLite pod index derived locally per node (never synced). Transport carries payloads; the ledger carries truth.
-- **Release rail (dossier doctrine)** — every commit passes the gate first: `bash -n` on scripts, `py_compile` on Python, first-principles table drift checks. Receipts (GATE_RECEIPT.txt, BUILD_STATUS.md, append-only WORK_LOG.md) ship with the tree. No history rewrites.
-- **Thermal layer** — AeroCement open-cell mixes, Carnot/Stirling delta-T bounds, wet-bulb limits, earth-battery sizing, and cardboard geodesic formwork — all stdlib-only Python, all gated, all in `tools/`.
+### System Architecture (Two Drivers, Separated Reservoirs)
 
-## The one metric
+```text
+DRIVER A — SOLAR                      DRIVER B — RMH (coppiced black locust)
+  ambient air                            small continuous fire, 2 kg/h
+     │                                      │
+  desiccant (regenerated by               combustion gases + induced air
+  collector waste heat, ~70 °C)                │
+     │                                      ▼
+     ▼                                  hot store (85 °C, stratified)
+  solar panel array (modular,                 │
+  carbon-doped open-cell pour,         ┌──────┼──────────────┐
+  series-stacked, parallel-            ▼      ▼              ▼
+  strung)                          Stirling  45 °C cascade  desiccant
+     │                             (ground   → DHW,        regen
+     ▼                              sink     hydronic,
+  hot store                     14–18 kWh)  greenhouse
+     │
+     ▼
+  underground labyrinth: tunnel filled
+  with WET open-cell aerocement; air
+  forced through pores; adiabatic
+  saturation → <= 20 °C outlet
+     │
+     ▼
+  cold store (15 °C, stratified,
+  widened top = sky radiator, epsilon >= 0.9
+  coated plate → ice harvest)
+     │
+     ▼
+  delivery: comfort cooling, fridge/ice box
 
-eta = useful_joules / human_joules
+Modelled 24-Hour Budget (43 °C ambient, 2 kg/h continuous burn, 14 °C ground)
+| Stream | Modelled Value | Notes / Basis |
+|---|---|---|
+| Fuel released | 253 kWh | 48 kg coppiced black locust (1.7 ha household coppice) |
+| Heat captured to hot store | 202 kWh | ~80% capture |
+| Warm-water cascade (45 °C) | 190 kWh | DHW / hydronic / greenhouse |
+| Cold captured (evaporative) | 32 kWh | <= 20 °C outlet, 47 L water evaporated (sensible heat of ambient air) |
+| Cold banked (night-sky ice) | 18.6 kWh | ~200 kg ice on 50 m² lid (epsilon >= 0.9), assigned to 0 °C refrigeration |
+| Electric (Stirling → alternator) | 14 kWh | Low-Delta-T rejecting to ground (Carnot 19.6%; 40–50% of Carnot) |
+| Net soil carbon flow | 2–4 t C/yr ↓ | Root/soil increment + 10% biochar retort |
+First-law utilisation of released fuel energy: ~82%. Second-law utilisation: ~65–70%. No claim depends on exceeding the Carnot limit, exceeding local insolation, or sub-wet-bulb evaporative cooling.
+On-the-Record Retractions (§9.2)
+Earlier drafts contained two internal inconsistencies — a 12.91 kWh/m²/night capture figure incompatible with its own 7-night cumulative, and a 24.89 kWh discharge exceeding stored energy. Both are retracted and left on the record.
+3. Falsifiable Predictions — Call for Collaborators
+The next step is not another model. It is P1.
+Every physical claim is testable with consumer instruments for under $500. I am actively seeking materials labs, building-science/HVAC engineers, makerspaces, and independent builders to test, challenge, reproduce, or disprove these five predictions:
+| ID | Falsifiable Prediction | Pass / Fail Instrumentation |
+|---|---|---|
+| P1 (headline) | On a 40 °C, 20% RH day, a 2 kg/h RMH drawing pre-dried ambient air (W ≈ 0.003) through a wetted open-cell aerocement labyrinth (>= 8 m² cross-section) delivers >= 30 kWh chilled air over 24 h at <= 20 °C outlet, evaporating >= 45 L water. | Two thermocouples, hot-wire/orifice flow, scale + measuring jug |
+| P2 | Matrix mass discharges >= 15 kWh of stored heat into night airflow after fire shutdown. | Thermocouples + flow log |
+| P3 | Bed pressure drop at 0.05 kg/s is <= 8 Pa (confirms permeability k). | Manometer |
+| P4 | 50 m² coated (epsilon >= 0.9) radiator freezes >= 150 kg ice on a clear desert night. | Mass + ambient/sky temperature |
+| P5 | Collector instantaneous thermal efficiency at 77 °C outlet lies in the 40–50% band. | Pyranometer, Delta-T, mass flow |
+How to help right now:
+ * Review or critique the mix comparison and permeability protocol in Issues
+ * Run P1 (or a scaled bench coupon comparison) and publish raw data — negative results are published identically to positive ones
+ * Inspect the OpenRoot digital verification stack below to confirm how receipts are sealed and replayed
+4. The OpenRoot Ecosystem (How Every Piece Supports the Mission)
+Every software repo, ledger, and edge node exists to make physical experiments, recipes, and knowledge countable, tamper-evident, reproducible, and free from cloud lock-in:
+| Component | Role in the Ecosystem | Status / Basis |
+|---|---|---|
+| openroot (this repo) | Core verification substrate: sealed SQLite/FTS5 knowledge pods, lib/openroot_tidbit (t:<blake3>), Merkle provenance, hash-chained .jsonl ledgers, query_pipeline.py, bot_harvest_v1.sh, autohealer v2, task queue. | Operational (measured) |
+| openroot-dossier | Automated sealed dossier generation (gen -> critique -> revise -> seal -> OTS) and OpenTimestamps Bitcoin-anchored proof logs (233+ confirmed proofs). | Operational (measured) |
+| wisdom-scaffold | Sovereign Wisdom Node engine (universal_wisdom_engine.py, geom_analyzer.py, systemd unit + 256 MB tmpfs cache). | Active (PR #30) |
+| agapenet | Decentralized cooperative network & retrieval benchmark (agape_pod_search_v6.py) modeling superlinear synergy and joule efficiency across nodes. | Active (PR #5) |
+| OptiPlex 3060 Hub | Headless Ubuntu 24.04 compute hub: RAPL energy metering, Ollama/llama.cpp local crew (Qwen2.5-Coder-14B, Qwen3-14B, Skywork-Critic-8B), cron oscillators, Syncthing. | Live (measured) |
+| Galaxy A15 Edge Node | Android/Termux mobile node verifying hub-sealed tidbits offline over Tailscale SSH with zero inference cost (microsecond hash checks on ~7 KB payloads). | Live (measured) |
+Verified Digital State (Point-in-Time Receipts)
+ * Hash chains: Intact and verified across query_pathways, newton_chain, popw_thermal, ads_sealed_chain, and vault session chains (94+ rows intact, payloads_verified=74 at Dec 15–16 audit).
+ * Cross-device zero-recompute proof (Appendix H.1): Dossier generated on optiplex3060 (qwen2.5:3b + granite4:1b), sealed as tidbit t:de7a7c53..., OTS-stamped, and independently verified on a15 with ~7 KB transferred and zero model inference.
+ * Bot-harvesting loop: bot_harvest_v1.sh mines recurring task shapes from SQLite queue + worklogs (GROUP BY shape, zero model calls) to promote repetitive AI work into deterministic scripts.
+5. Quickstart (Verify Locally)
+# Verify the vault session hash chain and payloads
+python3 ~/openroot-vault/bin/verify_sessions_v1.py --check-payloads
 
-If a component does not raise that ratio, it is archived or pinned — not featured.
+# Run the bot-harvest recurrence detector (dry-run, zero model calls)
+MODE=dry bash bin/bot_harvest_v1.sh
 
-## Spokes
+# Query sealed FTS5 pods via the evidence-backed pipeline
+POD=~/pods/cheatsheets-*.pod.sqlite3 QPIPE_QUESTION="how do I structure bash install scripts" python3 bin/query_pipeline.py ask
 
-Spokes derive from `openroot-canon` (the whole-goal constitution). Do not clone everything:
-
-| Need | Repo |
-|---|---|
-| Engineering hub | `openroot` (this repo) |
-| Dashboard | `canonical` (pins only) |
-| Stack template | `openroot-spoke-template` |
-| Operator kit | `wisdom-scaffold` |
-| Sealed mesh + thermal | `aperture-mesh` |
-| Thesis | `openroot-thesis` |
-
-## License
-
-GPL-3.0. This is a public workshop, not a product funnel.
-
-<!-- BEGIN:REPO-MAP (generated) -->
-## Reproduce
-
-```bash
-git clone --depth 1 https://github.com/jesseray718/openroot.git
-cd openroot
-pip install --require-hashes -r requirements-ci.txt
-bash scripts/verify.sh
-bash scripts/demo.sh
-```
-
-verify.sh runs a Python parse check and the same test commands as CI.
-
-Tracked files: 1759.
-
-## Layout
-
-| Path | Files |
-|---|---|
-| `(root)` | 73 |
-| `.github` | 18 |
-| `ai_pipeline` | 2 |
-| `analysis` | 47 |
-| `archive` | 4 |
-| `bench` | 66 |
-| `bin` | 364 |
-| `canon` | 1 |
-| `commons` | 4 |
-| `components` | 4 |
-| `context_bridge` | 71 |
-| `crypto` | 5 |
-| `data` | 55 |
-| `db` | 1 |
-| `dist` | 16 |
-| `docs` | 41 |
-| `emergence` | 2 |
-| `examples` | 7 |
-| `harvest` | 1 |
-| `inbox` | 1 |
-| `ledger` | 844 |
-| `lessons` | 1 |
-| `lib` | 5 |
-| `oscillator` | 4 |
-| `outbox` | 2 |
-| `receipts` | 7 |
-| `reports` | 50 |
-| `research` | 1 |
-| `scripts` | 7 |
-| `sessions` | 11 |
-| `site` | 1 |
-| `tests` | 15 |
-| `tmp` | 1 |
-| `tools` | 6 |
-| `wiki` | 4 |
-| `workareas` | 17 |
-
-## Documents
-
-- [AEROCEMENT_COMMONS.md](docs/AEROCEMENT_COMMONS.md)
-- [ANSWER-LOOP-SPEC.md](docs/ANSWER-LOOP-SPEC.md)
-- [BLOCKCHAIN-OF-CONTRIBUTIONS.md](docs/BLOCKCHAIN-OF-CONTRIBUTIONS.md)
-- [Breathing_Cascade_Spec_v1.1.md](docs/Breathing_Cascade_Spec_v1.1.md)
-- [CLAIMS-AND-EVIDENCE.md](docs/CLAIMS-AND-EVIDENCE.md)
-- [ERRATA-action-chain-20261206.md](docs/ERRATA-action-chain-20261206.md)
-- [LIVE_FRONT_DOOR.md](docs/LIVE_FRONT_DOOR.md)
-- [MANUAL_v1.md](docs/MANUAL_v1.md)
-- [NEWTON_CHAIN.md](docs/NEWTON_CHAIN.md)
-- [OPENROOT_PIPELINE_USER_MANUAL.md](docs/OPENROOT_PIPELINE_USER_MANUAL.md)
-- [README.draft.md](docs/README.draft.md)
-- [REGENERATIVE-COMMONS.md](docs/REGENERATIVE-COMMONS.md)
-- [STATUS-2026-11-23.md](docs/STATUS-2026-11-23.md)
-- [SYSTEM-QUESTIONS-2026-11-23.md](docs/SYSTEM-QUESTIONS-2026-11-23.md)
-- [TIDBIT_SPEC.md](docs/TIDBIT_SPEC.md)
-- [WHITEPAPER_TAC_H.md](docs/WHITEPAPER_TAC_H.md)
-- [WHITEPAPER_v1.4.md](docs/WHITEPAPER_v1.4.md)
-- [WHITEPAPER_v1.5.md](docs/WHITEPAPER_v1.5.md)
-- [2026-11-22-cell-fast-path.md](docs/benchmarks/2026-11-22-cell-fast-path.md)
-- [2026-11-22-chain10-a15-replay.md](docs/benchmarks/2026-11-22-chain10-a15-replay.md)
-- [EVIDENCE_STATUS.md](docs/h003_evidence/EVIDENCE_STATUS.md)
-- [ELEMENTS.md](docs/newton_chain/ELEMENTS.md)
-- [INFERENCE_RULES.md](docs/newton_chain/INFERENCE_RULES.md)
-- [README.md](docs/newton_chain/README.md)
-- [bash_install_scripts_notes.md](docs/notes/bash_install_scripts_notes.md)
-- [part_ix_addendum.md](docs/part_ix_addendum.md)
-- [COMPILED_DOSSIER_V2.md](docs/recovery/COMPILED_DOSSIER_V2.md)
-- [argf-durability.md](docs/research/argf-durability.md)
-- [cardboard-membrane.md](docs/research/cardboard-membrane.md)
-- [cascade-heatbalance.md](docs/research/cascade-heatbalance.md)
-- [cloud9-relay.md](docs/research/cloud9-relay.md)
-- [dish-mesh-reflector.md](docs/research/dish-mesh-reflector.md)
-- [double-skin-catenary.md](docs/research/double-skin-catenary.md)
-- [labyrinth-cooling.md](docs/research/labyrinth-cooling.md)
-- [opencell-absorber.md](docs/research/opencell-absorber.md)
-- [thixo-foam.md](docs/research/thixo-foam.md)
-- [FINDINGS.md](docs/session-20261116/FINDINGS.md)
-- [production-ingestion-integration.md](docs/status/production-ingestion-integration.md)
-- [OPENROOT_PROJECT_SURVEY_20261105.md](docs/survey/OPENROOT_PROJECT_SURVEY_20261105.md)
-
-Removed material is preserved at tags: `archive/attic-20261207-0336`, `archive/proposal-whitepaper-v1`, `archive/prune-20261207-0507` (see `git tag -l 'archive/*'`).
-<!-- END:REPO-MAP -->
-
-## Recent Milestones
-### 2026-12-13
-- Offline operating manual v1 + QR bootstrap v2 (chain head=195ab97ff74c7aaa rows=45)
-
-
-### 2026-12-10
-**FULLY OPERATIONAL TWO-NODE VERIFIED SYSTEM + PUBLIC FRONT DOOR**
-
-- Session chain live: 11 rows INTACT, head `bdc34af5...` — same chain verified by **three independent implementations** (Python sealer on OptiPlex, JS/blakejs viewer, a15 phone verifier). Live vectors from the real chain are merged as tests in the chain-viewer repo.
-- Offline answering on the phone: 8 sealed golden packets, hash-verified, answer lookups with **zero model, zero internet**.
-- Energy-measured AI: RAPL-metered (~12–16 kJ per local model call); hybrid routing proven — FTS5 bot beats the local 7B model on lookups at ~0 J (graded 0.33 vs 0.00; honestly below gate, v3 rerun queued).
-- QR bootstrap camera-verified cross-phone; OpenTimestamps receipts pending Bitcoin confirmation.
-- Inter-AI meta-workflow published (PR #221): any AI, any person, can run the intake/convergence protocol.
-
-## Glossary
-
-New to the vocabulary? Start at [docs/GLOSSARY.md](docs/GLOSSARY.md) — every term, plain language, evidence-quoted.
+6. Licensing & Commons Structure
+Software in openroot is licensed under GPL-3.0. Design documentation and whitepapers move toward open-hardware / CC-BY-SA-4.0 compatibility with explicit separation of code, hardware designs, documentation, and test data.
+If you find an error in the math, a flaw in the thermodynamics, or a cleaner way to measure permeability in foamed cement — open an Issue. Disproving a weak assumption moves the commons forward just as fast as confirming a strong one.
