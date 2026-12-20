@@ -1,0 +1,5 @@
+{"prediction_id":"P1","status":"OPEN","recorded_utc":"2026-12-20T22:04:00Z","node":"unassigned","metric":"chilled_air_kwh_24h","target":">=30","observed":null,"water_evaporated_l":null,"outlet_max_c":null,"notes":"40C/20%RH, 2kg/h RMH, pre-dried air, wetted open-cell aerocement labyrinth >=8m2"}
+{"prediction_id":"P2","status":"OPEN","recorded_utc":"2026-12-20T22:04:00Z","node":"unassigned","metric":"night_discharge_kwh","target":">=15","observed":null,"notes":"Matrix mass discharge after fire shutdown"}
+{"prediction_id":"P3","status":"OPEN","recorded_utc":"2026-12-20T22:04:00Z","node":"unassigned","metric":"pressure_drop_pa_at_0.05kgs","target":"<=8","observed":null,"notes":"Permeability k check"}
+{"prediction_id":"P4","status":"OPEN","recorded_utc":"2026-12-20T22:04:00Z","node":"unassigned","metric":"ice_harvest_kg","target":">=150","observed":null,"notes":"50m2 coated radiator (epsilon >=0.9) on clear desert night"}
+{"prediction_id":"P5","status":"OPEN","recorded_utc":"2026-12-20T22:04:00Z","node":"unassigned","metric":"collector_eff_at_77c_pct","target":"40-50","observed":null,"notes":"Instantaneous thermal efficiency band"}
