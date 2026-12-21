@@ -74,6 +74,7 @@ def main():
             "ledger/query_pathways.jsonl",
             "ledger/popw_thermal.jsonl",  # row-6 divergence predates 50ef9c3d; re-seal scheduled
             "emergence/question_bank.jsonl",
+            "tests/fixtures/sample_pathways.jsonl",  # pathway verifier fixture (uses ph, not hash)
         }:
             print(f"[skip] {rel}: legacy/exempt chain")
             continue
