@@ -136,3 +136,15 @@ If you find an error in the math, a flaw in the thermodynamics, or a cleaner way
 - **Zero-recompute replication:** `optiplex3060` archives raw ledgers in `~/openroot-ots-archive/`, upgrades OTS proofs, and writes manifests while Termux (`~/openroot-showcase/`) verifies digests and opens SQLite/FTS5 pods and keyword packets read-only.
 - **Reverifiable proofs (epoch `20261221T004432Z`):** `docs/ots-snapshots/SHA256SUMS.20261221T004432Z.txt`, `openroot-sync-manifest.20261221T004432Z.v1.json`, and detached `.ots` proofs for `newton_chain`, `popw_thermal`, and `query_pathways` separate digest/FTS5 readiness from Bitcoin confirmation state (`pending` vs. `confirmed`).
 - **PR-gated sovereignty:** The `openroot-ots-upgrade.timer` user unit polls calendars and opens a PR only after confirmation and verification—giving labs, co-ops, and off-grid nodes auditable finality without silent `main` mutations.
+
+## Quick Verify (Epoch `20261221T004432Z`)
+
+Verify local digests and chain/fixture invariants without re-indexing:
+
+```bash
+(cd docs/ots-snapshots && sha256sum -c SHA256SUMS.20261221T004432Z.txt)
+python3 scripts/check_tracked_chains.py
+PYTHONPATH=. python3 -m unittest discover -s tests -p "test_pathway_verifier.py" -v
+```
+
+**Epistemic boundary:** `SHA256SUMS`, chain checks, and SQLite/FTS5 readiness are verified locally. Bitcoin block-header attestation in `docs/ots-snapshots/*.20261221T004432Z.jsonl.ots` is tracked as `pending` until `openroot-ots-upgrade.timer` confirms and opens a PR.
