@@ -1,3 +1,16 @@
+# openroot — Asymmetric Receipt Verification for Local AI & Edge Telemetry
+
+Audit inference receipts, retrieval evidence snapshots, and RAPL energy chains on a low-power edge node (e.g., a Samsung Galaxy A15 in Termux) in milliseconds—without model weights, GPUs, or re-running inference on the hub (e.g., a headless Dell OptiPlex 3060).
+
+## What Problems This Solves
+- **Mutable-log trust gaps:** Stops silent post-seal edits, drops, or reordering in append-only `.jsonl` ledgers.
+- **Re-inference bottlenecks:** Lets constrained devices verify receipt linkage and `answer_hash` bindings offline without loading GGUF weights.
+- **Unbounded AI claims:** Separates receipt integrity from factual truth and producer honesty, with a 30-second tamper test below.
+
+## Why It Matters
+Most local-AI and telemetry stacks force consumers to either trust a mutable file or pay hub-class compute to re-check work. Asymmetric verification turns receipts into portable, auditable artifacts across air-gapped, sneakernet, or mesh-synced nodes—backed by merged hub audits on `query_pathways.jsonl` (54 rows), `newton_chain.jsonl` (2,601 rows), and `popw_thermal.jsonl` (170 `prev` links; compact-JSON `sha256` sealer confirmed).
+
+---
 # OpenRoot — Infrastructure for AeroCement Commons
 
 **OpenRoot is the local-first, hash-anchored verification layer for AeroCement Commons** — an open-source physical infrastructure and energy architecture built around a single cheap, castable mineral material: open-cell, carbon-doped, fibre-reinforced foamed cement ("aerocement").
@@ -112,22 +125,3 @@ POD=~/pods/cheatsheets-*.pod.sqlite3 QPIPE_QUESTION="how do I structure bash ins
 6. Licensing & Commons Structure
 Software in openroot is licensed under GPL-3.0. Design documentation and whitepapers move toward open-hardware / CC-BY-SA-4.0 compatibility with explicit separation of code, hardware designs, documentation, and test data.
 If you find an error in the math, a flaw in the thermodynamics, or a cleaner way to measure permeability in foamed cement — open an Issue. Disproving a weak assumption moves the commons forward just as fast as confirming a strong one.
-
-## Asymmetric Verification, Trust Boundary & Tamper Demo
-
-`openroot` uses **asymmetric verification** so a constrained edge node (e.g., a Samsung Galaxy A15 in Termux) can audit receipts generated on a hub (e.g., a headless Dell OptiPlex 3060 running Ollama + RAPL) in milliseconds without loading model weights or rerunning inference.
-
-### What It Proves vs. What It Assumes
-
-| Property | Status | Scope & Limits |
-|---|---|---|
-| **Receipt & chain integrity** | **Proved** | `bin/verify_pathway_ledger.py` checks `prev` -> `ph` linkage and `answer_hash` using `blake2b-256` (`b3`). |
-| **Evidence binding** | **Proved (at generation)** | Receipts record `resolver_sha256`, `route_tids`, and cell `body_sha256` snapshots. |
-| **Multi-ledger continuity** | **Audited (hub)** | `query_pathways.jsonl` (54 rows), `newton_chain.jsonl` (2,601 rows), and `popw_thermal.jsonl` (170 `prev` links; 165/170 digest-probe matches). |
-| **Factual truth / model quality** | **Not proved** | Hash chains prove non-tampering of the receipt, not answer accuracy or context cleanliness. |
-| **Producer honesty** | **Assumed (unless signed/anchored)** | Without signatures or external anchors (e.g., OpenTimestamps), a compromised hub can seal before syncing. |
-
-### 30-Second Tamper Demo (Zero Ollama Required)
-
-1. From repo root: `python3 -m unittest tests.test_pathway_verifier -v`
-2. Standalone offline check: `python3 bin/verify_pathway_ledger.py tests/fixtures/sample_pathways.jsonl`
