@@ -142,7 +142,12 @@ If you find an error in the math, a flaw in the thermodynamics, or a cleaner way
 Verify local digests and chain/fixture invariants without re-indexing:
 
 ```bash
-(cd docs/ots-snapshots && sha256sum -c SHA256SUMS.20261221T004432Z.txt)
+SUMS="$PWD/docs/ots-snapshots/SHA256SUMS.20261221T004432Z.txt"
+if [ -d "$HOME/openroot-ots-archive" ]; then
+  (cd "$HOME/openroot-ots-archive" && sha256sum -c "$SUMS")
+else
+  (cd docs/ots-snapshots && sha256sum -c --ignore-missing SHA256SUMS.20261221T004432Z.txt)
+fi
 python3 scripts/check_tracked_chains.py
 PYTHONPATH=. python3 -m unittest discover -s tests -p "test_pathway_verifier.py" -v
 ```
