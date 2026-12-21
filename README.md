@@ -125,3 +125,14 @@ POD=~/pods/cheatsheets-*.pod.sqlite3 QPIPE_QUESTION="how do I structure bash ins
 6. Licensing & Commons Structure
 Software in openroot is licensed under GPL-3.0. Design documentation and whitepapers move toward open-hardware / CC-BY-SA-4.0 compatibility with explicit separation of code, hardware designs, documentation, and test data.
 If you find an error in the math, a flaw in the thermodynamics, or a cleaner way to measure permeability in foamed cement — open an Issue. Disproving a weak assumption moves the commons forward just as fast as confirming a strong one.
+
+## Problems
+- **Unanchored history:** Local notes, indexes, and AI dossiers rarely prove *when* a snapshot existed without trusting a single host or rewriteable Git timestamp.
+- **Bloat vs. provenance:** Tracking raw `.jsonl` chains in Git inflates clones and CI, while dropping them breaks auditability.
+- **Schema & canon drift:** Mixed ledger formats and fixtures (such as `tests/fixtures/sample_pathways.jsonl` using `ph` instead of `hash`) trip naive chain checks unless explicitly typed and exempted.
+- **Edge recompute tax:** Re-indexing or re-running inference on constrained hardware (such as Termux on Android or headless x86 nodes) stalls offline sync.
+
+## Why This Matters
+- **Zero-recompute replication:** `optiplex3060` archives raw ledgers in `~/openroot-ots-archive/`, upgrades OTS proofs, and writes manifests while Termux (`~/openroot-showcase/`) verifies digests and opens SQLite/FTS5 pods and keyword packets read-only.
+- **Reverifiable proofs (epoch `20261221T004432Z`):** `docs/ots-snapshots/SHA256SUMS.20261221T004432Z.txt`, `openroot-sync-manifest.20261221T004432Z.v1.json`, and detached `.ots` proofs for `newton_chain`, `popw_thermal`, and `query_pathways` separate digest/FTS5 readiness from Bitcoin confirmation state (`pending` vs. `confirmed`).
+- **PR-gated sovereignty:** The `openroot-ots-upgrade.timer` user unit polls calendars and opens a PR only after confirmation and verification—giving labs, co-ops, and off-grid nodes auditable finality without silent `main` mutations.
