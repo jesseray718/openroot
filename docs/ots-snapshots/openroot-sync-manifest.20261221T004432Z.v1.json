@@ -1,0 +1,42 @@
+{
+  "manifest_version": "openroot.sync.v1",
+  "epoch_id": "20261221T004432Z",
+  "created_at": "2026-12-21T00:44:32Z",
+  "producer": {
+    "node_id": "optiplex3060",
+    "repo": "jesseray718/openroot"
+  },
+  "chains": [
+    {
+      "name": "newton_chain",
+      "schema": "hash-v1",
+      "archive_file": "newton_chain.20261221T004432Z.jsonl",
+      "sha256": "7ad09ffba67d6a8313005fe20be6eeb75ac00bf781ed09446d4ce371a90ffcf8",
+      "tip_hash": "33927680c3bbc2372f0bd177d7692c2f5366efeae4e5af041b0838dc33e67939",
+      "ots_ref": "docs/ots-snapshots/newton_chain.20261221T004432Z.jsonl.ots"
+    },
+    {
+      "name": "popw_thermal",
+      "schema": "legacy-exempt-v0",
+      "archive_file": "popw_thermal.20261221T004432Z.jsonl",
+      "sha256": "dd3fe7266d8a345d737cf203683e5c334e9cb3fe6618040d4a5a901332893f65",
+      "tip_hash": "1129a5d2127c5e3e6fcc5a758966ca34678e6302d15bb3fa31d7adcaa4c00597",
+      "ots_ref": "docs/ots-snapshots/popw_thermal.20261221T004432Z.jsonl.ots"
+    },
+    {
+      "name": "query_pathways",
+      "schema": "pathway-ph-v1",
+      "archive_file": "query_pathways.20261221T004432Z.jsonl",
+      "sha256": "c77ae004309478f5fdb6b807932a7bc8bbe5f19b10c8fbe6e8ba8d18077453bd",
+      "tip_hash": "5793bdcd80d112ec91bb856021d045bd3591cd1a5c59a9f38aa47759d1937a77",
+      "ots_ref": "docs/ots-snapshots/query_pathways.20261221T004432Z.jsonl.ots"
+    }
+  ],
+  "pods": [],
+  "witnesses": {
+    "sha256sums_ref": "docs/ots-snapshots/SHA256SUMS.20261221T004432Z.txt",
+    "ots_state_hint": "pending",
+    "ipfs_cid": null,
+    "solana_tx": null
+  }
+}
