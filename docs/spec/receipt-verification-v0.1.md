@@ -12,7 +12,7 @@ Allow low-power edge nodes (e.g., a Samsung Galaxy A15 in Termux) to verify the 
 ## Multi-Ledger Audit Matrix (Hub Snapshot)
 - `query_pathways.jsonl`: `blake2b-256` (`ph`) + `prev` linkage.
 - `newton_chain.jsonl`: `sha256` (`hash`) + `previous_hash` linkage.
-- `popw_thermal.jsonl`: `prev` linkage + ledger-native digest rules (schema variations flagged rather than silently dropped).
+- `popw_thermal.jsonl`: 170/170 `prev` intact; rows 0-4 compact-JSON `sha256` (`id, ts, type, prev, payload`), rows 5-169 spaced-JSON `sha256` (all keys minus `hash`).
 
 ## Explicit Trust Boundary
 - **Proved:** Post-seal mutation or dropped/reordered rows in audited chains.
