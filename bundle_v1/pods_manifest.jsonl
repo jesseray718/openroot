@@ -1,0 +1,5 @@
+{"bytes":345,"ipfs_cid":"pending_pin:sha256:f6d0a10d110f7f206f0319a7a5d81046da51061ad713ec192528d54e8e7554fb","pod_sha256":"f6d0a10d110f7f206f0319a7a5d81046da51061ad713ec192528d54e8e7554fb","rel_path":"MANIFEST.sha256"}
+{"bytes":4128,"ipfs_cid":"pending_pin:sha256:a8bced377e7932bb1b34f4d79dda60c7bb7bc0e01ac8ee62fe95efc4d364a561","pod_sha256":"a8bced377e7932bb1b34f4d79dda60c7bb7bc0e01ac8ee62fe95efc4d364a561","rel_path":"chord_edges_v1.jsonl"}
+{"bytes":2994,"ipfs_cid":"pending_pin:sha256:a152083654943ec13ad0df3cb32f9627dcea92149e894a0d294eea080ed647b1","pod_sha256":"a152083654943ec13ad0df3cb32f9627dcea92149e894a0d294eea080ed647b1","rel_path":"drift_log_v1.jsonl"}
+{"bytes":15097,"ipfs_cid":"pending_pin:sha256:287031455f2efc73399592db6aff36499ebb326c482c41cd05a9e93f5e1ea6e9","pod_sha256":"287031455f2efc73399592db6aff36499ebb326c482c41cd05a9e93f5e1ea6e9","rel_path":"kingdoms_36.jsonl"}
+{"bytes":3826,"ipfs_cid":"pending_pin:sha256:61d2afdd1f70a4bde7991f544c019dd60d68054597d7f2a0f1e3fb3794aaa5dc","pod_sha256":"61d2afdd1f70a4bde7991f544c019dd60d68054597d7f2a0f1e3fb3794aaa5dc","rel_path":"validate_lexicon_v1.py"}
