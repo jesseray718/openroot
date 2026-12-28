@@ -1,0 +1,17 @@
+{
+  "bootstrap_qr_bytes": 567,
+  "bootstrap_qr_sha256": "329cd88827ba9b45fc4b8e0accf9109b9576a4ec49def923a9cb15ad869c071f",
+  "chain": "/root/hermes_out/bundle_v1/pathway_chain.sample.jsonl",
+  "chain_rows": 4,
+  "errors": [],
+  "manifest_rows": 5,
+  "manifest_sha256": "2fb5d8f910be08b1458caa117613d4bcb4d89cb6e5b11660c3902808ff2db212",
+  "out_dir": "/root/hermes_out/bundle_v1",
+  "qr_capacity": {
+    "alnum_chars": 567,
+    "byte_mode_limit": 2953,
+    "fits_alnum_mode": true,
+    "fits_byte_mode": true
+  },
+  "wire_frame": "OR1|openroot|3|3ddb54c08205ee4a|1|U"
+}
