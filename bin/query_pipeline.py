@@ -1,5 +1,5 @@
 import sys, os, json, time, hashlib, subprocess, urllib.request
-OR = '$HOME/openroot'
+OR = os.path.expanduser(os.environ.get('OPENROOT_DIR', '~/openroot'))
 PW = os.path.join(OR, 'ledger/query_pathways.jsonl')
 UTIL = os.path.join(OR, 'bin/cell_schema.py')
 sys.path.insert(0, os.path.join(OR, 'bin'))
