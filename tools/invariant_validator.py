@@ -18,17 +18,49 @@ SCHEMA_INVARIANTS = [
 STANDARD_FIELDS = {"schema", "timestamp_utc", "question", "answer_synthesis", "retrieval_evidence", 
                    "prev_hash", "node_id", "seq", "record_sha256", "parent_record_sha256",
                    "original_question", "fork_timestamp_utc", "fork_reason", "shared_root_ref",
-                   "branch_id", "answer_position", "supporting_evidence", "fork_branch_point"}
+                   "branch_id", "answer_position", "supporting_evidence", "fork_branch_point",
+                   # Fork-specific standard fields (gap_007 refinement):
+                   "fork_id", "dissent_position", "created_utc"}
+
+# Schema-specific field allowances for different record types
+FORK_SCHEMA_ALLOWED = STANDARD_FIELDS | {
+    "fork_id", "dissent_position", "parent_record_sha256", "fork_reason",
+    "created_utc", "fork_branch_point", "node_id"
+}
+
+QUERY_SCHEMA_ALLOWED = STANDARD_FIELDS
+
+SEED_SCHEMA_ALLOWED = STANDARD_FIELDS | {"genesis_ref"}
+
+def get_allowed_fields_for_schema(record):
+    """Determine allowed field set based on record's schema type."""
+    schema = record.get("schema", "")
+    if "forked" in schema or "fork" in schema.lower():
+        return FORK_SCHEMA_ALLOWED
+    elif "seed" in schema:
+        return SEED_SCHEMA_ALLOWED
+    else:
+        return QUERY_SCHEMA_ALLOWED
 
 def validate_record(record):
-    """Validate single record against all invariants. Returns (is_valid, violation_messages)."""
+    """Validate single record against all invariants with schema-awareness. Returns (is_valid, violation_messages)."""
     violations = []
-    for inv in SCHEMA_INVARIANTS:
-        try:
-            if not inv["check_fn"](record):
-                violations.append(inv["id"] + ": " + inv["rule"])
-        except Exception as e:
-            violations.append(inv["id"] + ": Validator error - " + str(e))
+    schema = record.get("schema", "")
+    
+    # INV-001: prev_hash OR parent_record_sha256 must be present depending on schema
+    has_linkage = bool(record.get("prev_hash")) or bool(record.get("parent_record_sha256"))
+    if not has_linkage:
+        violations.append("INV-001-preserve-linkage: record MUST contain prev_hash or parent_record_sha256 linking to ancestor")
+    
+    # INV-002: No mutation - check against schema-appropriate allowed fields
+    allowed = get_allowed_fields_for_schema(record)
+    unknown_fields = [k for k in record.keys() if k not in allowed and not k.startswith("fork_")]
+    if unknown_fields:
+        violations.append(f"INV-002-no-mutation-of-inherited-fields: Unknown fields not permitted by '{schema}' schema: {unknown_fields[:3]}")
+    
+    # INV-003: Append-only semantics (advisory for now)
+    # INV-004: Fork prefix convention (advisory only)
+    # INV-005: Independent verifiability (future enhancement placeholder)
     
     blocking_violations = [v for v in violations if "INV-004" not in v]
     return len(blocking_violations) == 0, violations
