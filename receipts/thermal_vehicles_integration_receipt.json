@@ -1,0 +1,35 @@
+{
+  "bundle_name": "thermal_vehicles_v1",
+  "deliverables_completed": [
+    "STL file generation (simplified geometry)",
+    "Text-based technical illustration",
+    "Component sourcing research guide",
+    "Golden pod registry integration"
+  ],
+  "files_generated": [
+    {
+      "path": "/tmp/aero_cement_runner_v0.1.stl",
+      "sha256": "f0ca56cbb15c892899cde93072eb6e757fcd3676e49b0b2ccedef1b4ca232b67",
+      "size_bytes": 20469
+    },
+    {
+      "path": "/tmp/aero_cement_runner_illustration.txt",
+      "sha256": "ad89153050ede159f46fcc0720aa1ec605abbdaaf38317a6e4fe80c1c90b2018",
+      "size_bytes": 3181
+    },
+    {
+      "path": "/tmp/component_sourcing_guide_v0.1.json",
+      "sha256": "b8b478c48b433cf5e909bb0010f7ca78fed536dc69c7c3c316ec9f2f85bae424",
+      "size_bytes": 3643
+    }
+  ],
+  "next_actions_available": [
+    "Install OpenSCAD for full parametric render",
+    "Use visualization prompt with image generation service",
+    "Begin component procurement using sourcing guide",
+    "Reference thermal_vehicles_v1 keyword in future sessions"
+  ],
+  "schema": "blueprint_integration_receipt_v1",
+  "timestamp_utc": "2026-12-29T02:37:09.476396+00:00",
+  "verification_status": "COMPLETE"
+}

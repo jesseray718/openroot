@@ -1,0 +1,3 @@
+f0ca56cbb15c892899cde93072eb6e757fcd3676e49b0b2ccedef1b4ca232b67  /tmp/aero_cement_runner_v0.1.stl
+ad89153050ede159f46fcc0720aa1ec605abbdaaf38317a6e4fe80c1c90b2018  /tmp/aero_cement_runner_illustration.txt
+b8b478c48b433cf5e909bb0010f7ca78fed536dc69c7c3c316ec9f2f85bae424  /tmp/component_sourcing_guide_v0.1.json
