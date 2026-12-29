@@ -1,0 +1,23 @@
+{
+  "tool": "fts_hub_v2",
+  "hub_db": "/home/jesse/bin/universal_pipeline/state/openroot_all_fts_hub.sqlite3",
+  "hub_sha256": "28bde00773d997f1f033e092bc2281a16d34ff23ebf2d60b3c830fddb664436f",
+  "registry": "/home/jesse/bin/universal_pipeline/state/pod_registry_all.jsonl",
+  "registry_entries": 1808,
+  "excludes_loaded": 24,
+  "skipped_secret_flagged": 24,
+  "skipped_already_ok": 0,
+  "skipped_registry_no_fts": 841,
+  "skipped_size_cap": 78,
+  "missing_paths": 0,
+  "pods_scanned": 820,
+  "pods_with_fts5_verified": 820,
+  "entrypoints_registered": 834,
+  "global_fts_docs_indexed": 68184,
+  "partial_pods": 0,
+  "errors": 1,
+  "interrupted_clean": false,
+  "elapsed_sec": 162.26,
+  "created_at_utc": "2026-12-29T00:02:52.863040+00:00",
+  "receipt_path": "/home/jesse/hermes_out/full_scan/hub_rebuild_receipt_v2.json"
+}
