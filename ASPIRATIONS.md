@@ -2,7 +2,7 @@
 
 Live threads of intent. Each carries status and its enabler. Prune with honesty, not sentiment: an aspiration is either moving, blocked (named blocker), or dead.
 
-**Last updated:** 2026-12-29T05:XX:XXZ (post-README overhaul, commit 51ec7df7+)
+**Last updated:** 2026-12-29T13:43:47Z (post-P1-outreach-campaign-launch, commit 683d10fa+)
 
 ---
 
@@ -32,9 +32,10 @@ These are demonstrated on real hardware with reproducible verification steps.
 Architecturally sound but waiting on physical validation or human collaboration.
 
 ### 4. AeroCement Commons First Replication
-**Status:** WAITING ON HUMANS — outreach messages not yet sent  
+**Status:** OUTREACH INITIATED — awaiting external participant engagement  
 **Description:** The actual mission: a stranger repeats the mix comparison, publishes results. Everything above serves this. Five falsifiable predictions (P1-P5) testable with consumer instruments under $500. Negative results published identically to positive ones.  
-**Blocker:** This is the only task that cannot be automated by design. Requires materials lab, HVAC engineer, maker, or builder willing to run P1 (wetted open-cell labyrinth cooling test).  
+**Blocker:** This is the only task that cannot be automated by design. Requires materials lab, HVAC engineer, maker, or builder willing to run P1 (wetted open-cell labyrinth cooling test). Three-channel recruitment campaign active since 2026-12-29: GitHub Issue #278 created, direct outreach message prepared for NightHawkInLight, provisional draft receipt committed with pre-filled node name placeholder. See [docs/P1_OUTREACH.md](docs/P1_OUTREACH.md) for full campaign details and status tracking table.  
+**Next step:** Send direct outreach message via email/social DM contact channel; follow up politely after 48h if no response; while waiting add second aerocement variant guide (done) and document architecture diagrams (done).  
 **How to unblock:** Send outreach to local makerspaces, building-science programs, permaculture networks. Offer to ship test coupons if distance is barrier.
 
 ### 5. Ferro-Cement Cardboard Geodesic Shelter System

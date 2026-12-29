@@ -61,11 +61,19 @@ tools/                      All operational scripts (Python stdlib only)
   fork_manager_v0.py          Fork lifecycle management
   mesh_publisher_v0.py        Voluntary contribution packaging
   receipt_filter.py           Guard against processing unvalidated templates
+  receipt_scanner_cronjob.py  Automated periodic integrity scan for new receipts
   offline_bundle_packer_v0.py Package portal + guides for offline deployment
+  classify_tiers.py           Knowledge tier classification utility
+  context_injector.py         Context injection helper for query pipelines
+  fts5_optimized_v1.py        Optimized FTS5 federated hub interface
+  observer_infer.py           Inference observation/recording tool
+  sync_back_exporter.py       Sync-back export preparation for contributions
+  task-loop.py                Task loop orchestration scaffold
 
 docs/visual_guides/          Guide data files (JSON specs + SVG diagrams)
   catalog.json                  Kit registry
-  aerocement_opencell_p1_guide.json   P1 physical validation protocol
+  aerocement_opencell_p1_guide.json   P1 physical validation protocol (neat 2:1)
+  aerocement_sand_extended_p1_guide.json   P1 sand-extended variant (4:2:1)
   shelter_f1_guide.json         Emergency shelter assembly
   water_harvesting_guide.json   Rainwater collection starter
 
@@ -73,6 +81,7 @@ receipts/                   Measurement templates and sealed results
 sealed_query_chain/         Append-only query sealing prototype
 fork_examples/              Divergence demonstration (same root, different conclusions)
 lexicon/v1/                 36-kingdom namespace registry
+systemd/                    Timer/service units for automated receipt scanning
 tests/                      End-to-end validation suite (all passing)
 ```
 
