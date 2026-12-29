@@ -1,1 +1,125 @@
-{"schema": "guide_v1", "id": "aerocement-opencell-p1", "title": "P1 Physical Validation: Open-Cell Aerocement Mix", "estimated_minutes": 45, "difficulty": "intermediate_mixing_whipping_critical", "steps": [{"n": 1, "text": "Step one. Gather gel ingredients. Xanthan gum powder (~0.5% by weight of water phase), alcohol carrier (isopropyl or ethanol ~70%), dish detergent (Dawn Ultra or equivalent surfactant), clean water. Ratio target: small batch test with 200ml total liquid phase first."}, {"n": 2, "text": "Step two. Disperse xanthan gum into alcohol slowly while stirring vigorously to prevent clumping. Let hydrate 5-10 minutes until clear gel forms. This is your thickener base."}, {"n": 3, "text": "Step three. Add dish detergent to the hydrated xanthan-alcohol gel. Stir gently to avoid premature foaming. Surfactant reduces surface tension for stable bubble walls."}, {"n": 4, "text": "Step four. Combine water into gel mixture gradually. Final consistency should be pourable but viscous—like thin honey. Record exact masses/volumes used. Reproducibility gate."}, {"n": 5, "text": "Step five. Portland cement preparation. For neat mix: 2 parts cement : 1 part gel by volume. For sand-extended variant: 4 parts sand : 2 parts cement : 1 part gel. Dry blend thoroughly before adding liquid."}, {"n": 6, "text": "Step six. Whip/critical aeration phase. Using paddle mixer at controlled RPM (log speed + geometry). Goal: expand wet volume 2×–4× over un-aerated dry ingredients without bubble-pop collapse. Stop when critical yield reached; over-whipping collapses foam structure."}, {"n": 7, "text": "Step seven. Pour test cylinder/mold immediately after whipping. Measure expansion factor vs baseline density. Zero slump between pour and initial set confirms thixotropic stability. Log time-to-initial-set."}, {"n": 8, "text": "Step eight. Cure samples. 24h / 72h / 7d oven/air-dry bulk density measurement (kg/m³ or g/cm³). Target interconnected porosity NOT watertightness—open cells allow air/water flow."}, {"n": 9, "text": "Step nine. Core claim verification: gravity percolation test. Fixed column of cured coupon known thickness. Time fixed volume water OR low-pressure airflow through sample. Proves pores are interconnected rather than sealed closed-cell. Capillary wicking / evaporation rate tracking optional if feeding labyrinth stage."}, {"n": 10, "text": "Step ten. Surface friability check. Dusting/chalking on handling? Compressive crush/deflection on standardized coupon? Fiber reinforcement needed (glass/poly fiber) OR outer ferrocement/dense skin required before structural panel assembly?"}], "materials": ["Xanthan gum powder (food grade)", "Isopropyl alcohol ~70% OR ethanol", "Dish detergent (Dawn Ultra recommended)", "Clean potable water", "Portland cement Type I/II", "Clean washed concrete sand (for 4:2:1 variant only)", "Test molds (cylinder/tile standard dimensions)", "Paddle mixer with logged RPM + geometry"], "equipment_log_template": {"gel_phase": {"xanthan_gm": "", "alcohol_ml": "", "detergent_ml": "", "water_ml": "", "hydration_time_min": ""}, "whip_phase": {"mixer_rpm": "", "paddle_geometry": "", "whip_duration_until_critical_aeration_s": "", "wet_volume_expansion_factor": ""}, "cure_measurement": {"bulk_density_24h_kg_m3": "", "bulk_density_72h_kg_m3": "", "bulk_density_7d_kg_m3": "", "slump_collapse_observed": ""}, "permeability_test": {"method": "gravity_percolation_OR_airflow_rate", "coupon_thickness_mm": "", "flow_volume_or_pressure": "", "time_for_flow_s": "", "interpretation": "interconnected_yes_no"}}, "structural_notes": "Goal is interconnected open-cell porosity for thermal buffering/labyrinth integration—not watertight structural concrete. Friability may require dense skin or fiber reinforcement before load-bearing use.", "provenance_note": "Based on NightHawkInLight thixotropic open-cell aerocement methodology. P1 validation targets reproducible foam stability + measurable permeability as core claims requiring empirical confirmation."}
+{
+  "schema": "guide_v1",
+  "id": "aerocement-opencell-p1",
+  "title": "P1 Physical Validation: Open-Cell Aerocement Mix",
+  "estimated_minutes": 45,
+  "difficulty": "intermediate_mixing_whipping_critical",
+  "steps": [
+    {
+      "n": 1,
+      "text": "Step one. Gather gel ingredients. Xanthan gum powder (~0.5% by weight of water phase), alcohol carrier (isopropyl or ethanol ~70%), dish detergent (Dawn Ultra or equivalent surfactant), clean water. Ratio target: small batch test with 200ml total liquid phase first."
+    },
+    {
+      "n": 2,
+      "text": "Step two. Disperse xanthan gum into alcohol slowly while stirring vigorously to prevent clumping. Let hydrate 5-10 minutes until clear gel forms. This is your thickener base."
+    },
+    {
+      "n": 3,
+      "text": "Step three. Add dish detergent to the hydrated xanthan-alcohol gel. Stir gently to avoid premature foaming. Surfactant reduces surface tension for stable bubble walls."
+    },
+    {
+      "n": 4,
+      "text": "Step four. Combine water into gel mixture gradually. Final consistency should be pourable but viscous\u2014like thin honey. Record exact masses/volumes used. Reproducibility gate."
+    },
+    {
+      "n": 5,
+      "text": "Step five. Portland cement preparation. For neat mix: 2 parts cement : 1 part gel by volume. For sand-extended variant: 4 parts sand : 2 parts cement : 1 part gel. Dry blend thoroughly before adding liquid."
+    },
+    {
+      "n": 6,
+      "text": "Step six. Whip/critical aeration phase. Using paddle mixer at controlled RPM (log speed + geometry). Goal: expand wet volume 2\u00d7\u20134\u00d7 over un-aerated dry ingredients without bubble-pop collapse. Stop when critical yield reached; over-whipping collapses foam structure."
+    },
+    {
+      "n": 7,
+      "text": "Step seven. Pour test cylinder/mold immediately after whipping. Measure expansion factor vs baseline density. Zero slump between pour and initial set confirms thixotropic stability. Log time-to-initial-set."
+    },
+    {
+      "n": 8,
+      "text": "Step eight. Cure samples. 24h / 72h / 7d oven/air-dry bulk density measurement (kg/m\u00b3 or g/cm\u00b3). Target interconnected porosity NOT watertightness\u2014open cells allow air/water flow."
+    },
+    {
+      "n": 9,
+      "text": "Step nine. Core claim verification: gravity percolation test. Fixed column of cured coupon known thickness. Time fixed volume water OR low-pressure airflow through sample. Proves pores are interconnected rather than sealed closed-cell. Capillary wicking / evaporation rate tracking optional if feeding labyrinth stage."
+    },
+    {
+      "n": 10,
+      "text": "Step ten. Surface friability check. Dusting/chalking on handling? Compressive crush/deflection on standardized coupon? Fiber reinforcement needed (glass/poly fiber) OR outer ferrocement/dense skin required before structural panel assembly?"
+    }
+  ],
+  "materials": [
+    "Xanthan gum powder (food grade)",
+    "Isopropyl alcohol ~70% OR ethanol",
+    "Dish detergent (Dawn Ultra recommended)",
+    "Clean potable water",
+    "Portland cement Type I/II",
+    "Clean washed concrete sand (for 4:2:1 variant only)",
+    "Test molds (cylinder/tile standard dimensions)",
+    "Paddle mixer with logged RPM + geometry"
+  ],
+  "equipment_log_template": {
+    "gel_phase": {
+      "xanthan_gm": "",
+      "alcohol_ml": "",
+      "detergent_ml": "",
+      "water_ml": "",
+      "hydration_time_min": ""
+    },
+    "whip_phase": {
+      "mixer_rpm": "",
+      "paddle_geometry": "",
+      "whip_duration_until_critical_aeration_s": "",
+      "wet_volume_expansion_factor": ""
+    },
+    "cure_measurement": {
+      "bulk_density_24h_kg_m3": "",
+      "bulk_density_72h_kg_m3": "",
+      "bulk_density_7d_kg_m3": "",
+      "slump_collapse_observed": ""
+    },
+    "permeability_test": {
+      "method": "gravity_percolation_OR_airflow_rate",
+      "coupon_thickness_mm": "",
+      "flow_volume_or_pressure": "",
+      "time_for_flow_s": "",
+      "interpretation": "interconnected_yes_no"
+    }
+  },
+  "structural_notes": "Goal is interconnected open-cell porosity for thermal buffering/labyrinth integration\u2014not watertight structural concrete. Friability may require dense skin or fiber reinforcement before load-bearing use.",
+  "provenance_note": "Based on NightHawkInLight thixotropic open-cell aerocement methodology. P1 validation targets reproducible foam stability + measurable permeability as core claims requiring empirical confirmation.",
+  "pre_registered_utc": "2026-12-29T14:00:00Z",
+  "protocol_version": "1.0",
+  "experimental_hierarchy_rationale": "Start with cheapest most repeatable measurement (permeability) BEFORE attempting larger thermal claims requiring extensive instrumentation",
+  "control_experiments": [
+    {
+      "id": "sealed_no_flow_reference",
+      "purpose": "Verify apparatus edge-seal integrity preventing false positives from lateral leakage"
+    },
+    {
+      "id": "known_porosity_control_material",
+      "purpose": "Validate entire measurement chain against commercial reference aerated concrete with documented published values"
+    },
+    {
+      "id": "blank_apparatus_baseline",
+      "purpose": "Quantify system noise floor separating genuine signal from instrumental artifact"
+    }
+  ],
+  "raw_log_mandatory_fields": [
+    "timestamp_utc_iso8601_format_for_every_reading",
+    "operator_identifier_pseudonymized_or_real_as_desired_by_contributor_privacy_preference",
+    "ambient_temperature_celsius_with_uncertainty_annotation",
+    "coupon_mass_dry_g_before_test",
+    "coupon_thickness_mm_measured_at_least_three_points_face_average_reported_plus_variance",
+    "water_volume_mL_or_mass_g_used_fixed_quantity_explicitly_declared_per_trial",
+    "elapsed_time_seconds_from_first_drop_to_completion_stopwatch_triggered_manually_documented_reaction_time_assumption_discussed_in_notes_section",
+    "visual_observation_qualitative_notes_bubble_pop_collapse_edge_leakage_anything_anomalous_recorded_immediately_not_reconstructed_afterwards"
+  ],
+  "falsification_thresholds_quantified": {
+    "success_criteria": "Three consecutive trials yield CV <= 15% demonstrating operational stability sufficient reliability distinguishing stochastic variation from genuine drift",
+    "failure_conditions": [
+      "ZERO_FLOW_OBSERVED_OVER_EXTENDED_WINDOW_STRONGLY_SUGGESTS_SEALED_CLOSED_CELL_STRUCTURE_CONTRADICTING_OPEN_CELL_HYPOTHESIS_DIRECTLY_INVALIDATES_CORE_CLAIM",
+      "EDGE_CHANNELING_DETECTED_VISUALLY_PHOTOGRAPHIC_DOCUMENTATION_INDICATING_FALSE_POSITIVE_APPARENT_PERMEABILITY_ATTRIBUTABLE_TO_GEOMETRY_ARTIFACT_NOT_BULK_MATERIAL_PROPERTY_DISCOUNT_RESULT_AS_INCONCLUSIVE_UNTIL_EDGE_SEAL_IMPROVED_RETEST_ATTEMPTED_SUCCESSFULLY_CONFIRMING_TRUE_BULK_TRANSMISSION_CHARACTERISTICS_ISOLATED_FROM_BOUNDARY_EFFECTS",
+      "IRREPRODUCIBLE_RESULTS_CV_EXCEEDS_ACCEPTABLE_THRESHOLD_SUGGESTS_OPERATOR_TECHNIQUE_INSTABILITY_SAMPLE_PREPARATION_INCONSISTENCY_EITHER_EQUIPMENT_CALIBRATION_DRIFT_OR_ENVIRONMENTAL_CONDITION_FLUCTUATIONS_NEED_IDENTIFY_ROOT_CAUSE_CORRECT_SYSTEMATIC_ISSUE_BEFORE_PROCEEDING_CONFIDENCE_ASSIGNMENT_POSSIBLE_ONLY_AFTER_STABILIZATION_ACHIEVED"
+    ]
+  },
+  "privacy_boundary_statement": "Raw logs may contain personally identifiable information. Contributors retain full ownership rights choose pseudonymize keep anonymous use throwaway node names decline photograph sharing beyond bare minimum necessary reproducibility demonstration. Maintainers commit never publish identifying details without explicit written opt-in per individual submission."
+}
