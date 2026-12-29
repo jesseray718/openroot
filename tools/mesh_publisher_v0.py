@@ -30,11 +30,11 @@ def prepare_publication_bundle():
     blob = canonical({k:v for k,v in pkg.items() if k != "attestation_signature"}); ph = sha_text(blob); pkg["package_sha256"] = ph
     sd = LOCAL_STATE + "staging/"; os.makedirs(sd, exist_ok=True)
     ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S"); sp = sd + "publication_" + ts + ".jsonl"
-    with open(sp, "w") as f: f.write(canonical(pkg) + "
-")
+    with open(sp, "w") as f:
+        f.write(canonical(pkg) + chr(10))
     print("PUBLICATION BUNDLE PREPARED"); print(f"Records: *** | Hash: {ph[:32]}..."); print(f"Staged at: {sp}")
-    print("
-Next: python3 mesh_publisher_v0.py submit"); return True
+    print("\nNext: python3 mesh_publisher_v0.py submit")
+    return True
 
 def submit_publication():
     sd = LOCAL_STATE + "staging/"
@@ -44,24 +44,13 @@ def submit_publication():
     latest = sfs[-1]; sp = sd + latest
     with open(sp) as f: bundle = json.loads(f.readline().strip())
     print("SUBMITTING PUBLICATION BUNDLE"); print(f"File: *** | Records: {bundle['total_records']} | Head: {bundle['head_hash'][:24]}...")
-    print("
-To contribute:
-  1. Fork openroot on GitHub
-  2. Clone your fork
-  3. Copy to contributions/<name>/submission.jsonl
-  4. Commit push PR against main
-  5. Title: 'contribution: N sealed records'")
+    print("\nTo contribute:\n  1. Fork openroot on GitHub\n  2. Clone your fork\n  3. Copy to contributions/<name>/submission.jsonl\n  4. Commit push PR against main\n  5. Title: 'contribution: N sealed records'")
     df = sd + "PR_DESCRIPTION_TEMPLATE.md"
-    desc = f"## Contribution Summary
-
-**Node:** {bundle['node_id']}
-**Records:** {bundle['total_records']}
-**Head:** {bundle['head_hash']}
-
-All records validated against meta-mesh invariant contracts."
-    with open(df, "w") as fd: fd.write(desc)
-    print(f"
-PR template written: {df}"); return True
+    desc = "## Contribution Summary\n\n**Node:** " + bundle['node_id'] + "\n**Records:** " + str(bundle['total_records']) + "\n**Head:** " + bundle['head_hash'] + "\n\nAll records validated against meta-mesh invariant contracts."
+    with open(df, "w") as fd:
+        fd.write(desc)
+    print("\nPR template written: " + df)
+    return True
 
 def show_status():
     records = load_local_chain(); sd = LOCAL_STATE + "staging/"

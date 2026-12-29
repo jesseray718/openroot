@@ -1,0 +1,8 @@
+{
+  "schema": "openroot_sync_back_receipt_v0",
+  "node_id": "optiplex3060-primary",
+  "record_count": 5,
+  "bundle_file": "contribution_optiplex3060-primary_1798549060.jsonl",
+  "bundle_sha256": "8a349b7fa60d7ea65b4754b75e55147b602b049d7f1f786507ba863713c1ab04",
+  "review_required": true
+}
