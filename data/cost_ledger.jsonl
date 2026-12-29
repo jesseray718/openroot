@@ -6058,3 +6058,87 @@
 20261229_070838|P10|models=2 verdict_types=2 scripts=405
 20261229_070838|P11|holds=5 borderline=1 quarantine_dirs=0
 20261229_070838|P12|head=4c688a28 rollback_tags=49
+20261229_080933|P1|mem_pct=13.5 disk_pct=36 load=0.17 ollama=up
+20261229_080933|P2|warm_models=2 fts_excerpts=0
+20261229_080933|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_080933|P4|errs_blocked=5
+20261229_080933|P5|local_models=2 debate_entries=47
+20261229_080933|P6|dupes=0 total=47 graded=47
+20261229_080933|P7|schema=49ba22964598 patterned_commits=0
+20261229_080933|P8|fts=0 log_feed=47 joined=0
+20261229_080933|P9|tiny_3b=1 small_7b=0 other=1
+20261229_080933|P10|models=2 verdict_types=2 scripts=405
+20261229_080933|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_080933|P12|head=83c8cba3 rollback_tags=49
+20261229_091033|P1|mem_pct=11.2 disk_pct=36 load=0.16 ollama=up
+20261229_091033|P2|warm_models=2 fts_excerpts=0
+20261229_091033|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_091033|P4|errs_blocked=5
+20261229_091033|P5|local_models=2 debate_entries=47
+20261229_091033|P6|dupes=0 total=47 graded=47
+20261229_091033|P7|schema=49ba22964598 patterned_commits=0
+20261229_091033|P8|fts=0 log_feed=47 joined=0
+20261229_091033|P9|tiny_3b=1 small_7b=0 other=1
+20261229_091033|P10|models=2 verdict_types=2 scripts=405
+20261229_091033|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_091033|P12|head=83c8cba3 rollback_tags=49
+20261229_101133|P1|mem_pct=11.3 disk_pct=36 load=0.49 ollama=up
+20261229_101133|P2|warm_models=2 fts_excerpts=0
+20261229_101133|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_101133|P4|errs_blocked=5
+20261229_101133|P5|local_models=2 debate_entries=47
+20261229_101133|P6|dupes=0 total=47 graded=47
+20261229_101133|P7|schema=49ba22964598 patterned_commits=0
+20261229_101133|P8|fts=0 log_feed=47 joined=0
+20261229_101133|P9|tiny_3b=1 small_7b=0 other=1
+20261229_101133|P10|models=2 verdict_types=2 scripts=405
+20261229_101133|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_101133|P12|head=83c8cba3 rollback_tags=49
+20261229_111233|P1|mem_pct=12.2 disk_pct=36 load=0.31 ollama=up
+20261229_111233|P2|warm_models=2 fts_excerpts=0
+20261229_111233|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_111233|P4|errs_blocked=5
+20261229_111233|P5|local_models=2 debate_entries=47
+20261229_111233|P6|dupes=0 total=47 graded=47
+20261229_111233|P7|schema=49ba22964598 patterned_commits=0
+20261229_111233|P8|fts=0 log_feed=47 joined=0
+20261229_111233|P9|tiny_3b=1 small_7b=0 other=1
+20261229_111233|P10|models=2 verdict_types=2 scripts=405
+20261229_111233|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_111233|P12|head=83c8cba3 rollback_tags=49
+20261229_121333|P1|mem_pct=15.5 disk_pct=36 load=0.13 ollama=up
+20261229_121333|P2|warm_models=2 fts_excerpts=0
+20261229_121333|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_121333|P4|errs_blocked=5
+20261229_121333|P5|local_models=2 debate_entries=47
+20261229_121333|P6|dupes=0 total=47 graded=47
+20261229_121333|P7|schema=49ba22964598 patterned_commits=0
+20261229_121333|P8|fts=0 log_feed=47 joined=0
+20261229_121333|P9|tiny_3b=1 small_7b=0 other=1
+20261229_121333|P10|models=2 verdict_types=2 scripts=405
+20261229_121333|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_121333|P12|head=83c8cba3 rollback_tags=49
+20261229_131433|P1|mem_pct=11.2 disk_pct=36 load=0.41 ollama=up
+20261229_131433|P2|warm_models=2 fts_excerpts=0
+20261229_131433|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_131433|P4|errs_blocked=5
+20261229_131433|P5|local_models=2 debate_entries=47
+20261229_131433|P6|dupes=0 total=47 graded=47
+20261229_131433|P7|schema=49ba22964598 patterned_commits=0
+20261229_131433|P8|fts=0 log_feed=47 joined=0
+20261229_131433|P9|tiny_3b=1 small_7b=0 other=1
+20261229_131433|P10|models=2 verdict_types=2 scripts=405
+20261229_131433|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_131433|P12|head=83c8cba3 rollback_tags=49
+20261229_141533|P1|mem_pct=11.2 disk_pct=36 load=0.15 ollama=up
+20261229_141533|P2|warm_models=2 fts_excerpts=0
+20261229_141533|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_141533|P4|errs_blocked=5
+20261229_141533|P5|local_models=2 debate_entries=47
+20261229_141533|P6|dupes=0 total=47 graded=47
+20261229_141533|P7|schema=49ba22964598 patterned_commits=0
+20261229_141533|P8|fts=0 log_feed=47 joined=0
+20261229_141533|P9|tiny_3b=1 small_7b=0 other=1
+20261229_141533|P10|models=2 verdict_types=2 scripts=405
+20261229_141533|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_141533|P12|head=83c8cba3 rollback_tags=49
