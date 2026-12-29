@@ -136,9 +136,9 @@ Run manual test scan frequently during development iterations verifying filter t
 
 - **[Main README](../README.md)** — Project overview + quick start commands
 - **[ARCHITECTURE.md](../ARCHITECTURE.md)** — Component interaction diagrams + design principles
-- **[P1 Outreach Doc](docs/P1_OUTREACH.md)** — External recruitment campaign details
-- **[Receipt Filter Tool](tools/receipt_filter.py)** — Three-layer defense mechanism source code
-- **[Guide Catalog](docs/visual_guides/catalog.json)** — Available build kit registry mapping
+- **[P1 Outreach Doc](../docs/P1_OUTREACH.md)** — External recruitment campaign details
+- **[Receipt Filter Tool](../tools/receipt_filter.py)** — Three-layer defense mechanism source code
+- **[Guide Catalog](../docs/visual_guides/catalog.json)** — Available build kit registry mapping
 
 ---
 

@@ -172,10 +172,10 @@ No approval workflow bottlenecks slowing organic growth cycles—the architectur
 ## Related Resources
 
 - **[Main README](../README.md)** — Project overview + quick start commands
-- **[Guide Catalog](docs/visual_guides/catalog.json)** — Available build kit registry
-- **[P1 Guide Spec](docs/visual_guides/aerocement_opencell_p1_guide.json)** — Full protocol specification with equipment logging template
-- **[Receipt Template](receipts/p1_receipt_template.json)** — Blank template structure reference
-- **[Provisional Draft](receipts/nighthawk_studio_p1_receipt_PROVISIONAL_DRAFT.json)** — Example pre-filled artifact awaiting real measurements
+- **[Guide Catalog](../docs/visual_guides/catalog.json)** — Available build kit registry
+- **[P1 Guide Spec](../docs/visual_guides/aerocement_opencell_p1_guide.json)** — Full protocol specification with equipment logging template
+- **[Receipt Template](../receipts/p1_receipt_template.json)** — Blank template structure reference
+- **[Provisional Draft](../receipts/nighthawk_studio_p1_receipt_PROVISIONAL_DRAFT.json)** — Example pre-filled artifact awaiting real measurements
 - **[Issue #278](https://github.com/jesseray718/openroot/issues/278)** — Public discussion thread for recruitment outreach
 
 ---
