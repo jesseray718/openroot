@@ -37,6 +37,47 @@ Expected output: all checks pass, hashes verify, FTS5 queries return results. If
 
 ---
 
+## Independent Verification via GitHub Release
+
+This repository publishes verifiable release artifacts through GitHub Releases with SHA256 checksum manifests. Third parties can independently confirm artifact integrity without trusting any specific host or relying on continuous availability of the maintainer's infrastructure.
+
+### How to Verify a Release Independently
+
+```bash
+# 1. Download release assets from GitHub Releases page
+#    (https://github.com/jesseray718/openroot/releases/tag/v0.1.0-bundle-distribution)
+
+# 2. Verify checksums match published manifest
+sha256sum -c BUNDLE_SHA256SUMS.txt
+
+# Expected output: All files report OK
+
+# 3. Cross-reference head hash against local ledger
+grep "cb4b84540f881e15" ~/your-local-ledger/*.jsonl
+
+# 4. Walk chain backward verifying parent-child linkage
+python3 scripts/check_tracked_chains.py --verbose
+```
+
+### What This Proves
+
+| Claim | Verification Method | Status |
+|-------|---------------------|--------|
+| Artifact integrity | SHA256 checksum match | ✓ Measurable today |
+| Chain causality | prev_hash traversal | ✓ Scriptable check |
+| Temporal anchoring | OTS .ots proof upgrade | ⏳ Pending Bitcoin confirmation |
+| Cross-device replay | ~7 KB transfer test on A15 | ✓ Confirmed (maintainer hardware only) |
+
+### Limitations (Honest Boundaries)
+
+- **GitHub is technically central**: Mitigated by forkability/mirroring but not true P2P yet
+- **OTS pending**: Timestamp proofs submitted but awaiting Bitcoin block maturity
+- **No independent replication yet**: Only maintainer devices have verified cross-device replay
+- **IPFS integration designed but not activated**: Future enhancement for true decentralized distribution
+
+The architecture supports unlimited-node reverifiability. Current implementation uses GitHub Releases as interim content-addressed distribution while evaluating additional redundancy paths.
+
+
 ## The Evidence Boundary (Read This First)
 
 | Layer | Status | Basis |
