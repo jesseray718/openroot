@@ -1,0 +1,10 @@
+[Unit]
+Description=OpenRoot Receipt Scanner Timer - Run every 24 hours
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=3600
+
+[Install]
+WantedBy=timers.target

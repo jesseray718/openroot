@@ -1,0 +1,14 @@
+[Unit]
+Description=OpenRoot Receipt Scanner - Periodic automated integrity check
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/jesse/openroot/tools/receipt_scanner_cronjob.py --scan
+WorkingDirectory=/home/jesse/openroot
+User=jesse
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
