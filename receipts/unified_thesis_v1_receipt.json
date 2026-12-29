@@ -1,0 +1,18 @@
+{
+  "bundle_name": "openroot_unified_thesis_v1",
+  "documents_created": [
+    "/tmp/openroot_unified_thesis_v1.md",
+    "/tmp/openroot_executive_summary_v1.md"
+  ],
+  "repository_status": {
+    "git_size_gb": 2.1,
+    "latest_commit": "b7009ffd",
+    "sync_status": "FULLY_SYNCHRONIZED",
+    "total_commits": 336
+  },
+  "schema": "unified_thesis_receipt_v1",
+  "subsystems_integrated": 7,
+  "timestamp_utc": "2026-12-29T03:57:38.978599+00:00",
+  "verification_status": "COMPLETE",
+  "wealth_categories_complete": 10
+}
