@@ -1,0 +1,94 @@
+{
+  "agricultural_capabilities": {
+    "baling_capacity_tons_per_day": [
+      10,
+      20
+    ],
+    "grain_drying_attachment": true,
+    "irrigation_pump_integration": true,
+    "plowing_capacity_hectares_per_day": [
+      4,
+      8
+    ]
+  },
+  "cost_estimate_usd": [
+    3000,
+    8000
+  ],
+  "dimensions_mm": {
+    "height": 2800,
+    "length": 6300,
+    "wheelbase": 3800,
+    "width": 2400
+  },
+  "fabrication_weeks": [
+    6,
+    10
+  ],
+  "funnel_geometry": {
+    "cone_angle_deg": 20,
+    "contraction_ratio": "4:1",
+    "inlet_diameter_mm": 1200,
+    "note": "Scaled up from Aero-Cement Runner; maintains Reynolds similarity",
+    "throat_diameter_mm": 300
+  },
+  "knowledge_base_integration": {
+    "kingdom_0_thermal_systems": "Full-scale cascade staging with agricultural load profiles",
+    "kingdom_2_biomass_fuel": "Black locust coppice management for continuous fuel supply",
+    "kingdom_5_solar_thermal": "Supplemental solar panels for daytime operation",
+    "kingdom_7_building_envelope": "Heavy-duty insulation for outdoor weather exposure"
+  },
+  "materials": {
+    "body_panels": "4mm SS304 stainless steel",
+    "cooling_core": "Open-cell concrete poured in-site (custom formwork)",
+    "frame": "8mm A36 structural steel plate (heavy duty)",
+    "insulation": "38mm ceramic fiber blanket (increased for larger volume)"
+  },
+  "name": "Hearth Tractor \u2014 Thermal Agricultural Power Unit",
+  "propulsion": {
+    "estimated_drawbar_pull_kn": [
+      15,
+      25
+    ],
+    "flywheel": {
+      "energy_j": [
+        36000,
+        48000
+      ],
+      "mass_kg": 200,
+      "radius_mm": 600
+    },
+    "primary": "Direct drive to rear wheels via flywheel transmission",
+    "pto_power_kw": [
+      20,
+      30
+    ],
+    "top_speed_kmh": [
+      25,
+      35
+    ],
+    "transmission": "Mechanical gearbox with thermal expansion compensation"
+  },
+  "schema": "thermal_vehicle_spec_v0.1",
+  "thermal_system": {
+    "cold_side_cooling": "3m3 open-cell concrete wall (92% porosity, water-saturated)",
+    "heat_source": "Scaled-up black locust RMH (J-tunnel configuration)",
+    "operating_temp_c": [
+      600,
+      650
+    ],
+    "output_power_kw": [
+      30,
+      40
+    ],
+    "stirling_type": "Industrial alpha-type (2000cm3 displacement)"
+  },
+  "validation_plan": [
+    "1. Construct scaled funnel + Stirling test section",
+    "2. Validate heat transfer with controlled RMH firing",
+    "3. Dyno testing for torque/power curves",
+    "4. Field evaluation with actual agricultural implements",
+    "5. Long-duration endurance testing (8+ hour days)"
+  ],
+  "vehicle_class": "agricultural_tractor"
+}

@@ -1,0 +1,67 @@
+
+================================================================================
+PASSIVE THERMAL VEHICLE "AERO-CEMENT RUNNER" - TECHNICAL ILLUSTRATION v0.1
+================================================================================
+
+CROSS-SECTION VIEW (Left to Right):
+
+    [FRONT INTAKE]                    [CENTRAL ENGINE BAY]                 [REAR COOLING CORE]
+         |                                    |                                   |
+         v                                    v                                   v
+    +----------------+                +----------------+                +----------------+
+    |                |                |                |                |                |
+    |   FUNNEL       |--------------->|   STIRLING     |--------------->|   OPEN-CELL   |
+    |   INLET        |   AIRFLOW      |   ENGINE       |   HEAT EXCHANGE|   CONCRETE    |
+    |   (800mm dia)  |                |                |                |   CORE        |
+    |                |                | [HOT SIDE:600C]|                | (92% porosity)|
+    |   Converging   |                |                |                |                |
+    |   20 deg cone  |                | [COLD SIDE:40C]|                | Water-saturated|
+    |                |                |                |                | latent heat    |
+    +----------------+                +----------------+                +----------------+
+                                              |
+                                              v
+                                     +----------------+
+                                     |   FLYWHEEL     |
+                                     |   (25kg @ 300mm|
+                                     |    radius)     |
+                                     +----------------+
+
+TEMPERATURE GRADIENT MAP:
+  Inlet air: ~25C (ambient)
+  After compression: ~80C
+  Stirling hot side: 600C (from RMH/aerocement panel)
+  Stirling cold side: 40C (evaporative cooling)
+  Exhaust: ~80C (after heat extraction)
+
+AIRFLOW PATH:
+  1. Ram air enters 800mm funnel at vehicle speed
+  2. Converges through 20 deg cone to 200mm throat
+  3. Tangential entry creates vortex in chamber
+  4. Vortex enhances heat transfer to Stirling hot side
+  5. Cooled air passes through open-cell concrete core
+  6. Latent heat absorption (water phase change) cools exhaust
+  7. Rear diffuser recovers pressure, generates additional thrust
+
+MATERIAL LAYERS (from outside in):
+  - Outer shell: 3mm SS304 stainless steel
+  - Insulation: 25mm ceramic fiber blanket (R-10)
+  - Structural frame: Internal ribbing at 200mm spacing
+  - Flow surfaces: Smooth polished finish (<0.8 um Ra)
+
+KEY DIMENSIONS:
+  Total length: 4200mm
+  Width: 1800mm
+  Height: 1500mm
+  Funnel inlet: 800mm diameter
+  Throat: 200mm diameter
+  Flywheel: 600mm diameter x 50mm thick
+  Concrete core: 1200mm x 800mm x 600mm
+
+PERFORMANCE ESTIMATES:
+  Drag coefficient: 0.32
+  Propulsive force: 800N @ 30 m/s
+  Stirling power: ~2.8 kW continuous
+  Cooling capacity: ~3.2 kW continuous
+  Flywheel energy storage: ~4.5 kJ @ 60rpm
+
+================================================================================

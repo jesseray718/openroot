@@ -1,0 +1,123 @@
+{
+  "components": [
+    {
+      "estimated_cost_usd": [
+        800,
+        2500
+      ],
+      "lead_time_weeks": [
+        4,
+        12
+      ],
+      "name": "Stirling Engine (Beta-type)",
+      "notes": "Low-cost options may require modification for continuous duty cycle",
+      "potential_suppliers": [
+        "Bright Wings International (UK) - hobbyist/engineering grade",
+        "Texas Instruments legacy surplus",
+        "Custom fabrication from machinist shops"
+      ],
+      "specifications": "500cm3 displacement, 600C hot side capable"
+    },
+    {
+      "estimated_cost_usd": [
+        300,
+        800
+      ],
+      "lead_time_weeks": [
+        2,
+        6
+      ],
+      "name": "Flywheel + Bearing Assembly",
+      "notes": "Dynamic balancing required to ISO 1940-1 G2.5 grade",
+      "potential_suppliers": [
+        "Misumi Corporation (Japan/US)",
+        "McMaster-Carr (industrial catalog)",
+        "Custom machining from 4340 alloy steel"
+      ],
+      "specifications": "25kg steel disc, 300mm radius, sealed bearings rated 260C"
+    },
+    {
+      "estimated_cost_usd": [
+        100,
+        400
+      ],
+      "lead_time_weeks": [
+        1,
+        3
+      ],
+      "name": "Open-Cell Concrete Aggregate",
+      "notes": "May require laboratory testing for structural integrity under thermal cycling",
+      "potential_suppliers": [
+        "Portland cement manufacturer (custom mix)",
+        "Ceramic properties supplier (expanded clay aggregate)",
+        "DIY: Burnout method using organic placeholder then sintering"
+      ],
+      "specifications": "92% porosity, 10mm cell size, water retention capacity"
+    },
+    {
+      "estimated_cost_usd": [
+        150,
+        300
+      ],
+      "lead_time_weeks": [
+        1,
+        2
+      ],
+      "name": "SS304 Stainless Steel Sheet",
+      "notes": "Verify certifications for pressure vessel application if needed",
+      "potential_suppliers": [
+        "Online metals",
+        "Local metal supply house"
+      ],
+      "specifications": "3mm thickness, 4x8 ft sheets, food-grade finish"
+    },
+    {
+      "estimated_cost_usd": [
+        50,
+        150
+      ],
+      "lead_time_weeks": [
+        1,
+        2
+      ],
+      "name": "Ceramic Fiber Insulation Blanket",
+      "notes": "Kaowool brand preferred for high-temperature stability",
+      "potential_suppliers": [
+        "Thermal Ceramics (Commercial Insulations)",
+        "Morgantown Personal Wirecloth",
+        "Online insulation suppliers"
+      ],
+      "specifications": "25mm thickness, R-10 equivalent, 1260C rating"
+    },
+    {
+      "estimated_cost_usd": [
+        200,
+        600
+      ],
+      "lead_time_weeks": [
+        2,
+        4
+      ],
+      "name": "Rocket Mass Heater Components (Black Locust Option)",
+      "notes": "Black locust availability depends on regional forestry/coppice management",
+      "potential_suppliers": [
+        "DIY from refractory materials + steel fabrication",
+        "Rocket Mass Heater Workshop plans (Mass Foundation)",
+        "Custom fabrication from local welder"
+      ],
+      "specifications": "J-tunnel design, firebrick lining, stainless combustion chamber"
+    }
+  ],
+  "generated_utc": "2026-12-29T02:37:09.476145+00:00",
+  "project": "Aero-Cement Runner Prototype",
+  "recommended_first_purchase": [
+    "SS304 sheet material (lowest risk, validates funnel geometry)",
+    "Ceramic fiber insulation (cheap, tests thermal retention)",
+    "Used Stirling engine from surplus market (learning platform)"
+  ],
+  "schema": "component_sourcing_guide_v0.1",
+  "total_estimated_prototype_cost_usd": [
+    1600,
+    5100
+  ]
+}

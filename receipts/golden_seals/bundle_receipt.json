@@ -1,0 +1,18 @@
+{
+  "bootstrap_qr_bytes": 288,
+  "bootstrap_qr_bytes_updated": 330,
+  "bootstrap_qr_json": "/home/jesse/hermes_out/bundle_v1/bootstrap_qr.json",
+  "bundle_timestamp_utc": "2026-12-29T01:38:28.782356+00:00",
+  "chain_file": "/home/jesse/hermes_out/bundle_v1/pathway_chain.jsonl",
+  "chain_records": 27,
+  "head_record_sha256": "cb4b84540f881e154244038da3568d94f32f91e49787aae648a43b1475932634",
+  "ipfs_status": "pending_pin_no_cli_available",
+  "ots_proof_files": [
+    "ots/batch_head.pending.ots"
+  ],
+  "ots_status": "submitted_pending_bitcoin_confirmation",
+  "pods_manifest_entries": 24,
+  "update_timestamp_utc": "2026-12-29T02:12:50.949923+00:00",
+  "verification_passed": true,
+  "wire_frame": "OR1|session|26|cb4b84540f881e15|1|P"
+}

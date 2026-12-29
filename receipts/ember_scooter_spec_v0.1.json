@@ -1,0 +1,77 @@
+{
+  "cost_estimate_usd": [
+    400,
+    900
+  ],
+  "dimensions_mm": {
+    "height": 600,
+    "length": 840,
+    "wheelbase": 650,
+    "width": 450
+  },
+  "fabrication_weeks": [
+    2,
+    4
+  ],
+  "funnel_geometry": {
+    "cone_angle_deg": 20,
+    "contraction_ratio": "4:1",
+    "inlet_diameter_mm": 200,
+    "note": "Scaled proportionally from Aero-Cement Runner; Reynolds number maintained",
+    "throat_diameter_mm": 50
+  },
+  "knowledge_base_integration": {
+    "kingdom_0_thermal_systems": "Cascade staging logic scaled to micro format",
+    "kingdom_2_biomass_fuel": "Black locust portable combustion characteristics",
+    "kingdom_7_building_envelope": "Insulation standards adapted for small volumes"
+  },
+  "materials": {
+    "body_panels": "2mm SS304 stainless steel",
+    "cooling_core": "Open-cell concrete cast in silicone mold",
+    "frame": "4130 chromoly steel tubing (bicycle standard)",
+    "insulation": "12mm ceramic fiber blanket (reduced from 25mm due to scale)"
+  },
+  "name": "Ember Scooter \u2014 Thermally Assisted Personal Transport",
+  "propulsion": {
+    "estimated_assist_watts": [
+      800,
+      1200
+    ],
+    "flywheel": {
+      "energy_j": [
+        450,
+        600
+      ],
+      "mass_kg": 5,
+      "radius_mm": 120
+    },
+    "primary": "Human pedal assist (standard bicycle drivetrain)",
+    "secondary": "Thermal boost via flywheel coupling",
+    "top_speed_kmh_assisted": [
+      35,
+      45
+    ]
+  },
+  "schema": "thermal_vehicle_spec_v0.1",
+  "thermal_system": {
+    "cold_side_cooling": "200mm cube open-cell concrete core (92% porosity)",
+    "heat_source": "Portable black locust RMH or mini aerocement panel",
+    "operating_temp_c": [
+      550,
+      600
+    ],
+    "output_power_kw": [
+      2,
+      3
+    ],
+    "stirling_type": "Micro-beta (50cm3 displacement)"
+  },
+  "validation_plan": [
+    "1. Build funnel + Stirling test rig on bench top",
+    "2. Validate airflow with smoke visualization at 1:1 scale",
+    "3. Thermal cycling test with portable RMH",
+    "4. Ride prototype with instrumentation suite",
+    "5. Iterate based on empirical efficiency data"
+  ],
+  "vehicle_class": "micro_scooter"
+}
