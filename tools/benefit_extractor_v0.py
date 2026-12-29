@@ -91,7 +91,7 @@ def extract_build_kit(guide_id):
     # Time and difficulty metadata
     est_min = str(spec.get("time_estimate_minutes", "?"))
     diff = spec.get("difficulty_level", "?")
-    print("\nESTIMATED TIME: *** + " minutes")
+    print("\nESTIMATED TIME: " + str(est_min) + " minutes")
     print("DIFFICULTY LEVEL: ***}")
     
     # Audio/video availability indicator

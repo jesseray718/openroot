@@ -57,7 +57,7 @@ def prepare_publication_bundle():
         stored_hash = rec_copy.pop("record_sha256", None)
         recomputed = sha_text(canonical(rec_copy))
         if stored_hash != recomputed:
-            validation_errors.append(f"Record #{i}: hash mismatch")
+            validation_errors.append("Record #{i}: hash mismatch")
         
         # Run invariant validator if available
         try:
@@ -65,14 +65,14 @@ def prepare_publication_bundle():
             from invariant_validator import validate_record
             is_valid, violations = validate_record(rec)
             if not is_valid:
-                validation_errors.append(f"Record #{i}: schema violation - {violations[0][:60]}")
+                validation_errors.append("Record #{i}: schema violation - {violations[0][:60]}")
         except ImportError:
             pass  # Validator unavailable; skip check gracefully
     
     if validation_errors:
-        print(f"VALIDATION ERRORS ({len(validation_errors)}):")
+        print("VALIDATION ERRORS ({len(validation_errors)}):")
         for err in validation_errors[:5]:
-            print(f"  * {err}")
+            print("  * {err}")
         print("\nFix errors before preparing publication bundle.")
         return False
     
@@ -83,7 +83,7 @@ def prepare_publication_bundle():
         "node_id": os.uname().nodename,
         "total_records": len(records),
         "head_hash": get_head_hash(),
-        "genesis_anchor": records[0].get("genesis_ref", "UNKNOWN"),
+        "genesis_anchor": records[0].get("genesis_re", "UNKNOWN"),
         "records": records,
         "attestation_signature": ""  # Will be signed by contributor keypair if configured
     }
@@ -96,16 +96,16 @@ def prepare_publication_bundle():
     # Write to staging area
     staging_dir = LOCAL_STATE + "staging/"
     os.makedirs(staging_dir, exist_ok=True)
-    staging_path = staging_dir + f"publication_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}.jsonl"
+    staging_path = staging_dir + "publication_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}.jsonl"
     
     with open(staging_path, "w") as f:
         f.write(canonical(publication_package) + "\n")
     
-    print(f"PUBLICATION BUNDLE PREPARED")
-    print(f"Records packaged: ***")
-    print(f"Package hash: ***")
-    print(f"Staged at: ***")
-    print(f"\nNext step: run 'python3 mesh_publisher_v0.py submit' to contribute findings")
+    print("PUBLICATION BUNDLE PREPARED")
+    print("Records packaged: ***")
+    print("Package hash: ***")
+    print("Staged at: ***")
+    print("\nNext step: run 'python3 mesh_publisher_v0.py submit' to contribute findings")
     return True
 
 
@@ -127,22 +127,22 @@ def submit_publication():
     with open(staged_path) as f:
         bundle = json.loads(f.readline().strip())
     
-    print(f"SUBMITTING PUBLICATION BUNDLE")
-    print(f"Source file: ***")
-    print(f"Records: *** | Head: {bundle['head_hash'][:24]}...")
+    print("SUBMITTING PUBLICATION BUNDLE")
+    print("Source file: ***")
+    print("Records: *** | Head: {bundle['head_hash'][:24]}...")
     
     # Option 1: Generate git-format-patch style contribution instructions
-    print(f"\nTo contribute these findings:")
-    print(f"  1. Fork https://github.com/jesseray718/openroot on GitHub")
-    print(f"  2. Clone your fork locally")
-    print(f"  3. Copy this file to contributions/{Path(latest_staged).stem}/submission.jsonl")
-    print(f"  4. Commit and push to your fork")
-    print(f"  5. Open Pull Request against upstream main branch")
-    print(f"  6. Title suggestion: 'contribution: {bundle['total_records']} sealed records from {bundle['node_id']}'")
-    print(f"  7. Description template provided below...")
+    print("\nTo contribute these findings:")
+    print("  1. Fork https://github.com/jesseray718/openroot on GitHub")
+    print("  2. Clone your fork locally")
+    print("  3. Copy this file to contributions/{Path(latest_staged).stem}/submission.jsonl")
+    print("  4. Commit and push to your fork")
+    print("  5. Open Pull Request against upstream main branch")
+    print("  6. Title suggestion: 'contribution: {bundle['total_records']} sealed records from {bundle['node_id']}'")
+    print("  7. Description template provided below...")
     
     # Create auto-generated PR description template
-    pr_description = f"""## Contribution Summary
+    pr_description = """## Contribution Summary
 
 **Contributor Node:** `{bundle['node_id']}`  
 **Prepared:** {bundle['prepared_utc']}  
@@ -178,8 +178,8 @@ Submitted findings represent independent inquiry session(s) conducted on soverei
     with open(desc_file, "w") as fd:
         fd.write(pr_description)
     
-    print(f"\nPR description template written: ***}")
-    print(f"Copy contents manually when creating pull request on GitHub interface")
+    print("\nPR description template written: ***}")
+    print("Copy contents manually when creating pull request on GitHub interface")
     
     return True
 
@@ -191,23 +191,23 @@ def show_status():
     staged_count = len([f for f in os.listdir(staging_dir)]) if os.path.exists(staging_dir) else 0
     
     print("=== PUBLICATION STATUS ===")
-    print(f"Local chain records: ***")
-    print(f"Current head: " + (get_head_hash()[:24] + "..." if records else "N/A"))
-    print(f"Staged bundles: ***")
+    print("Local chain records: ***")
+    print("Current head: " + (get_head_hash()[:24] + "..." if records else "N/A"))
+    print("Staged bundles: ***")
     
     if records:
-        print(f"\nOldest record timestamp: ***")
-        print(f"Newest record timestamp: ***")
+        print("\nOldest record timestamp: ***")
+        print("Newest record timestamp: ***")
         
         age_hours = (datetime.now(timezone.utc) - datetime.fromisoformat(records[-1]["timestamp_utc"].replace("Z", "+00:00"))).total_seconds() / 3600
-        print(f"Age of latest record: {age_hours:.1f} hours")
+        print("Age of latest record: {age_hours:.1f} hours")
         
         if staged_count == 0:
-            print(f"\nReady to prepare? Yes — run 'python3 mesh_publisher_v0.py prepare'")
+            print("\nReady to prepare? Yes — run 'python3 mesh_publisher_v0.py prepare'")
         else:
-            print(f"\nAlready staged. Run 'submit' to generate contribution instructions.")
+            print("\nAlready staged. Run 'submit' to generate contribution instructions.")
     else:
-        print(f"\nChain empty. Use 'ask' command first before preparing publication.")
+        print("\nChain empty. Use 'ask' command first before preparing publication.")
 
 
 def withdraw_submission():
@@ -224,8 +224,8 @@ def withdraw_submission():
     
     latest = staged_files[-1]
     os.remove(staging_dir + latest)
-    print(f"Withdrawn: ***")
-    print(f"Local chain unchanged. Can re-prepare anytime desired.")
+    print("Withdrawn: ***")
+    print("Local chain unchanged. Can re-prepare anytime desired.")
 
 
 if __name__ == "__main__":
@@ -246,6 +246,6 @@ if __name__ == "__main__":
         success = cmd_map[args[0]]()
         sys.exit(0 if success else 1)
     else:
-        print(f"Unknown command: ***")
+        print("Unknown command: ***")
         print("Available commands: prepare / submit / status / withdraw")
         sys.exit(1)
