@@ -90,3 +90,7 @@ workspace/
 
 # payload: root manifest (rebuilt by tooling)
 /manifest.json
+/data/kernel/
+/data/superlinear/
+/data/tidbit/
+/$HOME/
