@@ -1,0 +1,324 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "P1 Physical Validation Receipt Schema v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "guide_id",
+    "operator_identity",
+    "experimental_session",
+    "measurements",
+    "verdict"
+  ],
+  "properties": {
+    "schema": {
+      "const": "p1_receipt_schema_v1"
+    },
+    "guide_id": {
+      "enum": [
+        "aerocement-opencell-p1",
+        "aerocement-sand-extended-p1"
+      ]
+    },
+    "operator_identity": {
+      "type": "object",
+      "required": [
+        "node_id"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Operator-assigned unique identifier for this sovereign instance"
+        },
+        "pseudonymized_name": {
+          "type": "string",
+          "description": "Optional display name if contributor opts out of real-name disclosure"
+        },
+        "location_descriptor": {
+          "type": "string",
+          "description": "Geographic context at county/country level only; NEVER publish street address without explicit opt-in"
+        }
+      }
+    },
+    "experimental_session": {
+      "type": "object",
+      "required": [
+        "session_start_utc",
+        "ambient_conditions_recorded"
+      ],
+      "properties": {
+        "session_start_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "session_end_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "ambient_conditions_recorded": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp_utc",
+              "temperature_celsius"
+            ],
+            "properties": {
+              "timestamp_utc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "temperature_celsius": {
+                "type": "number"
+              },
+              "relative_humidity_percent": {
+                "type": "number",
+                "nullable": true
+              },
+              "atmospheric_pressure_kPa": {
+                "type": "number",
+                "nullable": true
+              },
+              "wind_condition_note": {
+                "type": "string",
+                "description": "Qualitative note about air movement affecting evaporation rates during open-air testing"
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "instrument_calibration_verified": {
+          "type": "boolean",
+          "description": "Did operator verify calibration against known standards before data collection?"
+        },
+        "calibration_details": {
+          "type": "string",
+          "description": "Free-text notes documenting calibration method/reference standards used"
+        }
+      }
+    },
+    "measurements": {
+      "type": "object",
+      "required": [
+        "permeability_test"
+      ],
+      "properties": {
+        "permeability_test": {
+          "type": "object",
+          "required": [
+            "method",
+            "coupon_thickness_mm",
+            "flow_volume_or_pressure",
+            "time_for_flow_s",
+            "interpretation"
+          ],
+          "properties": {
+            "method": {
+              "enum": [
+                "gravity_percolation",
+                "airflow_rate"
+              ]
+            },
+            "coupon_thickness_mm": {
+              "type": "number",
+              "minimum": 0
+            },
+            "flow_volume_ml": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Required when method=gravity_percolation"
+            },
+            "pressure_psi": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Required when method=airflow_rate"
+            },
+            "time_for_flow_s": {
+              "type": "number",
+              "minimum": 0
+            },
+            "interpretation": {
+              "enum": [
+                "interconnected_yes",
+                "sealed_no_flow",
+                "edge_channeling_artifact",
+                "inconclusive_retest_needed"
+              ]
+            },
+            "raw_csv_attachment_path": {
+              "type": "string",
+              "description": "Relative path to CSV raw log file within contributions directory structure"
+            },
+            "photograph_evidence_paths": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Optional photo evidence showing setup orientation/lighting/anomalies"
+            }
+          }
+        },
+        "cure_density_measurements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "age_hours",
+              "bulk_density_kg_m3"
+            ],
+            "properties": {
+              "age_hours": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "bulk_density_kg_m3": {
+                "type": "number",
+                "minimum": 0
+              },
+              "measurement_uncertainty_band_kg_m3": {
+                "type": "number",
+                "description": "Estimated \u00b1 range based on scale precision/sample variability"
+              }
+            }
+          },
+          "description": "Density measurements at specified cure ages (24h/72h/7d typical)"
+        },
+        "gel_phase_preparation": {
+          "type": "object",
+          "required": [
+            "xanthan_gm",
+            "alcohol_ml",
+            "detergent_ml",
+            "water_ml"
+          ],
+          "properties": {
+            "xanthan_gm": {
+              "type": "number",
+              "minimum": 0
+            },
+            "alcohol_ml": {
+              "type": "number",
+              "minimum": 0
+            },
+            "detergent_ml": {
+              "type": "number",
+              "minimum": 0
+            },
+            "water_ml": {
+              "type": "number",
+              "minimum": 0
+            },
+            "hydration_time_min": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "whip_parameters": {
+          "type": "object",
+          "required": [
+            "mixer_rpm",
+            "paddle_geometry",
+            "whip_duration_until_critical_aeration_s",
+            "wet_volume_expansion_factor"
+          ],
+          "properties": {
+            "mixer_rpm": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "paddle_geometry": {
+              "type": "string",
+              "description": "Text description or diagram reference for paddle type"
+            },
+            "whip_duration_until_critical_aeration_s": {
+              "type": "number",
+              "minimum": 0
+            },
+            "wet_volume_expansion_factor": {
+              "type": "number",
+              "minimum": 1.0,
+              "description": "Ratio expanded wet volume / un-aerated dry ingredient baseline volume"
+            }
+          }
+        }
+      }
+    },
+    "confidence_and_evidence": {
+      "type": "object",
+      "properties": {
+        "reproducibility_cv_percent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Coefficient of variation across repeated trials (%)"
+        },
+        "n_trials_completed": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "controls_executed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "sealed_no_flow_reference",
+              "known_porosity_control_material",
+              "blank_apparatus_baseline"
+            ]
+          }
+        },
+        "anomalous_observations_noted": {
+          "type": "string",
+          "description": "Narrative field for anything unusual observed but not fitting structured schema constraints"
+        }
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "required": [
+        "status",
+        "rationale"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "inconclusive",
+            "invalid_format_error"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "description": "Machine-generated explanation citing specific fields that triggered verdict determination"
+        },
+        "human_review_required": {
+          "type": "boolean",
+          "description": "Does automated check flag this for manual inspector review despite passing basic structural validation?"
+        }
+      }
+    },
+    "_metadata": {
+      "type": "object",
+      "properties": {
+        "submission_timestamp_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "contributor_privacy_opt_in_confirmed": {
+          "type": "boolean",
+          "description": "Explicit affirmation contributor understands privacy boundary statement and agrees terms"
+        },
+        "attachment_integrity_hashes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "SHA256 hashes of attached raw CSV/photo files ensuring post-submission tamper detection capability"
+        }
+      }
+    }
+  }
+}
