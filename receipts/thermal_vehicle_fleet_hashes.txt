@@ -1,0 +1,3 @@
+5b34d584f088e80d4e44d07f753bab87e2d4f04468c109983beeef0d763704cb  /tmp/ember_scooter_spec_v0.1.json
+890936101d3c6252ba1f7737690693361867baccb07a8376ef6744bec3f1494e  /tmp/hearth_tractor_spec_v0.1.json
+4eb0c702580067949c7f78678079b7d41b1e92ad9ba713e95217eb2b4bd60252  /tmp/thermal_vehicle_fleet_architecture.txt
