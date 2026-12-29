@@ -42,7 +42,7 @@ def build_bundle():
         ("tools/audio_guide_player_v0.py", "audio_guide_player_v0.py"),
     ]
     
-    staging_dir = DIST_DIR / "bundle_staging_" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    staging_dir = DIST_DIR / ("bundle_staging_" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"))
     staging_dir.mkdir(parents=True)
     
     included_files = []
