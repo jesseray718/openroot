@@ -1,0 +1,23 @@
+{
+  "schema": "bundle_seal_receipt_v1",
+  "bundle_name": "lexicon_v1",
+  "timestamp_utc": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+  "source_path": "~/hermes_out/lexicon_v1/",
+  "destination_path": "~/openroot/lexicon/v1/",
+  "files_included": [
+    "kingdoms_36.jsonl",
+    "chord_edges_v1.jsonl", 
+    "drift_log_v1.jsonl",
+    "validate_lexicon_v1.py"
+  ],
+  "sidecar_manifest": "MANIFEST.sha256.clean",
+  "hub_registration_status": "skipped_fts5_pod_specific_tooling",
+  "receipt_sha256": null,
+  "verification_notes": {
+    "validator_exit_code": 0,
+    "hash_match_vs_clean_manifest": true,
+    "append_only_discipline_honored": true,
+    "existing_pods_modified": false,
+    "prior_ledger_entries_rewritten": false
+  }
+}
