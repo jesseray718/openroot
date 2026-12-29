@@ -1,0 +1,3399 @@
+{
+  "artifact_count": 420,
+  "categories": {
+    "blueprints": 4,
+    "boms": 0,
+    "code": 26,
+    "data": 229,
+    "docs": 161,
+    "math": 0
+  },
+  "files": [
+    {
+      "category": "blueprints",
+      "extension": ".stl",
+      "filename": "aero_cement_runner_v0.1.stl",
+      "path": "~/openroot/receipts/aero_cement_runner_v0.1.stl",
+      "sha256": "f0ca56cbb15c8928",
+      "size_bytes": 20469
+    },
+    {
+      "category": "blueprints",
+      "extension": ".scad",
+      "filename": "aero_cement_runner_v0.1.scad",
+      "path": "/tmp/aero_cement_runner_v0.1.scad",
+      "sha256": "7ba0830b54ad7b93",
+      "size_bytes": 5052
+    },
+    {
+      "category": "blueprints",
+      "extension": ".scad",
+      "filename": "thermal_vehicle_v0.1.scad",
+      "path": "/tmp/thermal_vehicle_v0.1.scad",
+      "sha256": "6d039992e55b98d0",
+      "size_bytes": 3214
+    },
+    {
+      "category": "blueprints",
+      "extension": ".stl",
+      "filename": "aero_cement_runner_v0.1.stl",
+      "path": "/tmp/aero_cement_runner_v0.1.stl",
+      "sha256": "f0ca56cbb15c8928",
+      "size_bytes": 20469
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "query_canonical_fts.py",
+      "path": "/tmp/query_canonical_fts.py",
+      "sha256": "f7b687c35ff47376",
+      "size_bytes": 2796
+    },
+    {
+      "category": "code",
+      "extension": ".sh",
+      "filename": "verify_staged_repo.sh",
+      "path": "/tmp/verify_staged_repo.sh",
+      "sha256": "2e83706d15d172e7",
+      "size_bytes": 1457
+    },
+    {
+      "category": "code",
+      "extension": ".sh",
+      "filename": "restore_session.sh",
+      "path": "/tmp/restore_session.sh",
+      "sha256": "2f518f110f6912c0",
+      "size_bytes": 2869
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "compile_golden_concepts_v1.py",
+      "path": "/tmp/compile_golden_concepts_v1.py",
+      "sha256": "194af24d80aabb83",
+      "size_bytes": 7520
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "reconcile_r9_note.py",
+      "path": "/tmp/reconcile_r9_note.py",
+      "sha256": "8fcb2668907f76a4",
+      "size_bytes": 939
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "materialize_thermal_mirror.py",
+      "path": "/tmp/materialize_thermal_mirror.py",
+      "sha256": "a8ff4d337cf88b92",
+      "size_bytes": 2818
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "build_all_fts_hub.py",
+      "path": "/tmp/build_all_fts_hub.py",
+      "sha256": "0b526b539c8e0b9f",
+      "size_bytes": 7601
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "fts_query_safe.py",
+      "path": "/tmp/fts_query_safe.py",
+      "sha256": "569daa80ddd1f2be",
+      "size_bytes": 6368
+    },
+    {
+      "category": "code",
+      "extension": ".sh",
+      "filename": "gh_audit_jesseray718.sh",
+      "path": "/tmp/gh_audit_jesseray718.sh",
+      "sha256": "1411ce07e1eed085",
+      "size_bytes": 1038
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "provenance_upgrade_v1.py",
+      "path": "/tmp/provenance_upgrade_v1.py",
+      "sha256": "dafaf5a8fb7322fc",
+      "size_bytes": 8176
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "fts_direct_query.py",
+      "path": "/tmp/fts_direct_query.py",
+      "sha256": "a0f18fc0b17f5e98",
+      "size_bytes": 5723
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "find_all_pods.py",
+      "path": "/tmp/find_all_pods.py",
+      "sha256": "668441150eae42a0",
+      "size_bytes": 5655
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "rebuild_pod_index.py",
+      "path": "/tmp/rebuild_pod_index.py",
+      "sha256": "badd9845ebe6e90e",
+      "size_bytes": 8376
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "build_fts_registry.py",
+      "path": "/tmp/podize_r9/build_fts_registry.py",
+      "sha256": "1dbad411c7978bc6",
+      "size_bytes": 2774
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "build_universal_staging.py",
+      "path": "/tmp/podize_r9/build_universal_staging.py",
+      "sha256": "62a98fd4ac74c05c",
+      "size_bytes": 5626
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "friction_observer_v1.py",
+      "path": "/tmp/fo_test/friction_observer_v1.py",
+      "sha256": "98efe354ca8ec278",
+      "size_bytes": 17579
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "stage3_audit.py",
+      "path": "/tmp/r5_check/_work/stage3_audit.py",
+      "sha256": "17e0f98a74731044",
+      "size_bytes": 46973
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "build_graph.py",
+      "path": "/tmp/r5_check/_work/build_graph.py",
+      "sha256": "765885683f1e1a69",
+      "size_bytes": 12604
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "r5_packdata_a.py",
+      "path": "/tmp/r5_check/_work/r5_packdata_a.py",
+      "sha256": "cb58c3341134c53f",
+      "size_bytes": 46983
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "build_packs.py",
+      "path": "/tmp/r5_check/_work/build_packs.py",
+      "sha256": "b8a570df2336337f",
+      "size_bytes": 32753
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "apply_edits_20261227.py",
+      "path": "/tmp/r5_check/_work/apply_edits_20261227.py",
+      "sha256": "fd917cdc3c73698e",
+      "size_bytes": 14651
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "build_cross_edges.py",
+      "path": "/tmp/r5_check/_work/build_cross_edges.py",
+      "sha256": "ce2ca99dd5da0db6",
+      "size_bytes": 11291
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "r5_packdata_b.py",
+      "path": "/tmp/r5_check/_work/r5_packdata_b.py",
+      "sha256": "f1b46eeae69e69c5",
+      "size_bytes": 48971
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "probe_ed25519_openssl.py",
+      "path": "/tmp/demo_check/probe_ed25519_openssl.py",
+      "sha256": "10552614c7ee6086",
+      "size_bytes": 4440
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "opn_ed25519.py",
+      "path": "/tmp/demo_check/opn_ed25519.py",
+      "sha256": "9f8c7d2a4a2da2e0",
+      "size_bytes": 6365
+    },
+    {
+      "category": "code",
+      "extension": ".py",
+      "filename": "demo_nodes.py",
+      "path": "/tmp/demo_check/demo_nodes.py",
+      "sha256": "6cf159858f177fde",
+      "size_bytes": 28269
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "openroot-sync-manifest.20261221T004432Z.v1.json",
+      "path": "~/openroot/docs/ots-snapshots/openroot-sync-manifest.20261221T004432Z.v1.json",
+      "sha256": "eedd13f7ea94e1b4",
+      "size_bytes": 1571
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "p1_p5_receipts.jsonl",
+      "path": "~/openroot/docs/bench/p1_p5_receipts.jsonl",
+      "sha256": "9df990f18195a899",
+      "size_bytes": 1146
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "lexicon_v1_seal.json",
+      "path": "~/openroot/receipts/lexicon_v1_seal.json",
+      "sha256": "b5c70efdf6ae2c98",
+      "size_bytes": 721
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "thermal_vehicles_integration_receipt.json",
+      "path": "~/openroot/receipts/thermal_vehicles_integration_receipt.json",
+      "sha256": "f4cde6414be0669e",
+      "size_bytes": 1212
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "hearth_tractor_spec_v0.1.json",
+      "path": "~/openroot/receipts/hearth_tractor_spec_v0.1.json",
+      "sha256": "890936101d3c6252",
+      "size_bytes": 2636
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "system_probe_gap_closure_receipt.json",
+      "path": "~/openroot/receipts/system_probe_gap_closure_receipt.json",
+      "sha256": "917769cd7fe684bd",
+      "size_bytes": 516
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "ember_scooter_spec_v0.1.json",
+      "path": "~/openroot/receipts/ember_scooter_spec_v0.1.json",
+      "sha256": "5b34d584f088e80d",
+      "size_bytes": 2164
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "unified_thesis_v1_receipt.json",
+      "path": "~/openroot/receipts/unified_thesis_v1_receipt.json",
+      "sha256": "02cd54ada0ba6980",
+      "size_bytes": 517
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "pod_dedupe_20261202T031736Z.json",
+      "path": "~/openroot/receipts/pod_dedupe_20261202T031736Z.json",
+      "sha256": "f03b66d8cc8ea38b",
+      "size_bytes": 21256
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "ferro_cement_cardboard_dome_receipt.json",
+      "path": "~/openroot/receipts/ferro_cement_cardboard_dome_receipt.json",
+      "sha256": "cc07aeb135c69b3b",
+      "size_bytes": 879
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "community_wealth_regeneration_receipt.json",
+      "path": "~/openroot/receipts/community_wealth_regeneration_receipt.json",
+      "sha256": "9403488ffb744890",
+      "size_bytes": 579
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "aerocement_labor_transformation_receipt.json",
+      "path": "~/openroot/receipts/aerocement_labor_transformation_receipt.json",
+      "sha256": "ffd7f4667826180f",
+      "size_bytes": 638
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "component_sourcing_guide_v0.1.json",
+      "path": "~/openroot/receipts/component_sourcing_guide_v0.1.json",
+      "sha256": "b8b478c48b433cf5",
+      "size_bytes": 3643
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "pod_dedupe_20261202T030850Z.json",
+      "path": "~/openroot/receipts/pod_dedupe_20261202T030850Z.json",
+      "sha256": "7726333f7c5a4efe",
+      "size_bytes": 21252
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "worldwide_mesh_web_receipt.json",
+      "path": "~/openroot/receipts/worldwide_mesh_web_receipt.json",
+      "sha256": "ea65ecc524b0efbb",
+      "size_bytes": 1291
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "pod_dedupe_20261202T023652Z.json",
+      "path": "~/openroot/receipts/pod_dedupe_20261202T023652Z.json",
+      "sha256": "ce70f5864eb2df96",
+      "size_bytes": 21252
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "raw.json",
+      "path": "~/openroot/receipts/probe100_20261213T153657Z/raw.json",
+      "sha256": "58a8abb56e783e77",
+      "size_bytes": 35311
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "registry_952a6b6cee7d_20261130T041154Z.json",
+      "path": "~/openroot/receipts/stage0/registry_952a6b6cee7d_20261130T041154Z.json",
+      "sha256": "0df507161f01d1d6",
+      "size_bytes": 1174
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "registry_952a6b6cee7d.json",
+      "path": "~/openroot/receipts/stage0/registry_952a6b6cee7d.json",
+      "sha256": "0df507161f01d1d6",
+      "size_bytes": 1174
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "hub_rebuild_receipt_v2.json",
+      "path": "~/openroot/receipts/golden_seals/hub_rebuild_receipt_v2.json",
+      "sha256": "377d22e98ce0bf19",
+      "size_bytes": 826
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "auto_edge_agape_x_thermal_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/auto_edge_agape_x_thermal_v1.jsonl",
+      "sha256": "c18a486a9aa416e6",
+      "size_bytes": 3781
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "auto_edge_agape_x_cascade_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/auto_edge_agape_x_cascade_v1.jsonl",
+      "sha256": "6877e4d4253040fc",
+      "size_bytes": 3812
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_solar_thermal_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_solar_thermal_v1.jsonl",
+      "sha256": "5a5f2238e3b313d4",
+      "size_bytes": 6207
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_thermal_cascade_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_thermal_cascade_v1.jsonl",
+      "sha256": "4aab0f6a24bf3966",
+      "size_bytes": 5365
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "auto_edge_aerocement_x_agape_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/auto_edge_aerocement_x_agape_v1.jsonl",
+      "sha256": "fb1654023a9ebeed",
+      "size_bytes": 3849
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "auto_edge_cascade_x_thermal_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/auto_edge_cascade_x_thermal_v1.jsonl",
+      "sha256": "9ceb1bde55c3deb9",
+      "size_bytes": 3890
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "bundle_receipt.json",
+      "path": "~/openroot/receipts/golden_seals/bundle_receipt.json",
+      "sha256": "1513bc42068df9d6",
+      "size_bytes": 741
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_floor_lift_economy_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_floor_lift_economy_v1.jsonl",
+      "sha256": "88d601e37ed0e1ce",
+      "size_bytes": 4904
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "hub_receipt_v3.json",
+      "path": "~/openroot/receipts/golden_seals/hub_receipt_v3.json",
+      "sha256": "df38b5d46f956fa2",
+      "size_bytes": 809
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_opencell_aerocement_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_opencell_aerocement_v1.jsonl",
+      "sha256": "93acbbf92d7c9057",
+      "size_bytes": 5317
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "compound_edge_agape_x_permaculture_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/compound_edge_agape_x_permaculture_v1.jsonl",
+      "sha256": "937d4f661a5e34fd",
+      "size_bytes": 1566
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_foamed_concrete_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_foamed_concrete_v1.jsonl",
+      "sha256": "3c8f939c1618a946",
+      "size_bytes": 5196
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_ots_anchoring_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_ots_anchoring_v1.jsonl",
+      "sha256": "8abc8199a5d925a1",
+      "size_bytes": 3377
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "auto_edge_aerocement_x_thermal_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/auto_edge_aerocement_x_thermal_v1.jsonl",
+      "sha256": "98aa1d4a5a6ded5d",
+      "size_bytes": 3812
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "compound_edge_aerocement_x_thermal_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/compound_edge_aerocement_x_thermal_v1.jsonl",
+      "sha256": "fde22c2fc7254123",
+      "size_bytes": 12382
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_case_studies_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_case_studies_v1.jsonl",
+      "sha256": "fa4e73c1701a10a3",
+      "size_bytes": 5633
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_acre_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_acre_v1.jsonl",
+      "sha256": "554cf2f08dbfb9dc",
+      "size_bytes": 4871
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_superlinear_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_superlinear_v1.jsonl",
+      "sha256": "593cdc2bcb2beb01",
+      "size_bytes": 5140
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_aperture_mesh_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_aperture_mesh_v1.jsonl",
+      "sha256": "14ac350de2c1dce3",
+      "size_bytes": 4649
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_reallocation_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_reallocation_v1.jsonl",
+      "sha256": "b1690610ccb1552a",
+      "size_bytes": 5555
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_zirconia_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_zirconia_v1.jsonl",
+      "sha256": "4f45dc2e5008acf5",
+      "size_bytes": 3922
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_cloud9_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_cloud9_v1.jsonl",
+      "sha256": "64342c4af6a3c972",
+      "size_bytes": 4777
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_black_locust_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_black_locust_v1.jsonl",
+      "sha256": "41b1a56b412be34b",
+      "size_bytes": 5650
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_aegis_mesh_v1.jsonl",
+      "path": "~/openroot/receipts/golden_seals/packet_aegis_mesh_v1.jsonl",
+      "sha256": "26bbeb70b38d024a",
+      "size_bytes": 5308
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "raw.json",
+      "path": "~/openroot/receipts/mass_probe_20261213T124246Z/raw.json",
+      "sha256": "a9b39babf5449ece",
+      "size_bytes": 19293
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-v2.pod.sqlite3",
+      "sha256": "ab3542e4f52b9aba",
+      "size_bytes": 28672
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "closure-loop-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/closure-loop-v2.pod.sqlite3",
+      "sha256": "0802ba6ddce99354",
+      "size_bytes": 20480
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "waste_shelter_materials_bridge.pod.sqlite3",
+      "path": "~/openroot/pods/golden/waste_shelter_materials_bridge.pod.sqlite3",
+      "sha256": "ae2d04f42c7f06e6",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "file-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/file-v2.pod.sqlite3",
+      "sha256": "63bbb8f15093a397",
+      "size_bytes": 3608576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-targeted-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-targeted-v1.pod.sqlite3",
+      "sha256": "f2d4f7a9911a0916",
+      "size_bytes": 20480
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-engineered-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-engineered-v1.pod.sqlite3",
+      "sha256": "0096cf5d7cc3d7ff",
+      "size_bytes": 28672
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "worldsave-battery-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/worldsave-battery-v1.pod.sqlite3",
+      "sha256": "847de9db8046b30d",
+      "size_bytes": 32768
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "blake2b-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/blake2b-v2.pod.sqlite3",
+      "sha256": "16957d0d871b0fbf",
+      "size_bytes": 155648
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "research-docs-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/research-docs-v1.pod.sqlite3",
+      "sha256": "7feb1b78989a6129",
+      "size_bytes": 360448
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-spec-closed-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-spec-closed-v1.pod.sqlite3",
+      "sha256": "95c8c5a2613a96cb",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-closed-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-closed-v1.pod.sqlite3",
+      "sha256": "8d9e4cf4a5cd1e6d",
+      "size_bytes": 28672
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "local-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/local-v2.pod.sqlite3",
+      "sha256": "a4356da7207f9159",
+      "size_bytes": 561152
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "answers-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/answers-v2.pod.sqlite3",
+      "sha256": "b94653f673a1e1d1",
+      "size_bytes": 2486272
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "stores-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/stores-v2.pod.sqlite3",
+      "sha256": "ffdc26c9abd67785",
+      "size_bytes": 1695744
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "closure-loop-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/closure-loop-v1.pod.sqlite3",
+      "sha256": "b79d8b5b663143db",
+      "size_bytes": 20480
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "healthcare_telemedicine_integration_bridge.pod.sqlite3",
+      "path": "~/openroot/pods/golden/healthcare_telemedicine_integration_bridge.pod.sqlite3",
+      "sha256": "54e7f035ce2a5ea6",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "replayed-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/replayed-v2.pod.sqlite3",
+      "sha256": "0d388b98c665abf8",
+      "size_bytes": 2441216
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "superlinear_theorems-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/superlinear_theorems-v1.pod.sqlite3",
+      "sha256": "62e0bfefaf44cf63",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "telecom_education_bridge_bridge.pod.sqlite3",
+      "path": "~/openroot/pods/golden/telecom_education_bridge_bridge.pod.sqlite3",
+      "sha256": "7f38d5475196f2b6",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "manifest.jsonl",
+      "path": "~/openroot/pods/golden/manifest.jsonl",
+      "sha256": "8d9bde4094fb6f3c",
+      "size_bytes": 39833
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "ledger-reflections-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/ledger-reflections-v1.pod.sqlite3",
+      "sha256": "8c61759ab54d54ec",
+      "size_bytes": 176128
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "algorithm-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/algorithm-v2.pod.sqlite3",
+      "sha256": "59919002751a9e3a",
+      "size_bytes": 901120
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "synergistic-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/synergistic-v1.pod.sqlite3",
+      "sha256": "f7e328e41c07f656",
+      "size_bytes": 73728
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "hash-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/hash-v2.pod.sqlite3",
+      "sha256": "3bc8d906696b116f",
+      "size_bytes": 7671808
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "query-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/query-v2.pod.sqlite3",
+      "sha256": "3b17e0055fa26447",
+      "size_bytes": 1282048
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "mistakes-gold-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/mistakes-gold-v1.pod.sqlite3",
+      "sha256": "3fac9278f81f2dd3",
+      "size_bytes": 102400
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "keyword-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/keyword-v2.pod.sqlite3",
+      "sha256": "85e0378144446291",
+      "size_bytes": 1191936
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "kai9000-gold-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/kai9000-gold-v1.pod.sqlite3",
+      "sha256": "1bd4130535e12fe3",
+      "size_bytes": 1560576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "records-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/records-v2.pod.sqlite3",
+      "sha256": "5ee08c7f467448f2",
+      "size_bytes": 2215936
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "zirconia-ar-glass-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/zirconia-ar-glass-v1.pod.sqlite3",
+      "sha256": "9f14c6a895ac1c52",
+      "size_bytes": 28672
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "renaissance-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/renaissance-v1.pod.sqlite3",
+      "sha256": "de98790f9c5553c5",
+      "size_bytes": 503808
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "ledger-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/ledger-v2.pod.sqlite3",
+      "sha256": "8571772eba23b4e4",
+      "size_bytes": 172032
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "fts5-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/fts5-v2.pod.sqlite3",
+      "sha256": "5dbd4f1f973d2926",
+      "size_bytes": 3346432
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "concepts-synergetic-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/concepts-synergetic-v1.pod.sqlite3",
+      "sha256": "ebcf5218266e7f53",
+      "size_bytes": 45056
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "matches-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/matches-v2.pod.sqlite3",
+      "sha256": "d4497d99cf989b4a",
+      "size_bytes": 970752
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "water_food_shelter_integration_bridge.pod.sqlite3",
+      "path": "~/openroot/pods/golden/water_food_shelter_integration_bridge.pod.sqlite3",
+      "sha256": "f7c48c0c9b9e70c1",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "pathway-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/pathway-v2.pod.sqlite3",
+      "sha256": "b1abafcbfe861907",
+      "size_bytes": 1945600
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "tampering-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/tampering-v2.pod.sqlite3",
+      "sha256": "8a4dff36234082eb",
+      "size_bytes": 1474560
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "evidence-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/evidence-v2.pod.sqlite3",
+      "sha256": "5ba8a0cdae1ed557",
+      "size_bytes": 2179072
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-targeted-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-targeted-v2.pod.sqlite3",
+      "sha256": "3f10529a2168d34f",
+      "size_bytes": 20480
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "financial_labor_valuation_bridge.pod.sqlite3",
+      "path": "~/openroot/pods/golden/financial_labor_valuation_bridge.pod.sqlite3",
+      "sha256": "221f41a888325062",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "links-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/links-v2.pod.sqlite3",
+      "sha256": "4a5deb31814bc6aa",
+      "size_bytes": 6660096
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "qwen-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/qwen-v2.pod.sqlite3",
+      "sha256": "2f3fc6dde6f687f2",
+      "size_bytes": 311296
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "sha256-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/sha256-v2.pod.sqlite3",
+      "sha256": "59332419551a757d",
+      "size_bytes": 4780032
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "index-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/index-v2.pod.sqlite3",
+      "sha256": "497b0069dc410726",
+      "size_bytes": 3923968
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "cached-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/cached-v2.pod.sqlite3",
+      "sha256": "8a4c29db6aa06b78",
+      "size_bytes": 1654784
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "thermal-closed-loop-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/thermal-closed-loop-v1.pod.sqlite3",
+      "sha256": "501864dcad114ae2",
+      "size_bytes": 53248
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "agape-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/agape-v1.pod.sqlite3",
+      "sha256": "d1abb40b5f18d942",
+      "size_bytes": 49152
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "jsonl-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/jsonl-v2.pod.sqlite3",
+      "sha256": "b50332c561627ee4",
+      "size_bytes": 114688
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "transport_food_logistics_bridge.pod.sqlite3",
+      "path": "~/openroot/pods/golden/transport_food_logistics_bridge.pod.sqlite3",
+      "sha256": "e1bb30087d69f323",
+      "size_bytes": 24576
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "canonical-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/canonical-v2.pod.sqlite3",
+      "sha256": "c4dab1227c836215",
+      "size_bytes": 172032
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "model-v2.pod.sqlite3",
+      "path": "~/openroot/pods/golden/model-v2.pod.sqlite3",
+      "sha256": "11b1291c7b9e6ffc",
+      "size_bytes": 7852032
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "solution-loop-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/solution-loop-v1.pod.sqlite3",
+      "sha256": "c9c8e10ef8d1a5e3",
+      "size_bytes": 12288
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "synergistic_superlinear-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/synergistic_superlinear-v1.pod.sqlite3",
+      "sha256": "2737cb1c2b1a9c62",
+      "size_bytes": 49152
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "black-locust-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/black-locust-v1.pod.sqlite3",
+      "sha256": "d75ed56a1a7c1c9b",
+      "size_bytes": 28672
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "golden_sealed_precompiled_packets.sqlite3",
+      "path": "~/openroot/pods/golden/golden_sealed_precompiled_packets.sqlite3",
+      "sha256": "f5441ca45c0d95c1",
+      "size_bytes": 1474560
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "matches-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/matches-v1.pod.sqlite3",
+      "sha256": "c8104f0e4ecb87c5",
+      "size_bytes": 20426752
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "thermal-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/thermal-v1.pod.sqlite3",
+      "sha256": "8d74ae4492569161",
+      "size_bytes": 6053888
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "stores-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/stores-v1.pod.sqlite3",
+      "sha256": "cf24c0973b8c53c5",
+      "size_bytes": 6193152
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "cached-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/cached-v1.pod.sqlite3",
+      "sha256": "8513cd3f044d5301",
+      "size_bytes": 8994816
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "effect-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/effect-v1.pod.sqlite3",
+      "sha256": "1f26f12034b59ee2",
+      "size_bytes": 9568256
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "replayed-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/replayed-v1.pod.sqlite3",
+      "sha256": "e43dbf122ff3825d",
+      "size_bytes": 6778880
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "aperture-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/aperture-v1.pod.sqlite3",
+      "sha256": "408d99334fd54103",
+      "size_bytes": 2703360
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "index-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/index-v1.pod.sqlite3",
+      "sha256": "29357987d4fd32d1",
+      "size_bytes": 7340032
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "json-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/json-v1.pod.sqlite3",
+      "sha256": "40c3bd51a6d623bd",
+      "size_bytes": 14381056
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "query-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/query-v1.pod.sqlite3",
+      "sha256": "3f0d657c0c86e6e1",
+      "size_bytes": 10403840
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "blake2b-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/blake2b-v1.pod.sqlite3",
+      "sha256": "fd5c108faa4db02c",
+      "size_bytes": 430080
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "local-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/local-v1.pod.sqlite3",
+      "sha256": "fa005a38047341b7",
+      "size_bytes": 21225472
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "capture-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/capture-v1.pod.sqlite3",
+      "sha256": "20005aa2f79b7e93",
+      "size_bytes": 12025856
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "mesh-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/mesh-v1.pod.sqlite3",
+      "sha256": "ad49923d81ac854c",
+      "size_bytes": 13422592
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "energy-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/energy-v1.pod.sqlite3",
+      "sha256": "b1d25f290c4b92d2",
+      "size_bytes": 9900032
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "model-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/model-v1.pod.sqlite3",
+      "sha256": "4f07c2006f01f966",
+      "size_bytes": 11857920
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "pathway-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/pathway-v1.pod.sqlite3",
+      "sha256": "9b730a6877d3bbe6",
+      "size_bytes": 5996544
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "cold-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/cold-v1.pod.sqlite3",
+      "sha256": "534871a001ed906d",
+      "size_bytes": 9629696
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "keyword-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/keyword-v1.pod.sqlite3",
+      "sha256": "04ce77736debfcda",
+      "size_bytes": 15671296
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "hash-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/hash-v1.pod.sqlite3",
+      "sha256": "7b8ab9fc7351fdaa",
+      "size_bytes": 15261696
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "file-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/file-v1.pod.sqlite3",
+      "sha256": "49aabc44bb8c881d",
+      "size_bytes": 6336512
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "answers-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/answers-v1.pod.sqlite3",
+      "sha256": "ff7dd54c2855166f",
+      "size_bytes": 9871360
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "algorithm-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/algorithm-v1.pod.sqlite3",
+      "sha256": "b3debb541f44ddf0",
+      "size_bytes": 17080320
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "stack-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/stack-v1.pod.sqlite3",
+      "sha256": "4975ddb6afab6b41",
+      "size_bytes": 11329536
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "qwen-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/qwen-v1.pod.sqlite3",
+      "sha256": "e74f2ed6a3f3db1e",
+      "size_bytes": 7393280
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "tampering-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/tampering-v1.pod.sqlite3",
+      "sha256": "371adf840cd262d0",
+      "size_bytes": 2637824
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "cascade-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/cascade-v1.pod.sqlite3",
+      "sha256": "b6450fb3473cdd44",
+      "size_bytes": 8413184
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "aerocement-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/aerocement-v1.pod.sqlite3",
+      "sha256": "510d21eed272cea6",
+      "size_bytes": 6045696
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "store-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/store-v1.pod.sqlite3",
+      "sha256": "1253b26e0728d131",
+      "size_bytes": 19656704
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "records-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/records-v1.pod.sqlite3",
+      "sha256": "d87a327b9a53077c",
+      "size_bytes": 11776000
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "opencell-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/opencell-v1.pod.sqlite3",
+      "sha256": "d1bec3617180131d",
+      "size_bytes": 6017024
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "ledger-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/ledger-v1.pod.sqlite3",
+      "sha256": "ba4b19aba09b49e9",
+      "size_bytes": 4005888
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "canonical-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/canonical-v1.pod.sqlite3",
+      "sha256": "84f78edd6b9b694f",
+      "size_bytes": 8556544
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "evidence-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/evidence-v1.pod.sqlite3",
+      "sha256": "753f8511212c8607",
+      "size_bytes": 6107136
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "hot-v1.pod.sqlite3",
+      "path": "~/openroot/pods/golden/attic-v1/hot-v1.pod.sqlite3",
+      "sha256": "80de4a143a4890f7",
+      "size_bytes": 6201344
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_solar_thermal_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_solar_thermal_v1.jsonl",
+      "sha256": "5a5f2238e3b313d4",
+      "size_bytes": 6207
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_thermal_cascade_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_thermal_cascade_v1.jsonl",
+      "sha256": "4aab0f6a24bf3966",
+      "size_bytes": 5365
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_floor_lift_economy_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_floor_lift_economy_v1.jsonl",
+      "sha256": "88d601e37ed0e1ce",
+      "size_bytes": 4904
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_opencell_aerocement_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_opencell_aerocement_v1.jsonl",
+      "sha256": "93acbbf92d7c9057",
+      "size_bytes": 5317
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_foamed_concrete_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_foamed_concrete_v1.jsonl",
+      "sha256": "3c8f939c1618a946",
+      "size_bytes": 5196
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_ots_anchoring_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_ots_anchoring_v1.jsonl",
+      "sha256": "8abc8199a5d925a1",
+      "size_bytes": 3377
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_case_studies_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_case_studies_v1.jsonl",
+      "sha256": "fa4e73c1701a10a3",
+      "size_bytes": 5633
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_acre_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_acre_v1.jsonl",
+      "sha256": "554cf2f08dbfb9dc",
+      "size_bytes": 4871
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_superlinear_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_superlinear_v1.jsonl",
+      "sha256": "593cdc2bcb2beb01",
+      "size_bytes": 5140
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_aperture_mesh_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_aperture_mesh_v1.jsonl",
+      "sha256": "14ac350de2c1dce3",
+      "size_bytes": 4649
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_reallocation_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_reallocation_v1.jsonl",
+      "sha256": "b1690610ccb1552a",
+      "size_bytes": 5555
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_zirconia_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_zirconia_v1.jsonl",
+      "sha256": "4f45dc2e5008acf5",
+      "size_bytes": 3922
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_cloud9_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_cloud9_v1.jsonl",
+      "sha256": "64342c4af6a3c972",
+      "size_bytes": 4777
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_black_locust_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_black_locust_v1.jsonl",
+      "sha256": "41b1a56b412be34b",
+      "size_bytes": 5650
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "packet_aegis_mesh_v1.jsonl",
+      "path": "~/hermes_out/full_scan/precompiled_packets/packet_aegis_mesh_v1.jsonl",
+      "sha256": "26bbeb70b38d024a",
+      "size_bytes": 5308
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "pathway_chain.jsonl",
+      "path": "~/hermes_out/bundle_v1/pathway_chain.jsonl",
+      "sha256": "6ae707bfb2e63109",
+      "size_bytes": 23525
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "bundle_receipt.json",
+      "path": "~/hermes_out/bundle_v1/bundle_receipt.json",
+      "sha256": "1513bc42068df9d6",
+      "size_bytes": 741
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "bootstrap_qr.json",
+      "path": "~/hermes_out/bundle_v1/bootstrap_qr.json",
+      "sha256": "ea2ea265b13ec9f3",
+      "size_bytes": 330
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "openroot_all_fts_hub.sqlite3",
+      "path": "/tmp/openroot_all_fts_hub.sqlite3",
+      "sha256": "4a6b8e5ecf4f57b9",
+      "size_bytes": 231505920
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "agape_results.json",
+      "path": "/tmp/agape_results.json",
+      "sha256": "eb670ce21b1857c0",
+      "size_bytes": 743343
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "thermal-labyrinth-v1-DERIVED.pod.sqlite3",
+      "path": "/tmp/thermal-labyrinth-v1-DERIVED.pod.sqlite3",
+      "sha256": "a2d75183392a6583",
+      "size_bytes": 229376
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "hearth_tractor_spec_v0.1.json",
+      "path": "/tmp/hearth_tractor_spec_v0.1.json",
+      "sha256": "890936101d3c6252",
+      "size_bytes": 2636
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "test.sqlite3",
+      "path": "/tmp/test.sqlite3",
+      "sha256": "2763d42270acce23",
+      "size_bytes": 32768
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "agape_noise_rejects.jsonl",
+      "path": "/tmp/agape_noise_rejects.jsonl",
+      "sha256": "17a046bc320c5ac9",
+      "size_bytes": 2684
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "pod_index_v2.sqlite3",
+      "path": "/tmp/pod_index_v2.sqlite3",
+      "sha256": "f51f11ed577daf9a",
+      "size_bytes": 688128
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "ember_scooter_spec_v0.1.json",
+      "path": "/tmp/ember_scooter_spec_v0.1.json",
+      "sha256": "5b34d584f088e80d",
+      "size_bytes": 2164
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "openroot_fts_registry.sqlite3",
+      "path": "/tmp/openroot_fts_registry.sqlite3",
+      "sha256": "62aada1a3270681d",
+      "size_bytes": 294912
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "secret_scan_scoped.json",
+      "path": "/tmp/secret_scan_scoped.json",
+      "sha256": "2d0076e5d106631a",
+      "size_bytes": 277932
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "dump_s2_20261228T075820Z.json",
+      "path": "/tmp/dump_s2_20261228T075820Z.json",
+      "sha256": "4d37f15f84d9beb6",
+      "size_bytes": 28542
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "cloud9_floating_city_v0.1.json",
+      "path": "/tmp/cloud9_floating_city_v0.1.json",
+      "sha256": "516e34e64c2a1fd9",
+      "size_bytes": 2292
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "pod_registry.jsonl",
+      "path": "/tmp/pod_registry.jsonl",
+      "sha256": "1a07ab365ab31865",
+      "size_bytes": 4961
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "extract_s2_20261228T074212Z.json",
+      "path": "/tmp/extract_s2_20261228T074212Z.json",
+      "sha256": "ebccea5b350148d7",
+      "size_bytes": 8514
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "spacecraft_thermal_v0.1.json",
+      "path": "/tmp/spacecraft_thermal_v0.1.json",
+      "sha256": "054097e9dc30dd42",
+      "size_bytes": 1652
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "component_sourcing_guide_v0.1.json",
+      "path": "/tmp/component_sourcing_guide_v0.1.json",
+      "sha256": "b8b478c48b433cf5",
+      "size_bytes": 3643
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "community_wealth_regeneration_matrix.json",
+      "path": "/tmp/community_wealth_regeneration_matrix.json",
+      "sha256": "d62ba285fc18bc90",
+      "size_bytes": 12487
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "extract_s2_20261228T110638Z.json",
+      "path": "/tmp/extract_s2_20261228T110638Z.json",
+      "sha256": "d8083e3129eb2c1d",
+      "size_bytes": 9510
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "aerocement_thermodynamic_labor_analysis.json",
+      "path": "/tmp/aerocement_thermodynamic_labor_analysis.json",
+      "sha256": "a0ade34610d6aa17",
+      "size_bytes": 680
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "thermal-labyrinth-v1-DERIVED.receipt.json",
+      "path": "/tmp/thermal-labyrinth-v1-DERIVED.receipt.json",
+      "sha256": "47b755926f5507af",
+      "size_bytes": 730
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "pod_registry_all.jsonl",
+      "path": "/tmp/pod_registry_all.jsonl",
+      "sha256": "2ff8232bf067f58a",
+      "size_bytes": 634388
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r9_staging_receipts.json",
+      "path": "/tmp/r9_staging_receipts.json",
+      "sha256": "acc5d252b8c9b1ed",
+      "size_bytes": 638
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "fts_test_results.json",
+      "path": "/tmp/fts_test_results.json",
+      "sha256": "37cb0ec47eb4a7e3",
+      "size_bytes": 661044
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "thermal_vehicle_spec_v0.1.json",
+      "path": "/tmp/thermal_vehicle_spec_v0.1.json",
+      "sha256": "3c80ee5296959855",
+      "size_bytes": 3189
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "universal_receipt.json",
+      "path": "/tmp/podize_r9/universal_receipt.json",
+      "sha256": "40321f7201e029cc",
+      "size_bytes": 258
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "hermes-round9-recent.pod.sqlite3",
+      "path": "/tmp/podize_r9/hermes-round9-recent.pod.sqlite3",
+      "sha256": "813bee2b1ba9abf2",
+      "size_bytes": 413696
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "hermes_recent.jsonl",
+      "path": "/tmp/podize_r9/hermes_recent.jsonl",
+      "sha256": "3208efe2687741d2",
+      "size_bytes": 154496
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "receipt.json",
+      "path": "/tmp/podize_r9/receipt.json",
+      "sha256": "66b644fc3365e495",
+      "size_bytes": 382
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "hermes-round9-universal.pod.sqlite3",
+      "path": "/tmp/podize_r9/hermes-round9-universal.pod.sqlite3",
+      "sha256": "903fd82664c4075d",
+      "size_bytes": 413696
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0000_optiplex3060-openroot_chunk_words_188851.json",
+      "path": "/tmp/fts_hits/0000_optiplex3060-openroot_chunk_words_188851.json",
+      "sha256": "92df12b42d06b642",
+      "size_bytes": 319
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0021_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_113593.json",
+      "path": "/tmp/fts_hits/0021_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_113593.json",
+      "sha256": "456aff79996e0b48",
+      "size_bytes": 231
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0007_optiplex3060-openroot_chunk_words_595.json",
+      "path": "/tmp/fts_hits/0007_optiplex3060-openroot_chunk_words_595.json",
+      "sha256": "2ad2d18a8628db5a",
+      "size_bytes": 369
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0010_cells-v2-20261224T150757Z.pod_cell_fts_650299.json",
+      "path": "/tmp/fts_hits/0010_cells-v2-20261224T150757Z.pod_cell_fts_650299.json",
+      "sha256": "0b9bd26cf7a5cb35",
+      "size_bytes": 312
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0005_cells-v2-20261224T150757Z.pod_cell_fts_18652.json",
+      "path": "/tmp/fts_hits/0005_cells-v2-20261224T150757Z.pod_cell_fts_18652.json",
+      "sha256": "5375a5710ef6c812",
+      "size_bytes": 356
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0024_cells-v1-20261224T083134Z.pod_cell_fts_118452.json",
+      "path": "/tmp/fts_hits/0024_cells-v1-20261224T083134Z.pod_cell_fts_118452.json",
+      "sha256": "a6a21078f3dddef5",
+      "size_bytes": 318
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0011_optiplex3060-openroot_chunk_words_596.json",
+      "path": "/tmp/fts_hits/0011_optiplex3060-openroot_chunk_words_596.json",
+      "sha256": "ad551387bbdedb50",
+      "size_bytes": 280
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0013_cells-v2-20261224T150757Z.pod_cell_fts_662593.json",
+      "path": "/tmp/fts_hits/0013_cells-v2-20261224T150757Z.pod_cell_fts_662593.json",
+      "sha256": "65f7d0dca01ce788",
+      "size_bytes": 335
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0017_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_624704.json",
+      "path": "/tmp/fts_hits/0017_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_624704.json",
+      "sha256": "c42b7cecef39660a",
+      "size_bytes": 230
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0002_optiplex3060-openroot_chunk_words_168388.json",
+      "path": "/tmp/fts_hits/0002_optiplex3060-openroot_chunk_words_168388.json",
+      "sha256": "12b9c9539ab38df6",
+      "size_bytes": 292
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0015_cells-v2-20261224T150757Z.pod_cell_fts_18654.json",
+      "path": "/tmp/fts_hits/0015_cells-v2-20261224T150757Z.pod_cell_fts_18654.json",
+      "sha256": "8b2df7926cc381bf",
+      "size_bytes": 352
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0003_optiplex3060-openroot_chunk_words_66235.json",
+      "path": "/tmp/fts_hits/0003_optiplex3060-openroot_chunk_words_66235.json",
+      "sha256": "76ec7af659d7e219",
+      "size_bytes": 301
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0004_cells-v1-20261224T083134Z.pod_cell_fts_18652.json",
+      "path": "/tmp/fts_hits/0004_cells-v1-20261224T083134Z.pod_cell_fts_18652.json",
+      "sha256": "e320ceadc34ee493",
+      "size_bytes": 356
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0022_cells-v1-20261224T083134Z.pod_cell_fts_129043.json",
+      "path": "/tmp/fts_hits/0022_cells-v1-20261224T083134Z.pod_cell_fts_129043.json",
+      "sha256": "7fdb794ec41828c8",
+      "size_bytes": 368
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0019_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_636998.json",
+      "path": "/tmp/fts_hits/0019_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_636998.json",
+      "sha256": "90a745a2bedc2540",
+      "size_bytes": 230
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0014_cells-v1-20261224T083134Z.pod_cell_fts_18654.json",
+      "path": "/tmp/fts_hits/0014_cells-v1-20261224T083134Z.pod_cell_fts_18654.json",
+      "sha256": "31e0753d39062ad1",
+      "size_bytes": 352
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0008_optiplex3060-openroot_chunk_words_188850.json",
+      "path": "/tmp/fts_hits/0008_optiplex3060-openroot_chunk_words_188850.json",
+      "sha256": "3f77dcb2ac39e976",
+      "size_bytes": 320
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0020_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_18509.json",
+      "path": "/tmp/fts_hits/0020_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_18509.json",
+      "sha256": "be23a752e62ba39b",
+      "size_bytes": 229
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0009_cells-v1-20261224T083134Z.pod_cell_fts_650299.json",
+      "path": "/tmp/fts_hits/0009_cells-v1-20261224T083134Z.pod_cell_fts_650299.json",
+      "sha256": "1928ab45b9a88a35",
+      "size_bytes": 312
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0012_cells-v1-20261224T083134Z.pod_cell_fts_662593.json",
+      "path": "/tmp/fts_hits/0012_cells-v1-20261224T083134Z.pod_cell_fts_662593.json",
+      "sha256": "b2a86a9d889b31db",
+      "size_bytes": 335
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0006_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_18507.json",
+      "path": "/tmp/fts_hits/0006_cells-v2-clean-20261224T193607Z.fts-20261224T201751Z_fts_18507.json",
+      "sha256": "f3a3fed1800ccf66",
+      "size_bytes": 229
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0023_cells-v2-20261224T150757Z.pod_cell_fts_129043.json",
+      "path": "/tmp/fts_hits/0023_cells-v2-20261224T150757Z.pod_cell_fts_129043.json",
+      "sha256": "56649a2e8a5ca471",
+      "size_bytes": 368
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0018_optiplex3060-openroot_chunk_words_168389.json",
+      "path": "/tmp/fts_hits/0018_optiplex3060-openroot_chunk_words_168389.json",
+      "sha256": "d8982473e70aaea1",
+      "size_bytes": 313
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0016_knowledge.pod_words_23289.json",
+      "path": "/tmp/fts_hits/0016_knowledge.pod_words_23289.json",
+      "sha256": "46a8e3ab259e5c45",
+      "size_bytes": 328
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "0001_optiplex3060-openroot_chunk_words_124295.json",
+      "path": "/tmp/fts_hits/0001_optiplex3060-openroot_chunk_words_124295.json",
+      "sha256": "0464349f53859fa1",
+      "size_bytes": 297
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "test.pod.sqlite3",
+      "path": "/tmp/gap_test/test.pod.sqlite3",
+      "sha256": "0c52776d1751013d",
+      "size_bytes": 36864
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "receipt.json",
+      "path": "/tmp/gap_test/receipt.json",
+      "sha256": "e83fb5ad2e59e274",
+      "size_bytes": 352
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "in.jsonl",
+      "path": "/tmp/gap_test/in.jsonl",
+      "sha256": "fcb2856b9509ff15",
+      "size_bytes": 110
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "graph.jsonl",
+      "path": "/tmp/r5_check/catalog/graph.jsonl",
+      "sha256": "c9be0823bab30200",
+      "size_bytes": 27449
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "qa_log.jsonl",
+      "path": "/tmp/r5_check/_work/qa_log.jsonl",
+      "sha256": "2fcffcecbffcb32b",
+      "size_bytes": 25764
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_euclid_capture_verification.json",
+      "path": "/tmp/r5_check/_work/r5_euclid_capture_verification.json",
+      "sha256": "af39b982875a1dfe",
+      "size_bytes": 24134
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_graph_anchors.json",
+      "path": "/tmp/r5_check/_work/r5_graph_anchors.json",
+      "sha256": "233ff0f5c7582ff5",
+      "size_bytes": 3251
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_formula_clusters_raw.json",
+      "path": "/tmp/r5_check/_work/r5_formula_clusters_raw.json",
+      "sha256": "3f68b43b7edb05fa",
+      "size_bytes": 445004
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_fts_and_receipt.json",
+      "path": "/tmp/r5_check/_work/r5_fts_and_receipt.json",
+      "sha256": "c30a7fc73146eafc",
+      "size_bytes": 1521
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_golden_cells_math.json",
+      "path": "/tmp/r5_check/_work/r5_golden_cells_math.json",
+      "sha256": "89d21ced3b9528bb",
+      "size_bytes": 400
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_candidates.json",
+      "path": "/tmp/r5_check/_work/r5_candidates.json",
+      "sha256": "68cedaa6fac5b7ff",
+      "size_bytes": 38781
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_keep_provenance.json",
+      "path": "/tmp/r5_check/_work/r5_keep_provenance.json",
+      "sha256": "00e33d1aae850453",
+      "size_bytes": 138865
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_graph_audit.json",
+      "path": "/tmp/r5_check/_work/r5_graph_audit.json",
+      "sha256": "e77a6d7825197e61",
+      "size_bytes": 6728
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_text_census.json",
+      "path": "/tmp/r5_check/_work/r5_text_census.json",
+      "sha256": "73a30c8e78d321ee",
+      "size_bytes": 11422
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_local_db_sweep.json",
+      "path": "/tmp/r5_check/_work/r5_local_db_sweep.json",
+      "sha256": "c0af794b1cd778e7",
+      "size_bytes": 4287
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_graph_raw.json",
+      "path": "/tmp/r5_check/_work/r5_graph_raw.json",
+      "sha256": "78d2e27ac62cddbd",
+      "size_bytes": 13454
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "r5_fts5_sweep.json",
+      "path": "/tmp/r5_check/_work/r5_fts5_sweep.json",
+      "sha256": "7b49d20a654e1396",
+      "size_bytes": 607
+    },
+    {
+      "category": "data",
+      "extension": ".jsonl",
+      "filename": "pack_graph.jsonl",
+      "path": "/tmp/r5_check/packs/pack_graph.jsonl",
+      "sha256": "8b647f35b9de7e9b",
+      "size_bytes": 5775
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "mistakes-gold-v1.pod.sqlite3",
+      "path": "/tmp/gold/mistakes-gold-v1.pod.sqlite3",
+      "sha256": "3fac9278f81f2dd3",
+      "size_bytes": 102400
+    },
+    {
+      "category": "data",
+      "extension": ".sqlite3",
+      "filename": "openroot_all_fts_hub.sqlite3",
+      "path": "/tmp/fts_hub_backup/openroot_all_fts_hub.sqlite3",
+      "sha256": "260b481b2fad0152",
+      "size_bytes": 57344
+    },
+    {
+      "category": "data",
+      "extension": ".json",
+      "filename": "_test_vectors_frozen.json",
+      "path": "/tmp/demo_check/_test_vectors_frozen.json",
+      "sha256": "26f8b227f027ab4d",
+      "size_bytes": 1283
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "RESEARCH_BRIEF_AEROCEMENT.md",
+      "path": "~/openroot/docs/RESEARCH_BRIEF_AEROCEMENT.md",
+      "sha256": "a25acb801537998e",
+      "size_bytes": 3328
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "LOVABLE_STAGE_PROMPTS_AND_ASSIST.md",
+      "path": "~/openroot/docs/LOVABLE_STAGE_PROMPTS_AND_ASSIST.md",
+      "sha256": "07d68e300d3a6d1c",
+      "size_bytes": 6200
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "WHITEPAPER_v1.5.md",
+      "path": "~/openroot/docs/WHITEPAPER_v1.5.md",
+      "sha256": "7a63c9fb19fe4e1f",
+      "size_bytes": 55566
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "MANUAL_v1.md",
+      "path": "~/openroot/docs/MANUAL_v1.md",
+      "sha256": "8373c5c206bc9e09",
+      "size_bytes": 4760
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "ERRATA-action-chain-20261206.md",
+      "path": "~/openroot/docs/ERRATA-action-chain-20261206.md",
+      "sha256": "2fa05bfa45d748b2",
+      "size_bytes": 857
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "OPENROOT_SPEC.md",
+      "path": "~/openroot/docs/OPENROOT_SPEC.md",
+      "sha256": "98f9acf74519bdd1",
+      "size_bytes": 20437
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "TIDBIT_SPEC.md",
+      "path": "~/openroot/docs/TIDBIT_SPEC.md",
+      "sha256": "f07ad68659e9067f",
+      "size_bytes": 7471
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "GLOSSARY.md",
+      "path": "~/openroot/docs/GLOSSARY.md",
+      "sha256": "098785ad10475365",
+      "size_bytes": 9026
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "CLAIMS_TABLE.md",
+      "path": "~/openroot/docs/CLAIMS_TABLE.md",
+      "sha256": "5e16ba859c4e48d9",
+      "size_bytes": 2391
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "BLOCKCHAIN-OF-CONTRIBUTIONS.md",
+      "path": "~/openroot/docs/BLOCKCHAIN-OF-CONTRIBUTIONS.md",
+      "sha256": "5ce9f9b9d3580b0c",
+      "size_bytes": 7585
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "THESIS.md",
+      "path": "~/openroot/docs/THESIS.md",
+      "sha256": "11b2e1d867e45157",
+      "size_bytes": 1842
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "CLAIMS-AND-EVIDENCE.md",
+      "path": "~/openroot/docs/CLAIMS-AND-EVIDENCE.md",
+      "sha256": "c58d53e27f59a60d",
+      "size_bytes": 2169
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "POD_DEMO_2026-12-13.md",
+      "path": "~/openroot/docs/POD_DEMO_2026-12-13.md",
+      "sha256": "a4b602602005ffed",
+      "size_bytes": 2515
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "NEWTON_CHAIN.md",
+      "path": "~/openroot/docs/NEWTON_CHAIN.md",
+      "sha256": "7efde175cba0adcc",
+      "size_bytes": 1198
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "SYSTEM_MAP.md",
+      "path": "~/openroot/docs/SYSTEM_MAP.md",
+      "sha256": "2316a03835e37382",
+      "size_bytes": 897
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "ANSWER-LOOP-SPEC.md",
+      "path": "~/openroot/docs/ANSWER-LOOP-SPEC.md",
+      "sha256": "2c5e7d0e9147e481",
+      "size_bytes": 6510
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "hackaday-draft.md",
+      "path": "~/openroot/docs/hackaday-draft.md",
+      "sha256": "660ca620ffa01ba2",
+      "size_bytes": 1274
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "CREDIBILITY_NOTES.md",
+      "path": "~/openroot/docs/CREDIBILITY_NOTES.md",
+      "sha256": "68042b726c186a27",
+      "size_bytes": 1309
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "part_ix_addendum.md",
+      "path": "~/openroot/docs/part_ix_addendum.md",
+      "sha256": "51a054a6bb200aab",
+      "size_bytes": 6781
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "verification-status.md",
+      "path": "~/openroot/docs/verification-status.md",
+      "sha256": "461c143660e254cc",
+      "size_bytes": 1697
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "EVIDENCE_INDEX.md",
+      "path": "~/openroot/docs/EVIDENCE_INDEX.md",
+      "sha256": "4741fa9f23076c64",
+      "size_bytes": 1482
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "LIVE_FRONT_DOOR.md",
+      "path": "~/openroot/docs/LIVE_FRONT_DOOR.md",
+      "sha256": "cfe6239be7c6458f",
+      "size_bytes": 3464
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "Breathing_Cascade_Spec_v1.1.md",
+      "path": "~/openroot/docs/Breathing_Cascade_Spec_v1.1.md",
+      "sha256": "f3c2b4dd80b3aed0",
+      "size_bytes": 11235
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "WHITEPAPER_TAC_H.md",
+      "path": "~/openroot/docs/WHITEPAPER_TAC_H.md",
+      "sha256": "5f15bc43ac3cc941",
+      "size_bytes": 5193
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "WHITEPAPER_v1.4.md",
+      "path": "~/openroot/docs/WHITEPAPER_v1.4.md",
+      "sha256": "ce4e2709b88adcb1",
+      "size_bytes": 57147
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "upstream-receipt-chain-issue.md",
+      "path": "~/openroot/docs/upstream-receipt-chain-issue.md",
+      "sha256": "86f099b7e0b8c71e",
+      "size_bytes": 963
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "README.draft.md",
+      "path": "~/openroot/docs/README.draft.md",
+      "sha256": "2fecdff41fe4f6fe",
+      "size_bytes": 6125
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "SYSTEM-QUESTIONS-2026-11-23.md",
+      "path": "~/openroot/docs/SYSTEM-QUESTIONS-2026-11-23.md",
+      "sha256": "1468cd88d862aecb",
+      "size_bytes": 5728
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "STATUS-2026-11-23.md",
+      "path": "~/openroot/docs/STATUS-2026-11-23.md",
+      "sha256": "c15ed2926f821313",
+      "size_bytes": 8200
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "OPENROOT_PROJECT_INSTRUCTIONS.md",
+      "path": "~/openroot/docs/OPENROOT_PROJECT_INSTRUCTIONS.md",
+      "sha256": "71064883429b56ae",
+      "size_bytes": 5809
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "OPENROOT_PIPELINE_USER_MANUAL.md",
+      "path": "~/openroot/docs/OPENROOT_PIPELINE_USER_MANUAL.md",
+      "sha256": "cf724a837e99edf3",
+      "size_bytes": 8834
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "RUNTIME_DATA.md",
+      "path": "~/openroot/docs/RUNTIME_DATA.md",
+      "sha256": "7730c0744474f16d",
+      "size_bytes": 430
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "AEROCEMENT_COMMONS.md",
+      "path": "~/openroot/docs/AEROCEMENT_COMMONS.md",
+      "sha256": "1bc30b9ca19587fd",
+      "size_bytes": 15318
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "OPERATING_MANUAL_v1.md",
+      "path": "~/openroot/docs/OPERATING_MANUAL_v1.md",
+      "sha256": "a9c8c725bfd21224",
+      "size_bytes": 1834
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "REGENERATIVE-COMMONS.md",
+      "path": "~/openroot/docs/REGENERATIVE-COMMONS.md",
+      "sha256": "c0979c5eba397613",
+      "size_bytes": 10555
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "POD_OSCILLATOR_FORMULA.md",
+      "path": "~/openroot/docs/POD_OSCILLATOR_FORMULA.md",
+      "sha256": "74863fc0a2f1012b",
+      "size_bytes": 1211
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "upstream_generic_issue.md",
+      "path": "~/openroot/docs/submissions/upstream_generic_issue.md",
+      "sha256": "c43fb3ca99823e0e",
+      "size_bytes": 1136
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "hackaday_project_log.md",
+      "path": "~/openroot/docs/submissions/hackaday_project_log.md",
+      "sha256": "84d3771eb3801998",
+      "size_bytes": 1267
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "llamacpp_server_issue.md",
+      "path": "~/openroot/docs/submissions/llamacpp_server_issue.md",
+      "sha256": "eb073f83718aa061",
+      "size_bytes": 748
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "LOOP-CLOSURE-2026-12-21.md",
+      "path": "~/openroot/docs/status/LOOP-CLOSURE-2026-12-21.md",
+      "sha256": "093146ac44ac7efc",
+      "size_bytes": 9361
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "production-ingestion-integration.md",
+      "path": "~/openroot/docs/status/production-ingestion-integration.md",
+      "sha256": "dd97e5e192e515bf",
+      "size_bytes": 2177
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "GOLDEN_ROUTE_STATUS_20261207.md",
+      "path": "~/openroot/docs/status/GOLDEN_ROUTE_STATUS_20261207.md",
+      "sha256": "b9f7b327c48bd3d2",
+      "size_bytes": 2360
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "SHA256SUMS.20261221T004432Z.txt",
+      "path": "~/openroot/docs/ots-snapshots/SHA256SUMS.20261221T004432Z.txt",
+      "sha256": "5620cf1df5c10f1a",
+      "size_bytes": 308
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "HARDWARE_REVENUE.md",
+      "path": "~/openroot/docs/funding/HARDWARE_REVENUE.md",
+      "sha256": "9e21f7200da2eb1c",
+      "size_bytes": 649
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "DONATION_RAIL_PLAN.md",
+      "path": "~/openroot/docs/funding/DONATION_RAIL_PLAN.md",
+      "sha256": "3138939f4276353b",
+      "size_bytes": 928
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "GRANT_APPLICATION_MASTER.md",
+      "path": "~/openroot/docs/funding/GRANT_APPLICATION_MASTER.md",
+      "sha256": "a92071f6f3117856",
+      "size_bytes": 2807
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "OPENROOT_PROJECT_SURVEY_20261105.md",
+      "path": "~/openroot/docs/survey/OPENROOT_PROJECT_SURVEY_20261105.md",
+      "sha256": "cf48d49c43177e19",
+      "size_bytes": 24506
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "COMPILED_DOSSIER_V2.md",
+      "path": "~/openroot/docs/recovery/COMPILED_DOSSIER_V2.md",
+      "sha256": "3a0ad03b54ad9d77",
+      "size_bytes": 3531
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "labyrinth-cooling.md",
+      "path": "~/openroot/docs/research/labyrinth-cooling.md",
+      "sha256": "468e20d6151661a8",
+      "size_bytes": 2096
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "thixo-foam.md",
+      "path": "~/openroot/docs/research/thixo-foam.md",
+      "sha256": "f0327ee220e41dd9",
+      "size_bytes": 2074
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "opencell-absorber.md",
+      "path": "~/openroot/docs/research/opencell-absorber.md",
+      "sha256": "d7c8c426b58e5e63",
+      "size_bytes": 2098
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "cardboard-membrane.md",
+      "path": "~/openroot/docs/research/cardboard-membrane.md",
+      "sha256": "be6414d47d829584",
+      "size_bytes": 2092
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "cascade-heatbalance.md",
+      "path": "~/openroot/docs/research/cascade-heatbalance.md",
+      "sha256": "db0a8a73651cda95",
+      "size_bytes": 2086
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "dish-mesh-reflector.md",
+      "path": "~/openroot/docs/research/dish-mesh-reflector.md",
+      "sha256": "32017cae10071664",
+      "size_bytes": 2084
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "argf-durability.md",
+      "path": "~/openroot/docs/research/argf-durability.md",
+      "sha256": "98fef80ade8c37ba",
+      "size_bytes": 2084
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "cloud9-relay.md",
+      "path": "~/openroot/docs/research/cloud9-relay.md",
+      "sha256": "3e20e0217e1f3969",
+      "size_bytes": 2114
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "double-skin-catenary.md",
+      "path": "~/openroot/docs/research/double-skin-catenary.md",
+      "sha256": "434a9f03925eb3ce",
+      "size_bytes": 2120
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "pathway_ab_2026-12-20.md",
+      "path": "~/openroot/docs/bench/pathway_ab_2026-12-20.md",
+      "sha256": "e371df19d6e9e66b",
+      "size_bytes": 807
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "EVIDENCE_STATUS.md",
+      "path": "~/openroot/docs/h003_evidence/EVIDENCE_STATUS.md",
+      "sha256": "309ef4d72f0977de",
+      "size_bytes": 679
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "2026-11-22-cell-fast-path.md",
+      "path": "~/openroot/docs/benchmarks/2026-11-22-cell-fast-path.md",
+      "sha256": "45b90052a62cf140",
+      "size_bytes": 6214
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "2026-11-22-chain10-a15-replay.md",
+      "path": "~/openroot/docs/benchmarks/2026-11-22-chain10-a15-replay.md",
+      "sha256": "52412e114d6f038f",
+      "size_bytes": 6001
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "RECOMPUTE_CHALLENGE_54.md",
+      "path": "~/openroot/docs/challenge/RECOMPUTE_CHALLENGE_54.md",
+      "sha256": "f8ec37ff088a7245",
+      "size_bytes": 2210
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "CHAIN_VIEWER_LOVABLE_PROMPT.md",
+      "path": "~/openroot/docs/prompts/CHAIN_VIEWER_LOVABLE_PROMPT.md",
+      "sha256": "e9d068d934f5c539",
+      "size_bytes": 3132
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "INTER_AI_VAULT_PROMPT_v2.md",
+      "path": "~/openroot/docs/prompts/INTER_AI_VAULT_PROMPT_v2.md",
+      "sha256": "0446ce5a8ee23d5e",
+      "size_bytes": 7514
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "bash_install_scripts_notes.md",
+      "path": "~/openroot/docs/notes/bash_install_scripts_notes.md",
+      "sha256": "82b3b8cd98f89ba7",
+      "size_bytes": 40960
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "receipt-verification-v0.1.md",
+      "path": "~/openroot/docs/spec/receipt-verification-v0.1.md",
+      "sha256": "a3a4b873614b14ae",
+      "size_bytes": 1342
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "FINDINGS.md",
+      "path": "~/openroot/docs/session-20261116/FINDINGS.md",
+      "sha256": "59f39fe5806ea249",
+      "size_bytes": 949
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "ELEMENTS.md",
+      "path": "~/openroot/docs/newton_chain/ELEMENTS.md",
+      "sha256": "398723678c03c375",
+      "size_bytes": 3245
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "README.md",
+      "path": "~/openroot/docs/newton_chain/README.md",
+      "sha256": "bfd7031cb6b763da",
+      "size_bytes": 1758
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "INFERENCE_RULES.md",
+      "path": "~/openroot/docs/newton_chain/INFERENCE_RULES.md",
+      "sha256": "1a6e2524d4e95e12",
+      "size_bytes": 1965
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "ferro_cement_cardboard_dome_design.md",
+      "path": "~/openroot/receipts/ferro_cement_cardboard_dome_design.md",
+      "sha256": "c95174675907a242",
+      "size_bytes": 6914
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "thermal_vehicle_fleet_architecture.txt",
+      "path": "~/openroot/receipts/thermal_vehicle_fleet_architecture.txt",
+      "sha256": "4eb0c70258006794",
+      "size_bytes": 1893
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "ledger_reflections_receipt_20261213T124810Z.txt",
+      "path": "~/openroot/receipts/ledger_reflections_receipt_20261213T124810Z.txt",
+      "sha256": "77e4fb8db4c32759",
+      "size_bytes": 338
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "thermal_vehicles_receipt_hashes.txt",
+      "path": "~/openroot/receipts/thermal_vehicles_receipt_hashes.txt",
+      "sha256": "38f3b4c4fba496f1",
+      "size_bytes": 312
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "aero_cement_runner_illustration.txt",
+      "path": "~/openroot/receipts/aero_cement_runner_illustration.txt",
+      "sha256": "ad89153050ede159",
+      "size_bytes": 3181
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "aerocement_labor_transformation_summary.md",
+      "path": "~/openroot/receipts/aerocement_labor_transformation_summary.md",
+      "sha256": "7fd00558be599079",
+      "size_bytes": 4973
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "worldwide_mesh_web_blueprint.md",
+      "path": "~/openroot/receipts/worldwide_mesh_web_blueprint.md",
+      "sha256": "31bd6801ac1d819c",
+      "size_bytes": 9079
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "unified_thesis_v1_thesis.md",
+      "path": "~/openroot/receipts/unified_thesis_v1_thesis.md",
+      "sha256": "b5d97d19d1dda6f3",
+      "size_bytes": 11796
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "ledger_reflections_receipt_20261213T124953Z.txt",
+      "path": "~/openroot/receipts/ledger_reflections_receipt_20261213T124953Z.txt",
+      "sha256": "6515dfe500c45347",
+      "size_bytes": 338
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "unified_thesis_v1_exec_summary.md",
+      "path": "~/openroot/receipts/unified_thesis_v1_exec_summary.md",
+      "sha256": "fdfa2b8fa4625ac8",
+      "size_bytes": 1711
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "worldsave_battery_receipt_20261213T153144Z.txt",
+      "path": "~/openroot/receipts/worldsave_battery_receipt_20261213T153144Z.txt",
+      "sha256": "a1a268dfdacc1d5f",
+      "size_bytes": 321
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "bundle_v1_SHA256SUMS.txt",
+      "path": "~/openroot/receipts/bundle_v1_SHA256SUMS.txt",
+      "sha256": "a36b4a71f4b5f468",
+      "size_bytes": 617
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "thermal_vehicle_fleet_hashes.txt",
+      "path": "~/openroot/receipts/thermal_vehicle_fleet_hashes.txt",
+      "sha256": "b305d287389d0169",
+      "size_bytes": 311
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "crontab_backup_20261130T083105Z.txt",
+      "path": "~/openroot/receipts/crontab_backup_20261130T083105Z.txt",
+      "sha256": "90393636a266b60d",
+      "size_bytes": 189
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "report.md",
+      "path": "~/openroot/receipts/probe100_20261213T153657Z/report.md",
+      "sha256": "c69e28549c359107",
+      "size_bytes": 1185
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "ERROR_FEEDBACK_DIGEST.md",
+      "path": "~/openroot/receipts/provenance_pipeline/ERROR_FEEDBACK_DIGEST.md",
+      "sha256": "36d084a4d4337f2c",
+      "size_bytes": 1298
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "stage0_dedupe_valid_20261130T052844Z.json.HAZARD.txt",
+      "path": "~/openroot/receipts/stage0/stage0_dedupe_valid_20261130T052844Z.json.HAZARD.txt",
+      "sha256": "a7f8f8b090baed09",
+      "size_bytes": 210
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "20261229_agape_synergistic_renaissance_seals.txt",
+      "path": "~/openroot/receipts/golden_seals/20261229_agape_synergistic_renaissance_seals.txt",
+      "sha256": "e40ea7f4f8f98444",
+      "size_bytes": 447
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "analytics.txt",
+      "path": "~/openroot/receipts/mass_probe_20261213T124246Z/analytics.txt",
+      "sha256": "40d46cd7d4830fb3",
+      "size_bytes": 2181
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "analysis.md",
+      "path": "~/openroot/receipts/mass_probe_20261213T124246Z/analysis.md",
+      "sha256": "7f347eff98c3f2f8",
+      "size_bytes": 784
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "transport_agriculture_logistics_v1.md",
+      "path": "~/openroot/pods/golden/transport_agriculture_logistics_v1.md",
+      "sha256": "1a04e22f568c9b81",
+      "size_bytes": 1252
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "cross_domain_integration_v1.md",
+      "path": "~/openroot/pods/golden/cross_domain_integration_v1.md",
+      "sha256": "f9c66725c7ed1a5a",
+      "size_bytes": 1198
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "waste_shelter_materials_v1.md",
+      "path": "~/openroot/pods/golden/waste_shelter_materials_v1.md",
+      "sha256": "62611850ee304e43",
+      "size_bytes": 1320
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "thermal_building_envelope_bridge_v1.md",
+      "path": "~/openroot/pods/golden/thermal_building_envelope_bridge_v1.md",
+      "sha256": "f55fa9efce47e377",
+      "size_bytes": 1293
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "transport_food_logistics_v1.md",
+      "path": "~/openroot/pods/golden/transport_food_logistics_v1.md",
+      "sha256": "52c772512a0664b1",
+      "size_bytes": 1207
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "water_food_systems_integration_v1.md",
+      "path": "~/openroot/pods/golden/water_food_systems_integration_v1.md",
+      "sha256": "65cfdbde8795a711",
+      "size_bytes": 1250
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "telecom_education_access_v1.md",
+      "path": "~/openroot/pods/golden/telecom_education_access_v1.md",
+      "sha256": "5b4dce16be4aec6c",
+      "size_bytes": 1275
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "water_food_shelter_integration_v1.md",
+      "path": "~/openroot/pods/golden/water_food_shelter_integration_v1.md",
+      "sha256": "ac111ac84e50c50b",
+      "size_bytes": 1186
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "healthcare_telemedicine_integration_v1.md",
+      "path": "~/openroot/pods/golden/healthcare_telemedicine_integration_v1.md",
+      "sha256": "b2a23944373c7285",
+      "size_bytes": 1280
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "financial_labor_valuation_v1.md",
+      "path": "~/openroot/pods/golden/financial_labor_valuation_v1.md",
+      "sha256": "3c0b5851a35f3a93",
+      "size_bytes": 1235
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "telecom_education_bridge_v1.md",
+      "path": "~/openroot/pods/golden/telecom_education_bridge_v1.md",
+      "sha256": "f7c563f01b6a7d08",
+      "size_bytes": 1133
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "wire_frame.txt",
+      "path": "~/hermes_out/bundle_v1/wire_frame.txt",
+      "sha256": "ccb2a533ce0df650",
+      "size_bytes": 36
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "session_restore_handoff.txt",
+      "path": "/tmp/session_restore_handoff.txt",
+      "sha256": "35c79be5408883cc",
+      "size_bytes": 15294
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "R9_STAGE_NOTE_RECONCILE.append.txt",
+      "path": "/tmp/R9_STAGE_NOTE_RECONCILE.append.txt",
+      "sha256": "b7f03bca4fe80c53",
+      "size_bytes": 305
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "thermal_vehicle_fleet_architecture.txt",
+      "path": "/tmp/thermal_vehicle_fleet_architecture.txt",
+      "sha256": "4eb0c70258006794",
+      "size_bytes": 1893
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "pod_list.txt",
+      "path": "/tmp/pod_list.txt",
+      "sha256": "cf6561fb6770bc19",
+      "size_bytes": 4070
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "pod_manifest_safe.txt",
+      "path": "/tmp/pod_manifest_safe.txt",
+      "sha256": "acb2400b98ffcd33",
+      "size_bytes": 148915
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "seal_hash.txt",
+      "path": "/tmp/seal_hash.txt",
+      "sha256": "5f00dd3f45c83132",
+      "size_bytes": 96
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "final_hashes.txt",
+      "path": "/tmp/final_hashes.txt",
+      "sha256": "8146a028ae25eb1f",
+      "size_bytes": 345
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "openroot_unified_thesis_v1.md",
+      "path": "/tmp/openroot_unified_thesis_v1.md",
+      "sha256": "b5d97d19d1dda6f3",
+      "size_bytes": 11796
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "aero_cement_runner_illustration.txt",
+      "path": "/tmp/aero_cement_runner_illustration.txt",
+      "sha256": "ad89153050ede159",
+      "size_bytes": 3181
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "wealth_matrix_complete_coverage_update.md",
+      "path": "/tmp/wealth_matrix_complete_coverage_update.md",
+      "sha256": "b08acd363f80a723",
+      "size_bytes": 1232
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "README_PROPOSED.md",
+      "path": "/tmp/README_PROPOSED.md",
+      "sha256": "ade1e3ce46207b88",
+      "size_bytes": 7994
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "aero_cement_runner_visualization_prompt.txt",
+      "path": "/tmp/aero_cement_runner_visualization_prompt.txt",
+      "sha256": "042869e5e3c0441a",
+      "size_bytes": 1536
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "lexicon_hashes.txt",
+      "path": "/tmp/lexicon_hashes.txt",
+      "sha256": "8146a028ae25eb1f",
+      "size_bytes": 345
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "aerocement_labor_transformation_summary.md",
+      "path": "/tmp/aerocement_labor_transformation_summary.md",
+      "sha256": "7fd00558be599079",
+      "size_bytes": 4973
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "canonical_fts_pods.txt",
+      "path": "/tmp/canonical_fts_pods.txt",
+      "sha256": "b7b92b8fbbb0757f",
+      "size_bytes": 52150
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "fts_test_err.txt",
+      "path": "/tmp/fts_test_err.txt",
+      "sha256": "e3b0c44298fc1c14",
+      "size_bytes": 0
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "worldwide_mesh_web_blueprint.md",
+      "path": "/tmp/worldwide_mesh_web_blueprint.md",
+      "sha256": "31bd6801ac1d819c",
+      "size_bytes": 9079
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "gh_audit_20261228_023102.txt",
+      "path": "/tmp/gh_audit_20261228_023102.txt",
+      "sha256": "9cd3c535cb7dfce8",
+      "size_bytes": 12538
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "ferro_cement_cardboard_dome_system.md",
+      "path": "/tmp/ferro_cement_cardboard_dome_system.md",
+      "sha256": "c95174675907a242",
+      "size_bytes": 6914
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "community_apothecary_system.md",
+      "path": "/tmp/community_apothecary_system.md",
+      "sha256": "a5e43af29f291eaf",
+      "size_bytes": 1205
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "aero_cement_runner_blueprint.md",
+      "path": "/tmp/aero_cement_runner_blueprint.md",
+      "sha256": "f660149e8415a6e0",
+      "size_bytes": 7646
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "openroot_executive_summary_v1.md",
+      "path": "/tmp/openroot_executive_summary_v1.md",
+      "sha256": "fdfa2b8fa4625ac8",
+      "size_bytes": 1711
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "repo_hashes.txt",
+      "path": "/tmp/repo_hashes.txt",
+      "sha256": "8a40178cae526dc0",
+      "size_bytes": 389
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "community_wealth_regeneration_summary.md",
+      "path": "/tmp/community_wealth_regeneration_summary.md",
+      "sha256": "5c890a07a2e9554f",
+      "size_bytes": 3568
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "MANIFEST_thermal_vehicle.txt",
+      "path": "/tmp/MANIFEST_thermal_vehicle.txt",
+      "sha256": "11f16377c399e80e",
+      "size_bytes": 283
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "pod_exclude.txt",
+      "path": "/tmp/pod_exclude.txt",
+      "sha256": "a79aca3c28fb1aeb",
+      "size_bytes": 2539
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "MANIFEST_thermal_vehicles.txt",
+      "path": "/tmp/MANIFEST_thermal_vehicles.txt",
+      "sha256": "9b7091b36c8254bd",
+      "size_bytes": 495
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "BUNDLE_SHA256SUMS.txt",
+      "path": "/tmp/BUNDLE_SHA256SUMS.txt",
+      "sha256": "a36b4a71f4b5f468",
+      "size_bytes": 617
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "waste_stream_utilization_system.md",
+      "path": "/tmp/waste_stream_utilization_system.md",
+      "sha256": "29b9d3e332e151d4",
+      "size_bytes": 1298
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "git_status_before.txt",
+      "path": "/tmp/git_status_before.txt",
+      "sha256": "11cace02277d2512",
+      "size_bytes": 643
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "thermal_vehicle_summary.txt",
+      "path": "/tmp/thermal_vehicle_summary.txt",
+      "sha256": "5131c570dada3854",
+      "size_bytes": 1066
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "community_learning_commons_system.md",
+      "path": "/tmp/community_learning_commons_system.md",
+      "sha256": "c75cd64336b94653",
+      "size_bytes": 1191
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "pod_secret_excludes.txt",
+      "path": "/tmp/pod_secret_excludes.txt",
+      "sha256": "5177b030a399c060",
+      "size_bytes": 1772
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "community_cooperative_finance_system.md",
+      "path": "/tmp/community_cooperative_finance_system.md",
+      "sha256": "011c9eb25e18e8c3",
+      "size_bytes": 1237
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "diag_out.txt",
+      "path": "/tmp/diag_out.txt",
+      "sha256": "399a0cd7abcaed85",
+      "size_bytes": 2618
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "a.md",
+      "path": "/tmp/fo_demo/a.md",
+      "sha256": "7d717b22a72221b8",
+      "size_bytes": 42
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "hermes_round2_part_B.txt",
+      "path": "/tmp/tmp.2NqY9c3hye/hermes_round2_part_B.txt",
+      "sha256": "9fea276c77bf3981",
+      "size_bytes": 49635
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "hermes_round2_part_A.txt",
+      "path": "/tmp/tmp.2NqY9c3hye/hermes_round2_part_A.txt",
+      "sha256": "00d818227c071ba3",
+      "size_bytes": 48000
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "test_file_1.txt",
+      "path": "/tmp/up_inbox/test_file_1.txt",
+      "sha256": "5e8bd2be5ea3b542",
+      "size_bytes": 29
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "r5_masterplan_reconstructed.txt",
+      "path": "/tmp/r5_check/_work/r5_masterplan_reconstructed.txt",
+      "sha256": "d66769b1f40a3a18",
+      "size_bytes": 288330
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-THERM.aerocement-screening.txt",
+      "path": "/tmp/r5_check/packs/P-THERM.aerocement-screening.txt",
+      "sha256": "58e3aafe639aa8ba",
+      "size_bytes": 16538
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-EUCLID-I.book1-cite-only.txt",
+      "path": "/tmp/r5_check/packs/P-EUCLID-I.book1-cite-only.txt",
+      "sha256": "b20df52318ffa558",
+      "size_bytes": 11909
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-CB.credit-masterplan.txt",
+      "path": "/tmp/r5_check/packs/P-CB.credit-masterplan.txt",
+      "sha256": "e38d7c4c50f087ec",
+      "size_bytes": 14147
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-AGAPE.une-symbol-cluster.txt",
+      "path": "/tmp/r5_check/packs/P-AGAPE.une-symbol-cluster.txt",
+      "sha256": "901ce5101d6640bd",
+      "size_bytes": 17166
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "INDEX.md",
+      "path": "/tmp/r5_check/packs/INDEX.md",
+      "sha256": "126d7c421b7316c2",
+      "size_bytes": 4892
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-OFC.offline-first-chain.txt",
+      "path": "/tmp/r5_check/packs/P-OFC.offline-first-chain.txt",
+      "sha256": "1c9dd4fe8b5aa84e",
+      "size_bytes": 14770
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-CN.common-notions.txt",
+      "path": "/tmp/r5_check/packs/P-CN.common-notions.txt",
+      "sha256": "dc73f324a40498a0",
+      "size_bytes": 5731
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "_TEMPLATE.txt",
+      "path": "/tmp/r5_check/packs/_TEMPLATE.txt",
+      "sha256": "c82e34f775e6c6ee",
+      "size_bytes": 3808
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-GEO.sphere-tilings-phi.txt",
+      "path": "/tmp/r5_check/packs/P-GEO.sphere-tilings-phi.txt",
+      "sha256": "326bec3f9a896578",
+      "size_bytes": 9643
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-AGAPE.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-AGAPE.audit.txt",
+      "sha256": "f35eb76bafd0220a",
+      "size_bytes": 1731
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-OFC.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-OFC.audit.txt",
+      "sha256": "618cc0dd001a2cc8",
+      "size_bytes": 1377
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-GEO.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-GEO.audit.txt",
+      "sha256": "c00bb501cf006f32",
+      "size_bytes": 1141
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "SUMMARY.txt",
+      "path": "/tmp/r5_check/packs/audits/SUMMARY.txt",
+      "sha256": "a3e554dda25c11e0",
+      "size_bytes": 10976
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-EUCLID-I.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-EUCLID-I.audit.txt",
+      "sha256": "0fc556d5e2123880",
+      "size_bytes": 1395
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-THERM.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-THERM.audit.txt",
+      "sha256": "5276680a87935184",
+      "size_bytes": 1352
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "W7_numeric_battery_raw.txt",
+      "path": "/tmp/r5_check/packs/audits/W7_numeric_battery_raw.txt",
+      "sha256": "2d940739af337d4b",
+      "size_bytes": 5427
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-CB.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-CB.audit.txt",
+      "sha256": "15f33703a4748a54",
+      "size_bytes": 1421
+    },
+    {
+      "category": "docs",
+      "extension": ".txt",
+      "filename": "P-CN.audit.txt",
+      "path": "/tmp/r5_check/packs/audits/P-CN.audit.txt",
+      "sha256": "884a5daf26ce9f4e",
+      "size_bytes": 810
+    },
+    {
+      "category": "docs",
+      "extension": ".md",
+      "filename": "README.md",
+      "path": "/tmp/demo_check/README.md",
+      "sha256": "4ecfb4c22e087fad",
+      "size_bytes": 3995
+    }
+  ],
+  "generated_utc": "2026-12-29T12:36:35.782218+00:00",
+  "leaf_hashes_sample": [
+    "f0ca56cbb15c8928",
+    "7ba0830b54ad7b93",
+    "6d039992e55b98d0",
+    "f0ca56cbb15c8928",
+    "f7b687c35ff47376",
+    "2e83706d15d172e7",
+    "2f518f110f6912c0",
+    "194af24d80aabb83",
+    "8fcb2668907f76a4",
+    "a8ff4d337cf88b92",
+    "0b526b539c8e0b9f",
+    "569daa80ddd1f2be",
+    "1411ce07e1eed085",
+    "dafaf5a8fb7322fc",
+    "a0f18fc0b17f5e98",
+    "668441150eae42a0",
+    "badd9845ebe6e90e",
+    "1dbad411c7978bc6",
+    "62a98fd4ac74c05c",
+    "98efe354ca8ec278"
+  ],
+  "merkle_root": "c385b140cf2434d15fdab6bb6c0d2ef05d91b6432c1dd1d1298ba4bb76d5cc7d",
+  "schema": "archive_bundle_manifest_v1",
+  "version": "0.2.0-archive-bundle"
+}

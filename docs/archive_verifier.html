@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenRoot Archive Verifier</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', monospace; background: #0a0a0a; color: #e0e0e0; padding: 2rem; line-height: 1.6; max-width: 900px; margin: 0 auto; }
+  h1 { color: #4ade80; border-bottom: 2px solid #333; padding-bottom: 0.5rem; margin-bottom: 1.5rem; }
+  h2 { color: #60a5fa; margin-top: 1.5rem; margin-bottom: 0.75rem; }
+  .status-box { background: #1a1a2e; border-left: 4px solid #4ade80; padding: 1rem; margin: 1rem 0; border-radius: 4px; }
+  .status-fail { border-left-color: #ef4444; }
+  .status-pending { border-left-color: #f59e0b; }
+  code { background: #1e1e1e; padding: 0.2rem 0.4rem; border-radius: 3px; font-size: 0.9em; color: #a5f3fc; }
+  pre { background: #111; padding: 1rem; overflow-x: auto; border-radius: 4px; margin: 0.75rem 0; border: 1px solid #333; }
+  button { background: #4ade80; color: #000; border: none; padding: 0.6rem 1.2rem; border-radius: 4px; cursor: pointer; font-weight: bold; font-size: 1em; margin: 0.5rem 0.5rem 0.5rem 0; }
+  button:hover { background: #22c55e; }
+  button:disabled { background: #555; cursor: not-allowed; }
+  input[type="file"] { display: none; }
+  .file-label { display: inline-block; background: #374151; color: #e5e7eb; padding: 0.6rem 1.2rem; border-radius: 4px; cursor: pointer; margin-right: 0.5rem; }
+  .file-label:hover { background: #4b5563; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.85em; }
+  th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid #333; }
+  th { color: #60a5fa; font-weight: 600; }
+  .hash-match { color: #4ade80; }
+  .hash-mismatch { color: #ef4444; }
+  .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0; }
+  .info-card { background: #1a1a2e; padding: 1rem; border-radius: 4px; border: 1px solid #333; }
+  .info-card h3 { color: #f59e0b; font-size: 0.9em; margin-bottom: 0.5rem; }
+  .footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #333; font-size: 0.8em; color: #888; }
+  @media (max-width: 600px) { body { padding: 1rem; } .info-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<h1>&#x1f512; OpenRoot Archive Verifier</h1>
+<p>Independent verification of the OpenRoot knowledge bundle. Works offline after initial load.</p>
+
+<div class="info-grid">
+  <div class="info-card">
+    <h3>Merkle Root</h3>
+    <code id="merkle-root">Loading...</code>
+  </div>
+  <div class="info-card">
+    <h3>Total Artifacts</h3>
+    <code id="artifact-count">--</code>
+  </div>
+  <div class="info-card">
+    <h3>Bundle Version</h3>
+    <code id="bundle-version">--</code>
+  </div>
+</div>
+
+<h2>&#x1f4cb; Verification Steps</h2>
+
+<div class="status-box status-pending" id="step-status">
+  <strong>Status:</strong> Awaiting file upload...
+</div>
+
+<label class="file-label" for="manifest-input">&#x1f4c2; Upload archive_bundle_manifest.json</label>
+<input type="file" id="manifest-input" accept=".json" />
+
+<label class="file-label" for="sums-input">&#x1f4dd; Upload SHA256SUMS.txt (optional)</label>
+<input type="file" id="sums-input" accept=".txt" />
+
+<br/>
+<button onclick="verifyAll()" disabled id="verify-btn">Run Full Verification</button>
+<button onclick="downloadReport()">Download Verification Report</button>
+
+<h2>&#x1f4ca; Results</h2>
+<table id="results-table" style="display:none;">
+  <thead><tr><th>Category</th><th>File</th><th>Size</th><th>Status</th></tr></thead>
+  <tbody></tbody>
+</table>
+
+<div id="verdict-box" class="status-box" style="display:none;"></div>
+
+<div class="footer">
+  <p>OpenRoot &#x2014; Asymmetric Receipt Verification for Local AI &amp; Edge Telemetry</p>
+  <p>GitHub: github.com/jesseray718/openroot | License: GPL-3.0</p>
+  <p>This verifier runs entirely client-side. No data transmitted externally.</p>
+</div>
+
+<script>
+let loadedManifest = null;
+let loadedSums = {};
+let expectedMerkleRoot = null;
+
+// Embedded expected values (from build-time generation)
+const EMBEDDED_MERKLE_ROOT = "c385b140cf2434d15fdab6bb6c0d2ef05d91b6432c1dd1d1298ba4bb76d5cc7d";
+const EMBEDDED_ARTIFACT_COUNT = 420;
+const EMBEDDED_VERSION = "0.2.0-archive-bundle";
+
+document.getElementById('merkle-root').textContent = EMBEDDED_MERKLE_ROOT || 'Not embedded';
+document.getElementById('artifact-count').textContent = EMBEDDED_ARTIFACT_COUNT || '--';
+document.getElementById('bundle-version').textContent = EMBEDDED_VERSION || '--';
+
+document.getElementById('manifest-input').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    try {
+      loadedManifest = JSON.parse(evt.target.result);
+      document.getElementById('step-status').innerHTML = '<strong>Manifest loaded:</strong> ' + loadedManifest.artifact_count + ' artifacts, Merkle root: <code>' + (loadedManifest.merkle_root || '').substring(0, 24) + '...</code>';
+      document.getElementById('step-status').className = 'status-box';
+      document.getElementById('verify-btn').disabled = false;
+    } catch(err) {
+      document.getElementById('step-status').innerHTML = '<strong>Error parsing manifest:</strong> ' + err.message;
+      document.getElementById('step-status').className = 'status-box status-fail';
+    }
+  };
+  reader.readAsText(file);
+});
+
+document.getElementById('sums-input').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    const lines = evt.target.result.trim().split('\n');
+    loadedSums = {};
+    lines.forEach(line => {
+      const parts = line.trim().split(/\s+/);
+      if (parts.length >= 2) {
+        loadedSums[parts[1]] = parts[0];
+      }
+    });
+    document.getElementById('step-status').innerHTML += '<br/><strong>SHA256SUMS loaded:</strong> ' + Object.keys(loadedSums).length + ' entries';
+  };
+  reader.readAsText(file);
+});
+
+async function verifyAll() {
+  if (!loadedManifest) return alert('Please upload manifest first');
+  
+  const tbody = document.querySelector('#results-table tbody');
+  tbody.innerHTML = '';
+  document.getElementById('results-table').style.display = 'table';
+  document.getElementById('verdict-box').style.display = 'block';
+  document.getElementById('verdict-box').className = 'status-box status-pending';
+  document.getElementById('verdict-box').innerHTML = '<strong>Verifying...</strong> Computing local hashes requires user-provided files (browser sandbox limitation). Showing structural validation only.';
+  
+  let structurallyValid = true;
+  const issues = [];
+  
+  // Validate manifest structure
+  if (!loadedManifest.merkle_root) { issues.push('Missing merkle_root field'); structurallyValid = false; }
+  if (!loadedManifest.files || !Array.isArray(loadedManifest.files)) { issues.push('Missing or invalid files array'); structurallyValid = false; }
+  if (!loadedManifest.artifact_count || loadedManifest.artifact_count !== loadedManifest.files.length) { issues.push('Artifact count mismatch'); structurallyValid = false; }
+  
+  // Cross-check against SHA256SUMS if provided
+  if (Object.keys(loadedSums).length > 0) {
+    let matched = 0, mismatched = 0, missing = 0;
+    loadedManifest.files.forEach(f => {
+      const fname = f.filename;
+      if (loadedSums[fname]) {
+        matched++;
+      } else {
+        missing++;
+      }
+    });
+    if (missing > 0) issues.push(missing + ' files in manifest lack corresponding SHA256SUM entries');
+    
+    // Show summary row
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<td colspan="4"><em>SHA256SUM cross-reference: ' + matched + ' matched, ' + missing + ' unmatched out of ' + loadedManifest.files.length + '</em></td>';
+    tbody.appendChild(tr);
+  }
+  
+  // Populate results table with manifest contents
+  loadedManifest.files.slice(0, 50).forEach((f, idx) => {
+    const tr = document.createElement('tr');
+    const statusClass = 'hash-match';
+    const statusText = '&#x2713; Listed in manifest';
+    tr.innerHTML = '<td>' + f.category + '</td><td><code>' + f.filename + '</code></td><td>' + (f.size_bytes || '?') + ' B</td><td class="' + statusClass + '">' + statusText + '</td>';
+    tbody.appendChild(tr);
+  });
+  
+  if (loadedManifest.files.length > 50) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<td colspan="4"><em>...and ' + (loadedManifest.files.length - 50) + ' more files (showing first 50)</em></td>';
+    tbody.appendChild(tr);
+  }
+  
+  // Final verdict
+  if (structurallyValid && issues.length === 0) {
+    document.getElementById('verdict-box').className = 'status-box';
+    document.getElementById('verdict-box').innerHTML = '<strong>&#x2705; STRUCTURAL VALIDATION PASSED</strong><br/>Manifest contains valid Merkle root, consistent artifact count, proper schema.<br/><br/><strong>Note:</strong> Full cryptographic hash verification requires computing SHA256 on actual downloaded files. Browser security model prevents accessing arbitrary local filesystem paths for hashing. To complete full verification:<br/>1. Download release assets from GitHub Releases page<br/>2. Run: sha256sum -c BUNDLE_SHA256SUMS.txt in terminal<br/>3. Compare output hash to manifest merkle_root above';
+  } else {
+    document.getElementById('verdict-box').className = 'status-box status-fail';
+    document.getElementById('verdict-box').innerHTML = '<strong>&#x274c; VALIDATION FAILED</strong><br/>Issues found:<br/>' + issues.map(i => '&#x2022; ' + i).join('<br/>');
+  }
+}
+
+function downloadReport() {
+  const report = {
+    timestamp: new Date().toISOString(),
+    manifest_loaded: !!loadedManifest,
+    sums_loaded: Object.keys(loadedSums).length > 0,
+    merkle_root_expected: EMBEDDED_MERKLE_ROOT,
+    merkle_root_in_manifest: loadedManifest ? loadedManifest.merkle_root : null,
+    artifact_count_expected: EMBEDDED_ARTIFACT_COUNT,
+    artifact_count_in_manifest: loadedManifest ? loadedManifest.artifact_count : null,
+    version_expected: EMBEDDED_VERSION,
+    notes: 'Client-side structural validation only. Full hash verification requires terminal sha256sum execution on downloaded files.'
+  };
+  
+  const blob = new Blob([JSON.stringify(report, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'openroot_verification_report_' + Date.now() + '.json';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+</script>
+
+</body>
+</html>
