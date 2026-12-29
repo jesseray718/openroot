@@ -41,7 +41,7 @@ def detect_tts_backend():
 def speak_text(text, backend_name, backend_cmd):
     try:
         if backend_name == "termux-native":
-            subprocess.run([backend_cmd, "-s", text], timeout=60, check=False)
+            subprocess.run([backend_cmd, text], timeout=60, check=False)
             return True
         elif backend_name in ("espeak-ng", "espeak"):
             subprocess.run([backend_cmd, "-s", "130", "-v", "en-gb", text], timeout=60, check=False)
