@@ -1,0 +1,20 @@
+{
+  "bundle_name": "ferro_cement_cardboard_dome_v1",
+  "fts5_confirmation": {
+    "cardboard_treatment": "Notes_20260614_011720.json rowid:71",
+    "civilization_2_0_reference": "openroot_content_graph.sqlite rowid:5,7",
+    "ferro_cement_panels": "README.md reference (bolt-together modular LEGO-like)",
+    "geodesic_geometry": "openroot_content_graph.sqlite rowid:28"
+  },
+  "key_features": [
+    "4x4 cardboard panels sized for geodesic triangles",
+    "Silicone-acetone waterproofing treatment",
+    "Clickable male/female flange assembly system",
+    "Ferro-cement fills triangular voids between flanges",
+    "F1-F50 scaling from emergency shelter to stadium",
+    "Volunteer-buildable, flat-packable, disaster-relief ready"
+  ],
+  "schema": "dome_system_integration_receipt_v1",
+  "timestamp_utc": "2026-12-29T03:06:22.945769+00:00",
+  "verification_status": "COMPLETE"
+}
