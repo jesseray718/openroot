@@ -130,10 +130,11 @@ For detailed component interaction diagrams, see `ARCHITECTURE.md` (to be popula
 
 From `ASPIRATIONS.md`:
 - **Item #7 (AeroCement Commons first replication):** "WAITING ON HUMANS — outreach messages not yet sent." This is the actual mission; everything else serves it. If you're a materials lab, HVAC engineer, or maker with access to thermocouples and scales, running P1 (wetted open-cell labyrinth cooling test) would move this forward faster than any additional code.
+  - **UPDATE:** Three-channel recruitment campaign now active (see [P1 Physical Validation Outreach Campaign](#p1-physical-validation-outreach-campaign-active) above). GitHub Issue #278 created; direct outreach message preparedfor NightHawkInLight specifically. Awaiting external participant engagement—not engineering bottleneck but human collaboration for physicalvalidation.
 - **Item #4 (a15-target class):** BLOCKED needing coder seat live + dispatch cycle proven once.
 - **Items #1-3, #5-6:** SEEDED/PARKED but not blocking core verification functionality.
 
-The bottleneck isn't engineering—it's human collaboration for physical validation.
+The bottleneck isn'tengineering—it'shuman collaborationfor physicalvalidation. Digital infrastructure ready; needsomeone withmaterial accessrun experiments.
 
 ---
 
@@ -150,6 +151,54 @@ Every physical claim is testable with consumer instruments under $500:
 | P5 | Collector instantaneous thermal efficiency at 77°C outlet lies in 40–50% band | Pyranometer, ΔT measurement, mass flow |
 
 Negative results published identically to positive ones. Disproving a weak assumption moves the commons forward just as fast as confirming a strong one.
+
+---
+
+## P1 Physical Validation Outreach Campaign (Active)
+
+**Status:** Three-channel recruitment initiated for external participant engagement. See [Issue #278](https://github.com/jesseray718/openroot/issues/278).
+
+### Why This Matters
+
+The entire digital verification infrastructure existsto serve **one ultimate purpose**: enablingindependent replication of physical aerocement claims by peopleoutside maintainer's controlboundary. Without third-party empirical confirmation, allthermal/energy figures remain OPERATOR-ASSERTED hypotheses regardless howsophisticated hash-chaining infrastructure supports them cryptographically.
+
+We're specifically seeking NightHawkInLight (YouTube creator documenting thixotropic open-cell aerocement methodology) to run actual mixing/permeability testsusing our structured receipttemplate schema because:
+
+1. His documented workmatches exactlywhat we've encoded as provenance anchor in guide catalog (`docs/visual_guides/aerocement_opencell_p1_guide.json` line 56 explicitly cites his methodology)
+2. Hands-on experiencewith critical aeration point control, foam stability window determination makes him uniquely qualified eitherconfirm orfalsify reproducibilityclaims
+3. Zero obligation modelmeans negative findingscarry samecryptographic weightaspositive ones—both advancecollective knowledge equallywhether throughvalidation OR refutation
+
+### What We Provide
+
+- Complete reproducible protocol (`benefit_extractor_v0.py aerocement-opencell-p1`) including equipment_log_template fields forrecording gel phase masses/volumes, whip RPM/paddle geometry/duration to critical yield
+- Structured JSON receipt template (`receipts/p1_receipt_template.json`) capturing cure densitymeasurements at 24h/72h/7d intervals + permeabilitytest method selection + counter-case slot enforcing honest epistemic discipline
+- Verification chain infrastructure: once filled receipt hashed into meta-mesh genesis root → creates sealed query record linking empiricalresult todigital provenancegraph → enables anyone(including skeptics) independently re-validate without trustingoriginal operator claimalone
+
+### Defensive Guard Against Template Confusion
+
+All automated processing scripts mustuse `tools/receipt_filter.py` before scanning receipts directory preventing unvalidated templatesfrom beingmistakenforempirical measurements:
+
+```python
+from receipt_filter import filter_receipts
+
+valid_receipts = filter_receipts('receipts/')
+for path in valid_receipts:
+    process_receipt(path)  # Only processes files passing three-layer validation
+```
+
+Three-layerdefense: filenamepattern check(PROVISIONAL_DRAFT / TEMPLATE_ONLY), statusfield marker detection(_status contains PROVISIONAL/DRAFT/TEMPLATE tokens), nullmeasurementverification requiringfilled xanthan_gm AND permeability_test.methodfields before consideringfile validated.
+
+### Quick Start for Potential Participants
+
+```bash
+git clone https://github.com/jesseray718/openroot.git
+cd openroot
+python3 tools/benefit_extractor_v0.py aerocement-opencell-p1 | tee my_experiment_notes.txt
+# Follow steps literally...fill receipts/nighthawk_studio_p1_receipt_PROVISIONAL_DRAFT.json 
+# with real numbers—not estimates...hash resultvia providedverifier script...submit PRagainst mainbranchunder contributions/nighthawk-validation/
+```
+
+No editorialchanges requested—onlymathematical consistencychecks duringreview process. The architectureenables participationwithout requiringpermission/approvalworkflow bottlenecksslowing organicgrowth cycles.
 
 ---
 
