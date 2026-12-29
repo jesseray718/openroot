@@ -211,7 +211,7 @@ def show_status():
 
 
 def withdraw_submission():
-    """Remove most recent staged bundle (undo preparation step)."""
+    """Remove most recent staged bundle."""
     staging_dir = LOCAL_STATE + "staging/"
     if not os.path.exists(staging_dir):
         print("Nothing to withdraw. No staged bundles exist.")
@@ -224,7 +224,7 @@ def withdraw_submission():
     
     latest = staged_files[-1]
     os.remove(staging_dir + latest)
-    print("Withdrawn: ***")
+    print("Withdrawn: " + latest)
     print("Local chain unchanged. Can re-prepare anytime desired.")
 
 
@@ -246,6 +246,6 @@ if __name__ == "__main__":
         success = cmd_map[args[0]]()
         sys.exit(0 if success else 1)
     else:
-        print("Unknown command: ***")
+        print("Unknown command: " + str(args[0]))
         print("Available commands: prepare / submit / status / withdraw")
         sys.exit(1)
