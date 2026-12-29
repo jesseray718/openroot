@@ -1,0 +1,10 @@
+# OpenRoot seal batch — 2026-12-28/29 golden concept mints + compound edges
+# Each line: sha256 of the named artifact (canonical form for OTS submission)
+4e880f4fc66db3b27c9ebe9c9f684146711b8c2648209db728a6a1dbcb4e6483  ~/openroot/pods/golden/agape-v1.pod.sqlite3
+f7e328e41c07f65600d39d95d8dc52c6a2bb91f912fb59d5cb849869c1d27c67  ~/openroot/pods/golden/synergistic-v1.pod.sqlite3
+de98790f9c5553c50cf7e7727ee439ae976e5bc06a1a55c27487087d68070ef2  ~/openroot/pods/golden/renaissance-v1.pod.sqlite3
+2737cb1c2b1a9c6226c68cb318458744faf64b43fd120d522f0524eeb173e16c  ~/openroot/pods/golden/synergistic_superlinear-v1.pod.sqlite3
+937d4f661a5e34fd96d01776bdf1031c180db98f88225b9ae8acc9df4ee10e92  compound_edge_agape_x_permaculture_v1.jsonl
+fde22c2fc725412347aa8327c037ac281066a51a20843eadf2683861a44e31f8  compound_edge_aerocement_x_thermal_v1.jsonl
+3626a39709f947f9d11a92df4471f49bf21b77e9d796f0584ce4cff67236fcf0  compound_edge_superlinear_x_cache_v1.jsonl
+a6f1742ab4026db24dec449d80a9d4df3e9554886d1350a53a96328b6d199aa0  scan_summary.json
