@@ -1,0 +1,16 @@
+{
+  "component_hash_count": 71,
+  "description": "Universal semantic crypto payload enabling unlimited forkability from shared cryptographic roots",
+  "generated_utc": "2026-12-29T12:41:52.802377+00:00",
+  "invariants": [
+    "All descendants MUST preserve parent's record_sha256 in their prev_hash field",
+    "Schema customization allowed ONLY through explicit extension fields prefixed 'fork_'",
+    "Disagreement branches marked with fork_branch_point pointing to common ancestor hash",
+    "No mutation of inherited fields - append-only semantics enforced cryptographically",
+    "Any node may independently verify full ancestry chain without trusting intermediate nodes"
+  ],
+  "maintainer_node": "optiplex3060-primary",
+  "merkle_root_all_components": "632428e3a965e02e134b8aa4151570d96fd8e69080bf2fb68b49b736d68a34ef",
+  "schema": "meta_mesh_genesis_root_v1",
+  "total_components_at_root": 98
+}
