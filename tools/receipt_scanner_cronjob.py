@@ -12,6 +12,10 @@ FILTER_TOOL = REPO / "tools" / "receipt_filter.py"
 RECEIPTS_DIR = REPO / "receipts"
 
 
+MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024  # 10MB DoS prevention limit
+ALLOWED_RECEIPT_PATTERNS = ["*receipt*.json"]  # Allowlist glob patterns only
+
+
 def canonical(obj):
     return json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
 
@@ -19,6 +23,29 @@ def canonical(obj):
 def sha_text(text):
     import hashlib
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def validate_input_safety(file_path):
+    """Check size limits, symlink protection, immutable path verification before processing."""
+    try:
+        stat_info = os.stat(file_path)
+        if stat_info.st_size > MAX_FILE_SIZE_BYTES:
+            msg = "File exceeds maximum allowed size (" + str(stat_info.st_size) + " > " + str(MAX_FILE_SIZE_BYTES) + ")"
+            return False, msg
+        if os.path.islink(file_path):
+            return False, "Symlink rejected — potential path traversal attack vector"
+        resolved_path = Path(file_path).resolve()
+        expected_base = RECEIPTS_DIR.resolve()
+        if not str(resolved_path).startswith(str(expected_base)):
+            return False, "Path outside allowed directory tree: " + str(resolved_path)
+        return True, None
+    except Exception as e:
+        return False, "Safety validation error: " + str(e)
+
+
+def deterministic_sort(files):
+    """Ensure output order independent filesystem glob iteration variance."""
+    return sorted(files, key=lambda p: p.name.lower())
 
 
 def validate_receipt_integrity(receipt_path):
