@@ -65,8 +65,9 @@ def cmd_init(args):
         "node_id": f"{platform.node()}-sovereign-seed",
         "record_sha256": ""
     }
-    blob = canonical(seed_record)
-    seed_record["record_sha256"] = sha_text(blob)
+    # Canonical form: hash body excluding record_sha256 itself (matches publisher/verifier)
+    body_for_hash = {k: v for k, v in seed_record.items() if k != "record_sha256"}
+    seed_record["record_sha256"] = sha_text(canonical(body_for_hash))
     
     with open(LOCAL_STATE + "local_chain.jsonl", "w") as cf:
         cf.write(canonical(seed_record) + "\n")
