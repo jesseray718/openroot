@@ -6046,3 +6046,15 @@
 20261229_060834|P10|models=2 verdict_types=2 scripts=405
 20261229_060834|P11|holds=5 borderline=1 quarantine_dirs=0
 20261229_060834|P12|head=95376f35 rollback_tags=48
+20261229_070838|P1|mem_pct=14.0 disk_pct=36 load=0.60 ollama=up
+20261229_070838|P2|warm_models=2 fts_excerpts=0
+20261229_070838|P3|pending=0 graded=47 pass=0 hold=5 fail=42
+20261229_070838|P4|errs_blocked=5
+20261229_070838|P5|local_models=2 debate_entries=47
+20261229_070838|P6|dupes=0 total=47 graded=47
+20261229_070838|P7|schema=49ba22964598 patterned_commits=0
+20261229_070838|P8|fts=0 log_feed=47 joined=0
+20261229_070838|P9|tiny_3b=1 small_7b=0 other=1
+20261229_070838|P10|models=2 verdict_types=2 scripts=405
+20261229_070838|P11|holds=5 borderline=1 quarantine_dirs=0
+20261229_070838|P12|head=4c688a28 rollback_tags=49
