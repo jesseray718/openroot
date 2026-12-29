@@ -1,0 +1,21 @@
+{
+  "bundle_name": "community_wealth_regeneration_v1",
+  "categories_covered": 10,
+  "community_payback": "<1 year typical",
+  "files_created": [
+    "/tmp/community_wealth_regeneration_matrix.json",
+    "/tmp/community_wealth_regeneration_summary.md"
+  ],
+  "global_payback": "<1 month",
+  "regenerative_build_estimate_usd": [
+    200000000,
+    800000000
+  ],
+  "schema": "wealth_regeneration_receipt_v1",
+  "timestamp_utc": "2026-12-29T03:14:34.517345+00:00",
+  "total_annual_extraction_usd": [
+    26000000000000,
+    45000000000000
+  ],
+  "verification_status": "COMPLETE"
+}
