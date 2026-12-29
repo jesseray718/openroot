@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#fffaf0"/>
+  
+  <!-- Too runny (WRONG) -->
+  <g transform="translate(50,80)">
+    <ellipse cx="100" cy="100" rx="80" ry="40" fill="#b0c4de" stroke="#4682b4" stroke-width="3" opacity="0.7"/>
+    <path d="M 20,100 Q 10,130 30,150 Q 50,170 80,160 Q 60,140 70,120" fill="#87ceeb" opacity="0.5"/>
+    <text x="100" y="200" text-anchor="middle" font-size="16" fill="#c00" font-weight="bold">TOO RUNNY</text>
+    <text x="100" y="220" text-anchor="middle" font-size="12" fill="#666">Drips off spoon</text>
+    <circle cx="100" cy="250" r="15" fill="none" stroke="#c00" stroke-width="3"/>
+    <line x1="90" y1="240" x2="110" y2="260" stroke="#c00" stroke-width="3"/>
+  </g>
+  
+  <!-- Correct consistency (peanut butter) -->
+  <g transform="translate(300,80)">
+    <ellipse cx="100" cy="100" rx="70" ry="35" fill="#d2b48c" stroke="#8b7355" stroke-width="4"/>
+    <ellipse cx="100" cy="95" rx="50" ry="20" fill="#c4a76c" opacity="0.6"/>
+    <text x="100" y="190" text-anchor="middle" font-size="16" fill="#2e8b57" font-weight="bold">CORRECT</text>
+    <text x="100" y="210" text-anchor="middle" font-size="12" fill="#666">Holds shape on spoon</text>
+    <circle cx="100" cy="240" r="15" fill="none" stroke="#2e8b57" stroke-width="3"/>
+    <polyline points="92,240 98,248 110,232" fill="none" stroke="#2e8b57" stroke-width="3"/>
+  </g>
+  
+  <!-- Too dry/crumbly (WRONG) -->
+  <g transform="translate(550,80)">
+    <g opacity="0.8">
+      <circle cx="60" cy="80" r="8" fill="#deb887"/>
+      <circle cx="90" cy="70" r="6" fill="#d2b48c"/>
+      <circle cx="120" cy="85" r="7" fill="#c4a76c"/>
+      <circle cx="75" cy="110" r="5" fill="#deb887"/>
+      <circle cx="105" cy="105" r="8" fill="#d2b48c"/>
+      <circle cx="130" cy="115" r="6" fill="#c4a76c"/>
+      <circle cx="85" cy="135" r="7" fill="#deb887"/>
+      <circle cx="115" cy="130" r="5" fill="#d2b48c"/>
+    </g>
+    <text x="100" y="200" text-anchor="middle" font-size="16" fill="#c00" font-weight="bold">TOO DRY</text>
+    <text x="100" y="220" text-anchor="middle" font-size="12" fill="#666">Crumbles apart</text>
+    <circle cx="100" cy="250" r="15" fill="none" stroke="#c00" stroke-width="3"/>
+    <line x1="90" y1="240" x2="110" y2="260" stroke="#c00" stroke-width="3"/>
+  </g>
+  
+  <!-- Instruction arrow pointing to correct middle option -->
+  <path d="M 400,320 L 400,360 L 380,340 M 400,360 L 420,340" 
+        fill="none" stroke="#2e8b57" stroke-width="4"/>
+  <text x="400" y="385" text-anchor="middle" font-size="14" fill="#2e8b57" font-weight="bold">AIM FOR THIS</text>
+</svg>

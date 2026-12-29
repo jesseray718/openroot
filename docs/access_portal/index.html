@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenRoot Access Portal</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh}
+.btn{display:block;width:90%;max-width:400px;margin:20px auto;padding:24px 32px;border:none;border-radius:16px;font-size:22px;font-weight:bold;cursor:pointer;text-align:center;line-height:1.4}
+.btn:active{transform:scale(0.97)}
+.btn-primary{background:#4ade80;color:#000}
+.btn-secondary{background:#374151;color:#e5e7eb}
+header{background:linear-gradient(135deg,#1a1a2e,#16213e);padding:20px;text-align:center;border-bottom:3px solid #4ade80}
+header h1{color:#4ade80;font-size:28px;margin-bottom:8px}
+main{padding:20px;max-width:600px;margin:0 auto}
+.step-card{background:#1a1a2e;border-radius:20px;padding:30px;margin:20px 0;border-left:6px solid #4ade80;min-height:300px;position:relative}
+.step-number{position:absolute;top:-15px;left:20px;background:#4ade80;color:#000;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:bold}
+.step-audio-text{font-size:20px;line-height:1.8;margin-top:20px;color:#d1d5db}
+.diagram-container{background:#fff;border-radius:12px;padding:15px;margin:20px 0;text-align:center;min-height:200px;display:flex;align-items:center;justify-content:center}
+.audio-controls{display:flex;justify-content:center;gap:16px;margin:20px 0}
+.audio-btn{width:70px;height:70px;border-radius:50%;border:none;font-size:32px;cursor:pointer}
+.play-btn{background:#4ade80;color:#000}
+.pause-btn{background:#f59e0b;color:#000}
+.repeat-btn{background:#8b5cf6;color:white}
+.progress-bar{width:100%;height:12px;background:#374151;border-radius:6px;overflow:hidden;margin:20px 0}
+.progress-fill{height:100%;background:linear-gradient(90deg,#4ade80,#22c55e);transition:width .3s ease;border-radius:6px}
+.nav-arrows{display:flex;justify-content:space-between;align-items:center;margin:20px 0}
+.btn-nav{background:#1e40af;color:white;width:60px;height:60px;padding:0;border-radius:50%;font-size:28px}
+</style>
+</head>
+<body>
+<header><h1>&#x1F30D; OpenRoot Access</h1><p>Voice-Guided Appropriate Technology - No Reading Required</p></header>
+<main id="main-content"></main>
+<script>
+var GUIDES = {
+  "shelter-f1": {
+    title: "Emergency Shelter Build",
+    estimated_minutes: 6,
+    steps: [
+      {num: 1, audio: "Step one Gather your materials You need twenty cardboard squares each side by four inches wide One bag of cement powder One bag of sand A bucket for mixing Water nearby", visual: "material_sorting_chart"},
+      {num: 2, audio: "Step two Lay out the squares on flat ground in a circle pattern Count aloud as you place them one two three up to twenty Each square touches its neighbors at edges only not overlapping", visual: "base_layout_top_view"},
+      {num: 3, audio: "Step three Mix cement and sand together in dry state before adding water Ratio is one part cement to three parts sand Stir until color looks uniform grey throughout mixture", visual: "mixing_ratio_diagram"},
+      {num: 4, audio: "Step four Add water slowly while continuing to stir Mixture should feel like thick peanut butter not runny soup nor crumbly dry pile Test by squeezing small ball holds shape without dripping", visual: "consistency_check"},
+      {num: 5, audio: "Step five Press ferro-cement mixture into gaps between cardboard squares using hands or spoon Fill completely but do not overflow beyond edges Smooth surface level with top of cardboard", visual: "gap_filling_process"},
+      {num: 6, audio: "Step six Let mixture set undisturbed for thirty minutes minimum Do not touch move bump shake during this waiting period Come back after time passed completed", visual: "waiting_period_indicator"},
+      {num: 7, audio: "Step seven Turn entire structure upside carefully onto prepared hard surface underneath Cardboard sides now facing down become foundation base Ferro-cement filled gaps now support weight from above", visual: "turning_over_instruction"},
+      {num: 8, audio: "Step eight Apply additional ferro-cement coating over exposed cardboard surfaces visible from new upward position Cover completely seal all edges protect against moisture ingress", visual: "coating_application_pattern"},
+      {num: 9, audio: "Step nine Allow final curing period twenty-four hours before use during cool weather seventy-two hours hot humid climate faster drying requires more protection time", visual: "cure_timer_visual"},
+      {num: 10, audio: "Build complete congratulations successful emergency shelter constructed without reading single word requiring only listening watching touching building verify completion status ask helper confirm steps followed correctly sound good proceed next phase installation door window ventilation openings cut according preferred layout configuration chosen individually based local environmental conditions needs preferences", visual: "completed_shelter_example"}
+    ]
+  }
+};
+
+var currentGuide = null, currentStepIndex = 0;
+var speechSynthesisAvailable = ("speechSynthesis" in window);
+
+function speakText(text, rate) {
+  if (!speechSynthesisAvailable) return false;
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text);
+  u.rate = rate || 0.9;
+  u.pitch = 1.0;
+  u.volume = 1.0;
+  speechSynthesis.speak(u);
+  return true;
+}
+
+function stopSpeech() {
+  if (speechSynthesisAvailable) speechSynthesis.cancel();
+}
+
+function renderGuideSelection() {
+  var m = document.getElementById("main-content");
+  var h = '<h2 style="text-align:center;margin-bottom:30px;color:#4ade80">Choose Your Guide</h2>';
+  for (var id in GUIDES) {
+    var g = GUIDES[id];
+    h += '<button class="btn btn-primary" onclick="startGuide(\'' + id + '\')">' 
+       + g.title + '<br><small style="font-weight:normal;font-size:14px">' 
+       + g.steps.length + ' steps ~ ' + g.estimated_minutes + ' min</small></button>';
+  }
+  m.innerHTML = h;
+}
+
+function startGuide(id) {
+  currentGuide = GUIDES[id];
+  currentStepIndex = 0;
+  renderCurrentStep();
+}
+
+function renderCurrentStep() {
+  if (!currentGuide) return;
+  var step = currentGuide.steps[currentStepIndex];
+  var total = currentGuide.steps.length;
+  var pct = ((currentStepIndex + 1) / total) * 100;
+  var m = document.getElementById("main-content");
+  
+  var navPrev = currentStepIndex === 0 ? 'disabled style="opacity:.3"' : '';
+  var navNext = currentStepIndex === total - 1 ? 'disabled style="opacity:.3"' : '';
+  
+  var h = '<div class="progress-bar"><div class="progress-fill" style="width:' + pct + '%"></div></div>'
+        + '<div class="nav-arrows">'
+        + '<button class="audio-btn btn-nav" onclick="prevStep()" ' + navPrev + '>\\u2B05</button>'
+        + '<span style="color:#9ca3af;font-size:14px">Step ' + (currentStepIndex+1) + '/' + total + '</span>'
+        + '<button class="audio-btn btn-nav" onclick="nextStep()" ' + navNext + '>\\u27A1</button>'
+        + '</div>'
+        + '<div class="step-card">'
+        + '<div class="step-number">' + step.num + '</div>'
+        + '<div class="diagram-container"><div style="color:#666;padding:40px;text-align:center">'
+        + '<div style="font-size:48px;margin-bottom:10px">\\u{1F5BC}</div>'
+        + '<div>Diagram: ' + step.visual + '.svg</div>'
+        + '</div></div>'
+        + '<div class="step-audio-text">' + step.audio + '</div>'
+        + '</div>'
+        + '<div class="audio-controls">'
+        + '<button class="audio-btn play-btn" onclick="speakCurrentStep()" title="Play">\\u25B6</button>'
+        + '<button class="audio-btn pause-btn" onclick="stopSpeech()" title="Stop">\\u23F8</button>'
+        + '<button class="audio-btn repeat-btn" onclick="repeatLastInstruction()" title="Repeat">\\u{1F501}</button>'
+        + '</div>';
+  
+  m.innerHTML = h;
+  if (speechSynthesisAvailable) setTimeout(function(){ speakText(step.audio); }, 500);
+}
+
+function speakCurrentStep() {
+  if (currentGuide && currentStepIndex >= 0) speakText(currentGuide.steps[currentStepIndex].audio);
+}
+
+function repeatLastInstruction() {
+  if (currentGuide && currentStepIndex >= 0) speakText(currentGuide.steps[currentStepIndex].audio);
+}
+
+function nextStep() {
+  if (currentGuide && currentStepIndex < currentGuide.steps.length - 1) {
+    currentStepIndex++;
+    renderCurrentStep();
+  } else if (currentGuide) {
+    showCompletionScreen();
+  }
+}
+
+function prevStep() {
+  if (currentStepIndex > 0) {
+    currentStepIndex--;
+    renderCurrentStep();
+  }
+}
+
+function showCompletionScreen() {
+  document.getElementById("main-content").innerHTML = 
+    '<div style="text-align:center;padding:40px">'
+    + '<div style="font-size:80px;margin-bottom:20px">\\u{1F389}</div>'
+    + '<div style="font-size:24px;color:#4ade80;margin-bottom:30px;line-height:1.6">'
+    + 'BUILD COMPLETE!<br><br>Congratulations.<br><br>'
+    + 'You constructed this shelter successfully<br>without reading a single word.</div>'
+    + '<button class="btn btn-secondary" onclick="renderGuideSelection()">Choose Another Guide</button>'
+    + '</div>';
+  if (speechSynthesisAvailable) {
+    speakText("Congratulations Build complete You constructed this shelter successfully without reading a single word");
+  }
+}
+
+document.addEventListener("keydown", function(e) {
+  if (!currentGuide) return;
+  switch(e.key) {
+    case "ArrowRight": case " ": e.preventDefault(); nextStep(); break;
+    case "ArrowLeft": e.preventDefault(); prevStep(); break;
+    case "r": case "R": e.preventDefault(); repeatLastInstruction(); break;
+    case "Escape": e.preventDefault(); renderGuideSelection(); break;
+  }
+});
+
+renderGuideSelection();
+</script>
+</body>
+</html>

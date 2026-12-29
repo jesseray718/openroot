@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f5f5dc"/>
+  
+  <!-- Title area with icon -->
+  <circle cx="400" cy="50" r="30" fill="#4a7c59" stroke="#2d5a3f" stroke-width="3"/>
+  <text x="400" y="58" text-anchor="middle" font-size="24" fill="white">&#x1F4E6;</text>
+  
+  <!-- Cardboard squares (brown/tan colored) -->
+  <g transform="translate(100,150)">
+    <rect x="0" y="0" width="80" height="80" fill="#c4a76c" stroke="#8b6914" stroke-width="3" rx="5"/>
+    <text x="40" y="50" text-anchor="middle" font-size="20" fill="#5c4a1f">20x</text>
+    <text x="40" y="100" text-anchor="middle" font-size="14" fill="#333">CARDBOARD</text>
+    <text x="40" y="115" text-anchor="middle" font-size="12" fill="#666">4 inch squares</text>
+  </g>
+  
+  <!-- Cement bag (grey/white) -->
+  <g transform="translate(300,150)">
+    <rect x="0" y="0" width="100" height="120" fill="#e8e8e8" stroke="#999" stroke-width="3" rx="8"/>
+    <rect x="10" y="10" width="80" height="30" fill="#ddd" rx="3"/>
+    <text x="50" y="30" text-anchor="middle" font-size="14" fill="#555">CEMENT</text>
+    <text x="50" y="75" text-anchor="middle" font-size="16" fill="#333">1 BAG</text>
+    <text x="50" y="140" text-anchor="middle" font-size="12" fill="#666">Powder form</text>
+  </g>
+  
+  <!-- Sand pile (yellow/tan) -->
+  <g transform="translate(500,150)">
+    <polygon points="50,0 100,120 0,120" fill="#d4b896" stroke="#8b7355" stroke-width="3"/>
+    <text x="50" y="80" text-anchor="middle" font-size="16" fill="#5c4a1f">SAND</text>
+    <text x="50" y="140" text-anchor="middle" font-size="12" fill="#666">3 parts sand per 1 cement</text>
+  </g>
+  
+  <!-- Bucket (blue) -->
+  <g transform="translate(200,350)">
+    <ellipse cx="50" cy="20" rx="45" ry="15" fill="#4682b4" stroke="#2c5aa0" stroke-width="3"/>
+    <path d="M 5,20 Q 5,100 50,100 Q 95,100 95,20" fill="#5f9ea0" stroke="#2c5aa0" stroke-width="3"/>
+    <text x="50" y="65" text-anchor="middle" font-size="14" fill="white">BUCKET</text>
+    <text x="50" y="125" text-anchor="middle" font-size="12" fill="#666">For mixing</text>
+  </g>
+  
+  <!-- Water droplet (blue transparent) -->
+  <g transform="translate(550,350)">
+    <path d="M 50,10 Q 70,40 70,70 Q 70,100 50,110 Q 30,100 30,70 Q 30,40 50,10 Z" 
+          fill="#87ceeb" stroke="#4682b4" stroke-width="3" opacity="0.8"/>
+    <text x="50" y="75" text-anchor="middle" font-size="14" fill="#1a5276">WATER</text>
+    <text x="50" y="130" text-anchor="middle" font-size="12" fill="#666">Clean water nearby</text>
+  </g>
+  
+  <!-- Ratio indicator at bottom -->
+  <g transform="translate(100,500)">
+    <rect x="0" y="0" width="600" height="60" fill="#fffacd" stroke="#daa520" stroke-width="2" rx="10"/>
+    <text x="300" y="25" text-anchor="middle" font-size="16" fill="#8b4513" font-weight="bold">MIXING RATIO:</text>
+    <circle cx="100" cy="40" r="15" fill="#e8e8e8" stroke="#999" stroke-width="2"/>
+    <text x="100" y="46" text-anchor="middle" font-size="12" fill="#333">1</text>
+    <text x="140" y="46" font-size="18" fill="#333">+</text>
+    <circle cx="180" cy="40" r="15" fill="#d4b896" stroke="#8b7355" stroke-width="2"/>
+    <text x="180" y="46" text-anchor="middle" font-size="12" fill="#333">3</text>
+    <text x="220" y="46" font-size="18" fill="#333">= CEMENT : SAND ratio</text>
+  </g>
+</svg>
