@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/pytestenv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/jesse/src/openroot-product
+configfile: pyproject.toml
+collecting ... collected 7 items
+
+tests/test_core.py::test_carnot_exact PASSED                             [ 14%]
+tests/test_core.py::test_carnot_invalid PASSED                           [ 28%]
+tests/test_core.py::test_dispatch_stirling_positive PASSED               [ 42%]
+tests/test_core.py::test_unknown_endpoint PASSED                         [ 57%]
+tests/test_core.py::test_uplift_lifts_bottom_first PASSED                [ 71%]
+tests/test_core.py::test_contributor_reward_capped PASSED                [ 85%]
+tests/test_core.py::test_gini_bounds PASSED                              [100%]
+
+============================== 7 passed in 0.02s ===============================

@@ -1,0 +1,47 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/pytestenv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/jesse/src/openroot-product
+configfile: pyproject.toml
+collecting ... collected 7 items
+
+tests/test_core.py::test_carnot_exact FAILED                             [ 14%]
+tests/test_core.py::test_carnot_invalid FAILED                           [ 28%]
+tests/test_core.py::test_dispatch_stirling_positive PASSED               [ 42%]
+tests/test_core.py::test_unknown_endpoint PASSED                         [ 57%]
+tests/test_core.py::test_uplift_lifts_bottom_first PASSED                [ 71%]
+tests/test_core.py::test_contributor_reward_capped PASSED                [ 85%]
+tests/test_core.py::test_gini_bounds FAILED                              [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_carnot_exact _______________________________
+
+    def test_carnot_exact():
+>       assert core.carnet_from_c(127, 27) == 0.25
+               ^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'openroot_product.core' has no attribute 'carnet_from_c'. Did you mean: 'carnot_from_c'?
+
+tests/test_core.py:5: AttributeError
+_____________________________ test_carnot_invalid ______________________________
+
+    def test_carnot_invalid():
+>       with pytest.raises(ValueError): core.carnet_from_c(20, 30)
+                                        ^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'openroot_product.core' has no attribute 'carnet_from_c'. Did you mean: 'carnot_from_c'?
+
+tests/test_core.py:8: AttributeError
+_______________________________ test_gini_bounds _______________________________
+
+    def test_gini_bounds():
+        assert gini([]) == 0.0
+        assert gini([5, 5, 5]) == 0.0
+>       assert gini([0, 100]) > 0.9
+E       assert 0.5 > 0.9
+E        +  where 0.5 = gini([0, 100])
+
+tests/test_core.py:36: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_core.py::test_carnot_exact - AttributeError: module 'openro...
+FAILED tests/test_core.py::test_carnot_invalid - AttributeError: module 'open...
+FAILED tests/test_core.py::test_gini_bounds - assert 0.5 > 0.9
+========================= 3 failed, 4 passed in 0.02s ==========================
