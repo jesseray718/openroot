@@ -1,0 +1,286 @@
+{
+ "checks": [
+  {
+   "check": "cascade[bottom-first] conservation(sum(alloc)==supply)",
+   "pass": true,
+   "detail": "max_err=3.55e-15"
+  },
+  {
+   "check": "cascade[bottom-first] cap never broken (floor<=CAP)",
+   "pass": true,
+   "detail": "violations=0"
+  },
+  {
+   "check": "cascade[bottom-first] no negative alloc / no floor decrease",
+   "pass": true,
+   "detail": "violations=0"
+  },
+  {
+   "check": "cascade[bottom-first] min floor lifted above init (0.02)",
+   "pass": true,
+   "detail": "final_min=1.0000"
+  },
+  {
+   "check": "cascade[equal] conservation(sum(alloc)==supply)",
+   "pass": true,
+   "detail": "max_err=1.78e-15"
+  },
+  {
+   "check": "cascade[equal] cap never broken (floor<=CAP)",
+   "pass": true,
+   "detail": "violations=0"
+  },
+  {
+   "check": "cascade[equal] no negative alloc / no floor decrease",
+   "pass": true,
+   "detail": "violations=0"
+  },
+  {
+   "check": "cascade[equal] min floor lifted above init (0.02)",
+   "pass": true,
+   "detail": "final_min=1.0000"
+  },
+  {
+   "check": "cascade[merit-top] conservation(sum(alloc)==supply)",
+   "pass": true,
+   "detail": "max_err=3.55e-15"
+  },
+  {
+   "check": "cascade[merit-top] cap never broken (floor<=CAP)",
+   "pass": true,
+   "detail": "violations=0"
+  },
+  {
+   "check": "cascade[merit-top] no negative alloc / no floor decrease",
+   "pass": true,
+   "detail": "violations=0"
+  },
+  {
+   "check": "cascade[merit-top] min floor lifted above init (0.02)",
+   "pass": true,
+   "detail": "final_min=1.0000"
+  },
+  {
+   "check": "cascade doctrine: bottom-first cum_welfare >= others @ defaults",
+   "pass": true,
+   "detail": "{\"bottom-first\": 258.39, \"equal\": 258.39, \"merit-top\": 258.39}"
+  },
+  {
+   "check": "sweep: merit-top conservation under rfraction variation",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "sweep: cap holds under all parameterizations",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "sweep: rf=1.0 flow-through welfare >= rf=0 (doctrine direction)",
+   "pass": true,
+   "detail": "rf0=258.393 rf1=258.393"
+  },
+  {
+   "check": "dist[baseline] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=945.4000 legacy=54.6 undist=0.0 pool=1000.0"
+  },
+  {
+   "check": "dist[baseline] gini drops (uplift-first doctrine)",
+   "pass": true,
+   "detail": "0.489 -> 0.3098"
+  },
+  {
+   "check": "dist[zero_pool] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=0.0000 legacy=0.0 undist=0.0 pool=0.0"
+  },
+  {
+   "check": "dist[zero_pool] no-op safe",
+   "pass": true,
+   "detail": "{'allocation': {'a': 0.0}, 'legacy_endowment': 0.0, 'undistributed': 0.0, 'uplift_spent': 0.0, 'gini_before': 0.0, 'gini_after': 0.0, 'speed_limit_gap': 0.0}"
+  },
+  {
+   "check": "dist[huge_pool] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=940000012.0000 legacy=59999988.0 undist=0.0 pool=1000000000.0"
+  },
+  {
+   "check": "dist[dominant_contributor] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=91.2000 legacy=8.8 undist=0.0 pool=100.0"
+  },
+  {
+   "check": "dist[dominant_contributor] 3x fairness brake holds",
+   "pass": true,
+   "detail": "top=19.92 avg=9.12"
+  },
+  {
+   "check": "dist[tiny_contrib_skew] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=1000.0000 legacy=0.0 undist=0.0 pool=1000.0"
+  },
+  {
+   "check": "dist[tiny_contrib_skew] gini drops (uplift-first doctrine)",
+   "pass": true,
+   "detail": "0.0 -> 0.0"
+  },
+  {
+   "check": "dist[dead_nodes] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=475.4000 legacy=24.6 undist=0.0 pool=500.0"
+  },
+  {
+   "check": "dist[dead_nodes] dead node receives nothing",
+   "pass": true,
+   "detail": "{'live': 475.4}"
+  },
+  {
+   "check": "dist[all_at_threshold] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=470.0000 legacy=30.0 undist=0.0 pool=500.0"
+  },
+  {
+   "check": "dist[negative_contrib] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=480.8000 legacy=19.2 undist=0.0 pool=500.0"
+  },
+  {
+   "check": "dist[empty_nodes] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=0.0000 legacy=50.0 undist=450.0 pool=500.0"
+  },
+  {
+   "check": "dist[empty_nodes] no crash, gap=0",
+   "pass": true,
+   "detail": "{'allocation': {}, 'legacy_endowment': 50.0, 'undistributed': 450.0, 'uplift_spent': 0.0, 'gini_before': 0.0, 'gini_after': 0.0, 'speed_limit_gap': 0}"
+  },
+  {
+   "check": "dist[single_node] accounting: sum(alloc)+legacy(+undistributed)==pool",
+   "pass": true,
+   "detail": "total=235.0000 legacy=15.0 undist=0.0 pool=250.0"
+  },
+  {
+   "check": "dist[uplift_priority] pool fully consumed by uplift when pool<deficit",
+   "pass": true,
+   "detail": "uplift=15.0 rich_alloc=0.0"
+  },
+  {
+   "check": "dist[contrib_weight=0] reward channel off",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "failures": [],
+ "notes": [
+  {
+   "note": "sweep table (merit-top)",
+   "rows": {
+    "rfraction=0.0": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 3.552713678800501e-15,
+     "final_min": 1.0
+    },
+    "rfraction=0.1": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 3.552713678800501e-15,
+     "final_min": 1.0
+    },
+    "rfraction=0.5": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 7.105427357601002e-15,
+     "final_min": 1.0
+    },
+    "rfraction=0.9": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 1.7763568394002505e-15,
+     "final_min": 1.0
+    },
+    "rfraction=1.0": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 3.552713678800501e-15,
+     "final_min": 1.0
+    },
+    "alpha=0.05": {
+     "welfare": 152.815,
+     "cap_err": 0,
+     "cons_err": 4.440892098500626e-16,
+     "final_min": 0.1721
+    },
+    "alpha=0.35": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 3.552713678800501e-15,
+     "final_min": 1.0
+    },
+    "alpha=1.0": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 0.0,
+     "final_min": 1.0
+    },
+    "alpha=5.0": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 0.0,
+     "final_min": 1.0
+    },
+    "cap=0.5": {
+     "welfare": 193.133,
+     "cap_err": 0,
+     "cons_err": 1.7763568394002505e-15,
+     "final_min": 0.5
+    },
+    "cap=1.0": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 3.552713678800501e-15,
+     "final_min": 1.0
+    },
+    "cap=10.0": {
+     "welfare": 488.651,
+     "cap_err": 0,
+     "cons_err": 5.684341886080802e-14,
+     "final_min": 10.0
+    },
+    "topology=(60, 'z', 10)": {
+     "welfare": 258.393,
+     "cap_err": 0,
+     "cons_err": 3.552713678800501e-15,
+     "final_min": 1.0
+    },
+    "topology=(0, 0, 100)": {
+     "welfare": 28.768,
+     "cap_err": 0,
+     "cons_err": 0.0,
+     "final_min": 1.0
+    },
+    "topology=(1, 1, 1)": {
+     "welfare": 4.893,
+     "cap_err": 0,
+     "cons_err": 1.1102230246251565e-16,
+     "final_min": 1.0
+    }
+   }
+  },
+  {
+   "note": "contrib_weight=0 case",
+   "legacy_endowment": 80.0,
+   "undistributed": 0.0,
+   "uplift_spent": 200.0,
+   "gini_before": 0.0,
+   "gini_after": 0.0,
+   "speed_limit_gap": 0.0,
+   "alloc": {
+    "a": 460.0,
+    "b": 460.0
+   }
+  }
+ ]
+}
+FAILURES: 0

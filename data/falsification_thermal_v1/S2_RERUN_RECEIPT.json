@@ -1,0 +1,39 @@
+{
+  "artifact": "S2 falsification rerun receipt",
+  "utc": "2026-12-31T18:17:19.662749+00:00",
+  "host": "optiplex3060",
+  "harness": {
+    "path": "/home/jesse/openroot/data/falsification_thermal_v1/s2_falsification_harness.py",
+    "sha256": "59a50a78769670f364ac7d02e3ce6d822582db7a27b3380813b72052db61a82f"
+  },
+  "checks": {
+    "total": 34,
+    "passed": 28,
+    "failed": 6,
+    "stdout_sha256": "1f5d6d29bd8d661c1a88d98806db5d701db095a7d4f89ee0078358f807e02cb5"
+  },
+  "inputs_sha256": {
+    "agape_cascade_v2.py": "285864fcc84ecf9bad8fdb3a755be5824ab3fec767e671624bc134fa744291fc",
+    "agape_distribution.product_LIVE": "405b82b41171759c0fbfbe92f8126d5b757034a2bb6647609c8640637e7fa476",
+    "agape_distribution.grok_variant": "2baae2f0b6a258643e004aeca9f485a3db7149705d6a1d098638accdf857aec7"
+  },
+  "baseline_run": {
+    "stdout_sha256": "978cf129ff56c57721568740e57e0591270090c5cdcc7a92b81ff12d2786fcca",
+    "artifacts": {
+      "cascade_report_default_params.md": "e1b3a46490dfc3d4954805189f885bfb33a79983b99328736688a5d6a9360aad",
+      "cascade_results_default_params.json": "f7f28b3bf36333881adc846d8b4b84a6c28512fe763b9724a7522d4bb1969947"
+    }
+  },
+  "findings_doc": {
+    "path": "/home/jesse/openroot/data/falsification_thermal_v1/S2_FALSIFICATION_RESULTS.md",
+    "sha256": "392a00e92ad361f5a03440a07851c17843b739b3fe168d2cd9b4cfdbdd847c16"
+  },
+  "verdict": "S2 demoted-to-simulation, marked DEFECTIVE-PENDING-FIX. Cap never broken in any sweep. Welfare inversion only at merit-top rf=1.0 via conservation leak F-A. Three confirmed defects F-A/F-B/F-C in product-lineage copies; grok variant passes A/C repros. Corpus claim \"tests prove inequality drops + cap holds\" (pod.db r32) RETRACTED for product copy pending fix.",
+  "defects": [
+    "F-A critical: merit-top flow-through leaks supply when bottom tier empty (err 3.5->31.5 W-units/gen scaling with rfraction)",
+    "F-B critical: uplift loop breaks on first above-threshold node; shipped test_core.py assertion fails against shipped module (poor=55.57 < 90 expected)",
+    "F-C high: 3x fairness brake illusory post-renormalization (measured 4.83x)",
+    "F-D info: grok/product lineages diverged; grok passes repros",
+    "F-E minor: literal $HOME path in agape_cascade_v2.py"
+  ]
+}

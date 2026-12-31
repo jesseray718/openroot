@@ -1,0 +1,5 @@
+[AGCA2V2] marginal ratio computed: 37.5x
+  bottom-first   min_floor=1.0 mean=1.0 welfare=258.39
+  equal          min_floor=1.0 mean=1.0 welfare=258.39
+  merit-top      min_floor=1.0 mean=1.0 welfare=258.39
+[REPORT] $HOME/openroot/workareas/cascade-20261231_121614/cascade_report.md

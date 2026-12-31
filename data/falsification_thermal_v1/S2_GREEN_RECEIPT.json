@@ -1,0 +1,51 @@
+{
+  "artifact": "S2 fixes postfix receipt \u2014 harness GREEN",
+  "utc": "2026-12-31T18:19:22.001347+00:00",
+  "host": "optiplex3060",
+  "fixes_applied": [
+    {
+      "id": "F-A",
+      "file": "/home/jesse/openroot/bin/agape_cascade_v2.py",
+      "change": "merit-top flow-through routed to lowest tier PRESENT (lo->mid->hi fallback); subtraction gated on recips non-empty; conservation exact at every rf"
+    },
+    {
+      "id": "F-B",
+      "file": "/home/jesse/src/openroot-product/openroot_product/agape_distribution.py",
+      "change": "uplift loop skips above-threshold nodes (continue) instead of break; positive deficits always processed"
+    },
+    {
+      "id": "F-C",
+      "file": "/home/jesse/src/openroot-product/openroot_product/agape_distribution.py",
+      "change": "3x fairness brake applied post-normalization via scale factor; unspent reward remainder flows to legacy/uniform"
+    },
+    {
+      "id": "ACC",
+      "file": "/home/jesse/src/openroot-product/openroot_product/agape_distribution.py",
+      "change": "explicit undistributed field; remaining zeroed after uniform channel; sum(alloc)+legacy+undistributed==pool"
+    }
+  ],
+  "patched_source_sha256": {
+    "agape_cascade_v2.py": "70494c3a00ded24aa22028f9d1d45eb863fb43788569151a72707e1e73f655b5",
+    "agape_distribution.product": "86802e9f695231cf5e35e55aef4d2ac2a31c8d4e164d619eb6423ee67f6adfe5"
+  },
+  "harness": {
+    "path": "/home/jesse/openroot/data/falsification_thermal_v1/s2_falsification_harness.py",
+    "sha256": "d36e3e482c39d76678a3a62a5ff7b5d32273e6870dadd344f903d7ec75eb3706",
+    "note": "one accounting-check line updated for new undistributed field (conservation semantics extended, not weakened)"
+  },
+  "green_run": {
+    "stdout": "/home/jesse/openroot/data/falsification_thermal_v1/s2_rerun_stdout_postfix.txt",
+    "sha256": "f47c222de81f790b37e2c1ea9213a400ff06feedf41cda8bd69b54816a9018ba",
+    "exit_code": 0,
+    "checks": 34,
+    "passed": 34,
+    "failed": 0
+  },
+  "repro_verification": {
+    "REPRO-A_uplift_first": "poor=120.56 >= 90 corpus-test threshold: PASS (was 55.57)",
+    "REPRO-C_fairness_brake": "top ratio 2.18x <= 3x: PASS (was 4.83x)",
+    "REPRO-F_A_conservation": "sum(alloc)==supply exact over 25 gens x rf {0,0.1,0.5,0.9,1.0}: PASS (was leak 3.5-31.5/gen)",
+    "welfare_direction": "rf=1.0 no longer inverts (258.39 == rf=0 baseline; saturation-neutral)"
+  },
+  "prior_artifacts_untouched": "S2_FALSIFICATION_RESULTS.md and S2_RERUN_RECEIPT.json retained verbatim as the failing-run record (append-only convention)"
+}

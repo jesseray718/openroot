@@ -1,0 +1,61 @@
+{
+  "artifact": "falsification_thermal_v1 rerun receipt",
+  "utc": "2026-12-31T18:12:59.753175+00:00",
+  "host": "optiplex3060",
+  "sweep_rerun": {
+    "script": "/home/jesse/openroot-vendor-cleanup-20261002/bin/thermal_balance_v63.py",
+    "runs": 2,
+    "exit_codes": [
+      1,
+      1
+    ],
+    "stdout_key_lines": [
+      "TARGET: >=264C air, >=4000W steam, MINIMAL complexity",
+      "Found 0 configs meeting targets",
+      "NO CONFIG MEETS TARGETS under audited physics."
+    ],
+    "determinism_check": "normalized stdout (timestamp line stripped) byte-identical via cmp: a.n == b.n -> True",
+    "interpretation": "Reproduces handoff claim: 0 swept configs deliver >=264C steam (pod.db artifact_fts rowid:71 PHYSICS DOCTRINE UPDATE)"
+  },
+  "sha256": {
+    "script_v63_vendor_cleanup": "3cdd17ac496dc0f2de937eb155664e26a1bcf0870d02e07908076ab5e8ad3335",
+    "script_v63_kai_intake": "3cdd17ac496dc0f2de937eb155664e26a1bcf0870d02e07908076ab5e8ad3335",
+    "frontier_v2_water_vendor_cleanup": "fd796fd180af42ebcd85304363c7f0b8cb8254e41fa0deec91f7aafdc955707a",
+    "frontier_v2_water_deploy_target": "fd796fd180af42ebcd85304363c7f0b8cb8254e41fa0deec91f7aafdc955707a",
+    "frontier_v1_vendor_cleanup": "c6004d6f657ee9452b92497fb569ba7f8e04a62af61e4b7799fd1fb4fd607cfd",
+    "rerun_stdout_run1": "c0f1fe34c737d375f6655a81cbae78ffc2a9dcbe1da3657acc8c4ec697f42dd3",
+    "rerun_stdout_run2": "c0f1fe34c737d375f6655a81cbae78ffc2a9dcbe1da3657acc8c4ec697f42dd3",
+    "determinism_normalized_a": "886279cd2443d5e5f63b9c4e7323cee925b37fa92b71b5736855a81da6588c67",
+    "determinism_normalized_b": "886279cd2443d5e5f63b9c4e7323cee925b37fa92b71b5736855a81da6588c67"
+  },
+  "paths": {
+    "script_v63_vendor_cleanup": "/home/jesse/openroot-vendor-cleanup-20261002/bin/thermal_balance_v63.py",
+    "script_v63_kai_intake": "/home/jesse/kai9000-intake-20261213/kai-sandbox/openroot/bin/thermal_balance_v63.py",
+    "frontier_v2_water_vendor_cleanup": "/home/jesse/openroot-vendor-cleanup-20261002/data/thermal_frontier_v2_water.json",
+    "frontier_v2_water_deploy_target": "/home/jesse/deploy_target/openroot/data/thermal_frontier_v2_water.json",
+    "frontier_v1_vendor_cleanup": "/home/jesse/openroot-vendor-cleanup-20261002/data/thermal_frontier_v1.json",
+    "rerun_stdout_run1": "/home/jesse/openroot/data/falsification_thermal_v1/rerun_v63_stdout.txt",
+    "rerun_stdout_run2": "/home/jesse/openroot/data/falsification_thermal_v1/rerun_v63_stdout_run2.txt",
+    "determinism_normalized_a": "/home/jesse/openroot/data/falsification_thermal_v1/a.n",
+    "determinism_normalized_b": "/home/jesse/openroot/data/falsification_thermal_v1/b.n"
+  },
+  "frontier_v2_water_reproducibility": {
+    "status": "BANKED-ONLY / GENERATOR-SOURCE-LOST",
+    "evidence": "grep for FRONTV2WATER/q_water_W across vendor-cleanup, kai9000-intake, deploy_target, sdcard-sync, corpus tidbits bin trees (2026-12-31): no .py/.sh producer found; string exists only inside the banked JSON",
+    "top1_config_in_banked_json": {
+      "n_ch": 16,
+      "n_p": 24,
+      "ch_d_cm": 30,
+      "chimney_m": 8,
+      "temp_C": 83.1,
+      "q_water_W": 15844,
+      "aperture_m2": 120,
+      "kwh_day_5sun": 79.2
+    }
+  },
+  "not_committed": "files written untracked; git commit intentionally not performed (awaiting operator direction)",
+  "protocol_doc": {
+    "path": "/home/jesse/openroot/data/falsification_thermal_v1/FALSIFICATION_PROTOCOL_v1.md",
+    "sha256": "e01ae54b11cebf661e8945ddc48715ccf1a8e369c257f7587e5be4a808644c02"
+  }
+}

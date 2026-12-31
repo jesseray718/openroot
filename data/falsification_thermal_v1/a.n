@@ -1,0 +1,14 @@
+==============================================================================
+  OPENROOT v6.3 — HONEST BALANCED SYSTEM (AUDITED)
+  Fix1 geometry | Fix2 real save | Fix3 sun-hours | Fix4 selectivity+glazing
+  
+==============================================================================
+
+  TARGET: >=264C air, >=4000W steam, MINIMAL complexity
+  FIX4: solar input x tau_cover=0.88; radiative loss eps=0.1
+  Steam HX: 200m finned-tube coil (20mm tubes + 15mm Al fins)
+
+  Found 0 configs meeting targets
+
+  NO CONFIG MEETS TARGETS under audited physics.
+  Options: relax MIN_STEAM, raise chimney, or add panels.
