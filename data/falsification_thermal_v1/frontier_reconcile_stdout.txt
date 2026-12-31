@@ -1,0 +1,5 @@
+cap=None: rows=5950 top10-exact-match=10/10 overall=PASS
+cap=341.0: rows=5464 top10-exact-match=10/10 overall=PASS
+cap=350.0: rows=5479 top10-exact-match=10/10 overall=PASS
+cap=300.0: rows=5362 top10-exact-match=10/10 overall=PASS
+cap=200.0: rows=4895 top10-exact-match=10/10 overall=PASS

@@ -1,0 +1,31 @@
+{
+  "artifact": "FRONTV2WATER generator reconstruction receipt",
+  "utc": "2026-12-31T18:22:21.309952+00:00",
+  "host": "optiplex3060",
+  "status": "RECONSTRUCTED \u2014 reconciled exact vs banked JSON, deterministic",
+  "method": {
+    "physics_source": "thermal_balance_v63.py (sha256 3cdd17ac...3335), compute_flow + pre-sweep constants extracted via AST; no main-body execution",
+    "grid": "identical to v63 sweep: n_ch range(4,41,4) x n_p range(8,25) x ch_d_cm [5,8,10,15,20,25,30] x chimney [6,8,10,12,15] = 5950 configs",
+    "formula_discovery": "q_water_W = flow_kgs * cp_air(1005) * (temp_C - sink_C=50) * eff(0.75); exact match on banked top1 (15844.0 W, diff +0.0); candidates solar_cap*eff and bare enthalpy rejected (+14382 / +5281 off)",
+    "derived_fields": "kwh_day_5sun = q*5/1000 (1dp); aperture_m2 = n_p*5; rounding conventions inferred and confirmed"
+  },
+  "reconciliation": {
+    "top10_exact_match": "10/10 under ALL hypotheses: cap=None, 341, 350, 300, 200 (frontier_reconcile_stdout.txt)",
+    "tolerances": {
+      "temp_C": 0.051,
+      "flow_kgs": 0.00051,
+      "q_water_W": 0.51,
+      "kwh_day_5sun": 0.051
+    },
+    "note": "top10 identity is cap-independent: no overshoot config reaches the q_water-sorted top10, so the original filter choice cannot be distinguished from the artifact alone \u2014 immaterial for reproduction"
+  },
+  "determinism": "two emits normalized-equal (timestamp stripped) -> DETERMINISTIC-NORMALIZED-EQUAL",
+  "sha256": {
+    "generator": "f5e264a510b28bcc677cab07fc08e77f6b62db206b4ec9cdf924985d48ad2a53",
+    "reconstructed_json": "e7e64385bbcd7e071176f8aa2c0b05c0dd07cdb5a0730dee2aea2528e570eae7",
+    "reconcile_stdout": "df1fb4ee18e083ee4981de6d293a9280be8dc619556afcc1072ffc15dda46850"
+  },
+  "what_this_upgrades": "PROTOCOL v1 F2 prerequisite satisfied at source level: the 15.8 kW / 79.2 kWh/day numbers are now REPRODUCIBLE-IN-SOURCE from audited v63 physics, closing the source-lost gap recorded in RERUN_RECEIPT.json.",
+  "what_this_does_not": "does NOT validate the physics itself \u2014 every number remains MODEL-PRIOR pending the physical test plan (F1/F2/F3 instrumentation). Stirling/water-target eff=0.75 and sink=50C are reconstructed metadata assumptions consistent with the banked JSON fields.",
+  "uncommitted": "new bank files left untracked pending operator direction (prior bank commit was 69468dfd)"
+}
