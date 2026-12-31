@@ -58,13 +58,18 @@ def allocate(nodes, s, policy, rfraction=0.10):
         tot = sum(c.values())
         for n in nodes:
             alloc[n["id"]] = s * c[n["id"]] / tot
-        # flow-through: rfraction of what the top got routes to bottom
+        # flow-through: rfraction of what the top got routes DOWN to the
+        # lowest tier PRESENT. FIX F-A (2026-12-31): never subtract flow
+        # unless every unit can be redistributed — the old code silently
+        # destroyed supply whenever the bottom tier emptied (conservation
+        # leak scaling with rfraction; welfare inverted at rf=1.0).
         hi_share = sum(alloc[n["id"]] for n in hi)
-        flown = hi_share * rfraction
+        recips = lo if lo else (mid if mid else hi)
+        flown = hi_share * rfraction if (recips and hi_share > 0) else 0.0
         for n in hi:
             alloc[n["id"]] -= (flown * alloc[n["id"]] / hi_share) if hi_share else 0
-        for n in lo:
-            alloc[n["id"]] += flown / max(len(lo), 1)
+        for n in recips:
+            alloc[n["id"]] += flown / max(len(recips), 1)
     return alloc
 
 def run(policy, gens=GENS):
