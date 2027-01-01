@@ -1,0 +1,153 @@
+{
+ "receipt": {
+  "derived_stream_ledger": {
+   "collector_loop": {
+    "Q_collected_kwh_day": 79.22,
+    "T_hx_out_C": 58.26,
+    "m_dot_kg_s": 0.636,
+    "sun_h": 5.0
+   },
+   "labyrinth_loop": {
+    "T_wetbulb_C": 24.51,
+    "T_supply_C": 25.56,
+    "w_in": 0.01411,
+    "w_out_adiabatic": 0.01793,
+    "eps_assumption": 0.9,
+    "Q_cold_product_kwh_day": 30.16,
+    "adiabatic_closure_latent_over_sensible": 0.983
+   },
+   "input_side": {
+    "water_evaporated_kg_day": 43.8,
+    "latent_input_kwh_day": 29.66,
+    "ground_temp_C_assumption": 13.0
+   }
+  },
+  "eia_baseline": {
+   "end_use_kwh_day": {
+    "space_heating": 26.17,
+    "water_heating": 11.29,
+    "ac": 5.63,
+    "refrigerators": 2.29,
+    "other": 16.26
+   },
+   "total_kwh_day": 61.64,
+   "electricity_kwh_day": 28.95,
+   "ac_thermal_at_cop35": 19.7,
+   "heat_demand_kwh_day": 37.46,
+   "unmatched_elec_kwh_day": 18.55,
+   "eia_total_mmbtu_check_768": 76.8,
+   "legacy_1168_status": "SUPERSEDED (uncited; EIA avg = 61.6 site kWh/day, ratio legacy/EIA = 116.80/61.64 = 189.5%)",
+   "sources": [
+    "EIA RECS 2020 CE2.1 (76.8 MMBtu/home/yr; 10,566 kWh elec/yr)",
+    "EIA RECS 2020 CE3.1ST end-use totals; press535.php (2023-06-15)",
+    "fetch route: eia.gov 403 to urllib -> search-rendered eia.gov PDFs + environmentdashboard.org CE2.1 mirror (2026-12-31)"
+   ]
+  },
+  "coverage_arm1": {
+   "base_no_stirling": "43.09/61.64 = 69.9%",
+   "with_stirling_elec": "47.19/61.64 = 76.6%",
+   "heat": "delivered 79.22/37.46 = 211.5% demand-capped; surplus 41.76/37.46 = 111.5% -> drying/aquaponics (note, not counted)",
+   "cold": "site-equivalent 8.62/5.63 = 153.1% of AC demand",
+   "stirling_elec_vs_unmatched": "4.10/18.55 = 22.1%",
+   "mech_legacy_line_no_eia_analog": "4.90/8.00 = 61.3%",
+   "basis_note": "EIA heat lines are SITE (furnace efficiency embedded); cascade delivers heat directly \u2014 demand-capping avoids overclaim"
+  },
+  "damper_sweep": {
+   "f_break_even_cooling_zero": 0.2886,
+   "zero_control_equilibrium_T_C": 41.91,
+   "rows": [
+    {
+     "f": 0.0,
+     "T_supply_C": 25.56,
+     "Q_cold_kwh_day": 30.16,
+     "Q_crossloss_hot_ledger": 0.0,
+     "heat_effective": 79.22,
+     "coverage_site_basis": 0.6991,
+     "coverage_pct_str": "43.09/61.64 = 69.9%"
+    },
+    {
+     "f": 0.1,
+     "T_supply_C": 28.83,
+     "Q_cold_kwh_day": 19.71,
+     "Q_crossloss_hot_ledger": 10.45,
+     "heat_effective": 68.77,
+     "coverage_site_basis": 0.6991,
+     "coverage_pct_str": "43.09/61.64 = 69.9%"
+    },
+    {
+     "f": 0.25,
+     "T_supply_C": 33.74,
+     "Q_cold_kwh_day": 4.03,
+     "Q_crossloss_hot_ledger": 26.13,
+     "heat_effective": 53.09,
+     "coverage_site_basis": 0.6264,
+     "coverage_pct_str": "38.61/61.64 = 62.6%"
+    },
+    {
+     "f": 0.5,
+     "T_supply_C": 41.91,
+     "Q_cold_kwh_day": -22.1,
+     "Q_crossloss_hot_ledger": 52.26,
+     "heat_effective": 26.96,
+     "coverage_site_basis": 0.4374,
+     "coverage_pct_str": "26.96/61.64 = 43.7%"
+    },
+    {
+     "f": 1.0,
+     "T_supply_C": 58.26,
+     "Q_cold_kwh_day": -74.35,
+     "Q_crossloss_hot_ledger": 104.51,
+     "heat_effective": 0.0,
+     "coverage_site_basis": 0.0,
+     "coverage_pct_str": "0.00/61.64 = 0.0%"
+    }
+   ]
+  },
+  "arm2_rmh": {
+   "eta_sys_assumption": 0.7,
+   "eta_band": [
+    0.68,
+    0.76
+   ],
+   "fuel_kwh_day": 113.2,
+   "MJ_per_kg_usable": 12.31,
+   "fuel_kg_day": 33.1,
+   "fuel_cord_day": 0.01771,
+   "burn_days_assumption": 300,
+   "fuel_cord_year": 5.31,
+   "fuel_ton_year": 9.93,
+   "coppice_acres_band": [
+    0.221,
+    0.284
+   ],
+   "corpus_acres_home_comparison": "knowledge.db r122: 16 ac / 100 homes = 0.16 ac/home (same order)",
+   "co2_stack_t_year_band": [
+    14.9,
+    17.9
+   ],
+   "combustion_air_rule": "flue gas MUST NOT enter ventilation labyrinth; RMH couples via bench/mass HX \u2014 contamination path closed by design",
+   "night_operation": "no sun != no stack: RMH drives stack at night; labyrinth output falls with cooler ambient (lower wet-bulb) but demand falls too; storage covers heat"
+  },
+  "falsification_single_measurement": {
+   "sensors": [
+    "T/RH duct probe @ labyrinth supply (node: supply duct)",
+    "T probe @ post-HX exhaust duct (node: collector exhaust)",
+    "ultrasonic water meter @ labyrinth feed (node: evaporation input)",
+    "tank-loop RTD pair + hot-loop flow meter (node: storage charge rate)",
+    "pyranometer (window gate: plane flux >= 800 W/m2)"
+   ],
+   "threshold": "sustained >=30 min at >=800 W/m2: simultaneous-product ledger FALSIFIED if T_supply > 28.66 C (implies eps<0.75) while storage charging rate >= 2.64/3.30 = 80.0% of banked daily rate; single-channel breach demotes that channel + erratum"
+  },
+  "gaps_cheater_pods": [
+   "GAP -> cheater pod: labyrinth-effectiveness (eps=0.90 ASSUMPTION; no corpus cell)",
+   "GAP -> cheater pod: ground-coupled-mass-temp (13C ASSUMPTION)",
+   "GAP -> cheater pod: rmh-bench-capture-efficiency (corpus: combustion 85-95% only; capture 0.80 ASSUMPTION)",
+   "GAP -> cheater pod: missouri-design-day-psychrometrics (35C/40% ASSUMPTION; climate table not fetched)",
+   "GAP -> cheater pod: burn-season-length (300 d ASSUMPTION)",
+   "GAP -> cheater pod: sorption-chiller-ledger (COP-0.4 variant needs explicit throughput lines before use)"
+  ],
+  "utc": "2027-01-01T00:34:55.427931+00:00"
+ },
+ "receipt_sha256": "cf0f29b295e1165b8f99f61e852d930ffcb31d65416a90f34e132de293ff2a8d",
+ "blake2b256_canonical": "6baeeb78c7415ff544a680a65610ebed935f7617d5ef289720bbf3f6ffd3a668"
+}
