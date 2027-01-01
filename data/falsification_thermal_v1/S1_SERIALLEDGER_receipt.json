@@ -1,0 +1,98 @@
+{
+ "subtask": "S-1 serial loop recheck",
+ "utc": "2027-01-01T04:53:31.843459+00:00",
+ "mode": "live",
+ "interpretation_pinned": true,
+ "states": {
+  "Twb_amb": 24.51,
+  "RH_preDry": 28.9,
+  "Twb_dried": 21.86,
+  "T_sup_earthfloor": 16.55,
+  "pinch_delta_K": 2.0,
+  "panel_inlet_C": 18.55
+ },
+ "collector_rows": {
+  "incumbent_ref": {
+   "flow": 0.636,
+   "T": 83.05,
+   "q_W": 15844
+  },
+  "serial_inlet_patched": {
+   "flow": 0.6345,
+   "T": 82.69,
+   "q_W": 15633
+  },
+  "dT_shift_K": -0.36,
+  "band_compensation_sweep": [
+   {
+    "n_ch": 16,
+    "flow": 0.6345,
+    "T": 82.69,
+    "q_W": 15633,
+    "resid": 6.89e-05,
+    "in_band": false
+   },
+   {
+    "n_ch": 15,
+    "flow": 0.6016,
+    "T": 84.48,
+    "q_W": 15637,
+    "resid": 7.22e-05,
+    "in_band": true
+   },
+   {
+    "n_ch": 14,
+    "flow": 0.5681,
+    "T": 86.39,
+    "q_W": 15582,
+    "resid": 7.6e-05,
+    "in_band": false
+   },
+   {
+    "n_ch": 13,
+    "flow": 0.5338,
+    "T": 88.41,
+    "q_W": 15455,
+    "resid": 8.03e-05,
+    "in_band": false
+   },
+   {
+    "n_ch": 12,
+    "flow": 0.4988,
+    "T": 90.55,
+    "q_W": 15245,
+    "resid": 8.52e-05,
+    "in_band": false
+   }
+  ],
+  "band_winner": {
+   "n_ch": 15,
+   "flow": 0.6016,
+   "T": 84.48,
+   "q_W": 15637,
+   "resid": 7.22e-05,
+   "in_band": true
+  }
+ },
+ "ledger_kwh_day": {
+  "E_in_solar": 79.22,
+  "cold_tap_sensible_kwh": 58.96,
+  "cold_tap_enthalpy_kwh_eq": 51.77,
+  "evap_kg_day": 11.9,
+  "latent_vented_open_kwh_eq": 8.06,
+  "ground_pull_avg_kw": 2.16,
+  "hot_stored_capped": 37.46,
+  "surplus_to_regen": 41.76,
+  "collector_residue_vs_banked": 1.06,
+  "solar_closure_residual": 0.0
+ },
+ "coverage_serial_pct": 69.91,
+ "falsifiers": "Serial-path node sensors: (1) RTD pair at TANK-HX AIR OUTLET (pinch-warming node; expect 18.6C +/-1.5K) and (2) T/RH pair at PANEL INLET duct (collector feed state). Kill regime if panel-inlet T sustains >2K above prediction (pinch assumption wrong -> band compensation invalid) OR tank-HX outlet RH reads >surface saturation (wet-surface persistence failing).",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: soil-rtD-site-1m (13-16C band OPERATOR-SPEC, RTD pending)",
+  "GAP -> cheater pod: hx-pinch-warming-measured (2K ASSUMPTION)",
+  "GAP -> cheater pod: wet-surface-film-coefficient (eps .90 carried from row 112)"
+ ],
+ "receipt_sha256": "9b8a7dc0be83a790b6019a7574065228ce6afa9bf9e2685cc8dbfe50056059a9",
+ "blake2b256_canonical": "b4b5f82d534176321e8caf7b7deb427f7a94cff0a7e3d4b7120a78423ee994b4"
+}

@@ -1,0 +1,411 @@
+{
+ "subtask": "S-4 carnot-remainder language audit",
+ "utc": "2027-01-01T04:53:32.713336+00:00",
+ "mode": "live",
+ "scan_scope": {
+  "unique_files": 61,
+  "files": [
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/APPLICATIONS_INVENTORY.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/BANK1_RECEIPT.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_phase0_deltas.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/GEOMETRY_OPTIMIZATION_v1.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/GROUNDING_REPORT.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/MODEL_ROUTING.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/PLAN_BOARD.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/PUSH_RECEIPT_20270101.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/ROADMAP_12WEEK.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/SEMANTIC_CHAIN_SPEC_v1.md",
+   "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/WIRING_MAP.md",
+   "/home/jesse/openroot/data/falsification_thermal_v1/F2_GATE_protocol.md",
+   "/home/jesse/openroot/data/falsification_thermal_v1/FALSIFICATION_PROTOCOL_v1.md",
+   "/home/jesse/openroot/data/falsification_thermal_v1/S2_FALSIFICATION_RESULTS.md",
+   "/home/jesse/openroot/data/falsification_thermal_v1/S2_RETRACTION_LIFTED.md",
+   "/home/jesse/openroot/data/falsification_thermal_v1/SYSTEM_CLAIM_V2_mesh_buildlist.md",
+   "/home/jesse/github/openroot/docs/AEROCEMENT_COMMONS.md",
+   "/home/jesse/github/openroot/docs/ANSWER-LOOP-SPEC.md",
+   "/home/jesse/github/openroot/docs/BLOCKCHAIN-OF-CONTRIBUTIONS.md",
+   "/home/jesse/github/openroot/docs/Breathing_Cascade_Spec_v1.1.md",
+   "/home/jesse/github/openroot/docs/CLAIMS-AND-EVIDENCE.md",
+   "/home/jesse/github/openroot/docs/CLAIMS_TABLE.md",
+   "/home/jesse/github/openroot/docs/CREDIBILITY_NOTES.md",
+   "/home/jesse/github/openroot/docs/DESIGN_DECISIONS.md",
+   "/home/jesse/github/openroot/docs/DESIGN_RATIONALE.md",
+   "/home/jesse/github/openroot/docs/ERRATA-action-chain-20261206.md",
+   "/home/jesse/github/openroot/docs/EVIDENCE_INDEX.md",
+   "/home/jesse/github/openroot/docs/GLOSSARY.md",
+   "/home/jesse/github/openroot/docs/LIVE_FRONT_DOOR.md",
+   "/home/jesse/github/openroot/docs/LOVABLE_STAGE_PROMPTS_AND_ASSIST.md",
+   "/home/jesse/github/openroot/docs/MANUAL_v1.md",
+   "/home/jesse/github/openroot/docs/NEWTON_CHAIN.md",
+   "/home/jesse/github/openroot/docs/OPENROOT_PIPELINE_USER_MANUAL.md",
+   "/home/jesse/github/openroot/docs/OPENROOT_PROJECT_INSTRUCTIONS.md",
+   "/home/jesse/github/openroot/docs/OPENROOT_SPEC.md",
+   "/home/jesse/github/openroot/docs/OPERATING_MANUAL_v1.md",
+   "/home/jesse/github/openroot/docs/P1_OUTREACH.md",
+   "/home/jesse/github/openroot/docs/POD_DEMO_2026-12-13.md",
+   "/home/jesse/github/openroot/docs/POD_OSCILLATOR_FORMULA.md",
+   "/home/jesse/github/openroot/docs/README.draft.md",
+   "/home/jesse/github/openroot/docs/RECEIPT_SCANNER_AUTOMATION.md",
+   "/home/jesse/github/openroot/docs/REGENERATIVE-COMMONS.md",
+   "/home/jesse/github/openroot/docs/RESEARCH_BRIEF_AEROCEMENT.md",
+   "/home/jesse/github/openroot/docs/RUNTIME_DATA.md",
+   "/home/jesse/github/openroot/docs/STATUS-2026-11-23.md",
+   "/home/jesse/github/openroot/docs/SYSTEM-QUESTIONS-2026-11-23.md",
+   "/home/jesse/github/openroot/docs/SYSTEM_MAP.md",
+   "/home/jesse/github/openroot/docs/THESIS.md",
+   "/home/jesse/github/openroot/docs/TIDBIT_SPEC.md",
+   "/home/jesse/github/openroot/docs/WHITEPAPER_TAC_H.md",
+   "/home/jesse/github/openroot/docs/WHITEPAPER_v1.4.md",
+   "/home/jesse/github/openroot/docs/WHITEPAPER_v1.5.md",
+   "/home/jesse/github/openroot/docs/hackaday-draft.md",
+   "/home/jesse/github/openroot/docs/part_ix_addendum.md",
+   "/home/jesse/github/openroot/docs/upstream-receipt-chain-issue.md",
+   "/home/jesse/github/openroot/docs/verification-status.md",
+   "/home/jesse/openroot/data/unified_business_plan.md"
+  ],
+  "mirror_dedupe": []
+ },
+ "p1_discard_framing": [
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "line": 11,
+   "snippet": "| W3 Industrial low-grade waste heat \u2014 20\u201350% of industrial energy input lost as waste heat; 5\u201313 quads/yr unrecovered; ~60% of unrecovered heat below 450\u00b0F; 1,478 TBtu/yr wasted above 25\u00b0C reference falling to 256 TBtu ",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "line": 17,
+   "snippet": "| W9 Agricultural residue / manure \u2192 methane \u2014 USDA: 30\u201340% of food supply wasted; retail+consumer alone 31% = 133 billion lb ($161B, 2010); AD residue volumes not re-fetched this pass (NEEDS-CITE if quoted) | Landfilled",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "line": 18,
+   "snippet": "| W10 Municipal food waste \u2014 inside W9 USDA figures | Landfill methane (MSW landfills = 3rd-largest human-related methane source, 14.1% of 2017 emissions, EPA via USDA page) | Separate-collection AD at cluster scale feed",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "line": 19,
+   "snippet": "| W11 E-waste \u2014 62 Mt generated 2022 globally; only 22.3% formally recycled; $62B recoverable resources unaccounted; projected 82 Mt by 2030 (Global E-waste Monitor 2024,ITU/UNITAR) | Informal handling 18 Mt; landfill ma",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "line": 21,
+   "snippet": "| W13 End-of-life wind blades (GFRP) \u2014 US cumulative blade waste >2 Mt metric by 2050 (NREL/OSTI 87970 baseline report); global scenarios cite up to 8.6 Mt divertible via second-life (MDPI review); ~67% of waste GFRP lan",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/github/openroot/docs/README.draft.md",
+   "line": 45,
+   "snippet": "OpenRoot leverages the `lb_loop` 21-cached-passes proof to ensure that each computational cycle is optimized for energy efficiency and minimal waste. This proof is a key component of our thermodynamic ledger, which track",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 145,
+   "snippet": "The Architecture B accounting above frames the Stirling chain as losing energy at conversion. That is incomplete given the system's actual design intent (OPERATOR-ASSERTED, Jesse McMillen): rejected heat is captured and ",
+   "class": "P1-discard-framing"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 160,
+   "snippet": "CORRECTED VERDICT: the cascade is not \"wasteful\" at the Stirling stage \u2014 it is a cogeneration system whose rejected heat is a resource, not a loss. This strengthens the cascade's case for heat-dominated farm/home loads. ",
+   "class": "P1-discard-framing"
+  }
+ ],
+ "p2_no_disposition": [
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+   "line": 4,
+   "snippet": "co-production thermal cascade, two heat sources.\" Supersedes: the 68%/74%/93% coverage",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+   "line": 241,
+   "snippet": "Coverage: (43.09+4.10)/61.64 = 47.19/61.64 = 76.6%",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+   "line": 373,
+   "snippet": "accounting: between f=0.1 and f=1.0 coverage falls 69.9% -> 0.0%",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+   "line": 380,
+   "snippet": "Coverage comparison table \u2014 REPLACES the 68%/74%/93% mess (and retires",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 1,
+   "snippet": "# CORRECTIONS \u2014 Cascade-vs-PV: coverage framing, provenance of 93%/74%, arithmetic caveats",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 4,
+   "snippet": "Trigger: operator message 2026-12-31 reframing 93% vs 74% as whole-home energy COVERAGE",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 34,
+   "snippet": "- HUB probes: \"93%\" coverage \u2192 0 hits; \"74%\" PV \u2192 0 hits; \"116.8\" \u2192 0 hits.",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 46,
+   "snippet": "generator reconstructed + reconciled 10/10; handoff pod.db r71). PV 20\u201340% efficiency",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 49,
+   "snippet": "AC COP 3.5; sorption COP 0.4; Stirling 5\u20138% of Carnot; motor/drive/alternator/belt",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 50,
+   "snippet": "efficiencies; Carnot 16.3% @ 83 \u00b0C. \u00a714 labels all of these itself.",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 78,
+   "snippet": "NEEDS-CITE), \u00a714 of unified_business_plan.md compares COVERAGE: PV \u224874% (86.0 kWh/day",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 79,
+   "snippet": "useful), cascade-as-written \u224893% (108.3 kWh/day). Both figures carry a stream-accounting",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/CORRECTIONS_cascade_vs_pv_coverage.md",
+   "line": 86,
+   "snippet": "an instrumented prototype whose cogeneration coverage on the same 120 m\u00b2 EXCEEDS ~74%",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "line": 104,
+   "snippet": "- BUT the coverage column collapses past ~RH 30%: regen diversion crosses the collector",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "line": 106,
+   "snippet": "At RH 25%: diversion 70.9% > surplus share 52.7% \u2192 coverage drops 69.9%\u219246.5%. At RH \u226415%",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "line": 107,
+   "snippet": "the ENTIRE product is consumed by regen \u2192 coverage floors at 9.1% (cold-channel capped term",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "line": 148,
+   "snippet": "consumes collector surplus; coverage-neutral at 69.9%). Coverage gain = 0.0 points (cold",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "line": 200,
+   "snippet": "coverage_base = (37.46+5.63)/61.64 = 43.09/61.64 = **69.91%**",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/DESICCANT_ENERGY_v1.md",
+   "line": 215,
+   "snippet": "aperture \u2192 footprint 143.2 m\u00b2, coverage 100% of services, NO battery needed for thermal",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/GEOMETRY_OPTIMIZATION_v1.md",
+   "line": 224,
+   "snippet": "ACCEPTANCE THRESHOLD: heat-transfer coefficient (Nu or UA/W) \u226510% better at equal \u0394P, or",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/REPURPOSE_MATRIX.md",
+   "line": 18,
+   "snippet": "| W10 Municipal food waste \u2014 inside W9 USDA figures | Landfill methane (MSW landfills = 3rd-largest human-related methane source, 14.1% of 2017 emissions, EPA via USDA page) | Separate-collection AD at cluster scale feed",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/falsification_thermal_v1/FALSIFICATION_PROTOCOL_v1.md",
+   "line": 17,
+   "snippet": "NOT >100% efficiency\". Path: /home/jesse/deploy_target/openroot/context_bridge/",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/falsification_thermal_v1/FALSIFICATION_PROTOCOL_v1.md",
+   "line": 47,
+   "snippet": "claimed value by >25%, or measured useful/solar ratio <1.5 while claim says 2.36.",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/falsification_thermal_v1/SYSTEM_CLAIM_V2_mesh_buildlist.md",
+   "line": 21,
+   "snippet": "\"Stirling eta <= Carnot = 1 - Tc/Th. Realistic 40-60% of Carnot... no cubic",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/falsification_thermal_v1/SYSTEM_CLAIM_V2_mesh_buildlist.md",
+   "line": 23,
+   "snippet": "carries \"Passive COP 8,544 | Solar efficiency 93.1%\" while the public whitepaper",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/docs/Breathing_Cascade_Spec_v1.1.md",
+   "line": 77,
+   "snippet": "Carnot 14\u201319%, practical Stirling 7\u201311% of through-flux (review \u00a77, Table 4).",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/docs/Breathing_Cascade_Spec_v1.1.md",
+   "line": 172,
+   "snippet": "| Steam pressure for Mode B | 30 bar needs 233 \u00b0C (RMH-reachable); review suggests 2\u20135 bar low-\u0394 Stirling/ORC alternative with Carnot ceiling ~14\u201329% |",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/github/openroot/docs/CLAIMS_TABLE.md",
+   "line": 16,
+   "snippet": "| 6 | Blackbody solar absorber panels exist at ~98% absorption | EXTERNAL | Published absorber coatings research; our panel's *system* efficiency is unmeasured |",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 125,
+   "snippet": "ARCHITECTURE A \u2014 PV as single source (21% panel efficiency; corpus attests 20\u201340% range, pod_knowledge_fts5.db rowid:32):",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 128,
+   "snippet": "- Total useful delivered: 86.0 kWh/day = ~74% of whole-home demand.",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 131,
+   "snippet": "- Collects 79.4 kWh/day thermal (60% collector efficiency; corpus anchor: 15.8 kW / 79.2 kWh/day / 83\u00b0C water, thermal_frontier_v2_water.json FRONTV2WATER 2026-09-24, handoff pod rowid:71 \u2014 SIMULATION, v63 Euler-overshoo",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 132,
+   "snippet": "- Delivered: heat 79.4 (DIRECT, no conversion) = 144% of heat load; cooling 19.9 (thermal-driven sorption COP~0.4) = 79%; mechanical 4.9 (Stirling 6.5% of 16.3% Carnot ceiling @ 83\u00b0C \u00d7 belt/gear/flywheel train 95%) = 61%",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 134,
+   "snippet": "- Total useful delivered: 108.3 kWh/day = ~93% of whole-home demand.",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 136,
+   "snippet": "VERDICT: For a heat-dominated whole-home load, the thermal cascade covers more of the same footprint (93% vs 74%) because heat is delivered directly without the PV electricity-conversion penalty. For the electricity slic",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 140,
+   "snippet": "- MODEL-PRIOR: 116.8 kWh/day home load split; collector 60%; AC COP 3.5; sorption COP 0.4; Stirling 5\u20138% of Carnot; motor/drive/alternator/belt efficiencies; Carnot 16.3% @ 83\u00b0C. None bench-measured on this hardware.",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 174,
+   "snippet": "This is LOWER than \u00a714's 93% figure because \u00a714's Architecture B assumed direct heat delivery (no Stirling extraction). Once the Stirling chain is in the loop, only ~9% of collected thermal becomes work+electricity; ~88%",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 177,
+   "snippet": "- PV (Architecture A): 86.0 kWh/day useful = ~74% coverage",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 178,
+   "snippet": "- Cascade direct-heat (no Stirling): 79.4+ kWh/day = ~93% coverage, but zero mechanical/electrical output",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 179,
+   "snippet": "- Cascade cogeneration (with Stirling): ~79.0 kWh/day useful = ~68% coverage, includes ~4.9 mech + ~4.1 elec",
+   "class": "P2-no-complement-disposition"
+  },
+  {
+   "file": "/home/jesse/openroot/data/unified_business_plan.md",
+   "line": 182,
+   "snippet": "CORRECTED FALSIFIABLE THRESHOLD: if an instrumented prototype shows the cogeneration cascade's total delivered energy EXCEEDING same-footprint PV's (~74%), the low-grade heat recovery is outperforming modeled conversion ",
+   "class": "P2-no-complement-disposition"
+  }
+ ],
+ "hub_probes": {
+  "\"wasted\"": [
+   {
+    "pod": "fts_index.db",
+    "locator": "rowid:63",
+    "snippet": "...mb = round((size * count) / (1024.0 * 1024.0), 2)\n    print(f\"\\n  \u2022 {name} ({count} copies, ~{mb} MB total <b>wasted<"
+   },
+   {
+    "pod": "fts_index.db",
+    "locator": "rowid:63",
+    "snippet": "...mb = round((size * count) / (1024.0 * 1024.0), 2)\n    print(f\"\\n  \u2022 {name} ({count} copies, ~{mb} MB total <b>wasted<"
+   },
+   {
+    "pod": "optiplex__home__jesse__openloom-build__pods__github-docs__github_docs.sqlite3",
+    "locator": "rowid:63",
+    "snippet": "...mb = round((size * count) / (1024.0 * 1024.0), 2)\n    print(f\"\\n  \u2022 {name} ({count} copies, ~{mb} MB total <b>wasted<"
+   }
+  ],
+  "\"heat is lost\"": [],
+  "\"discarded\"": [
+   {
+    "pod": "b877b27e850177a0_agapenet_kb_v2.db",
+    "locator": "rowid:69",
+    "snippet": "...words echoed = regurgitation\nRETRIES = 2\n\nCONTRACT = (\n    \"CRITICAL OUTPUT CONTRACT \u2014 violations are <b>discarded</b"
+   },
+   {
+    "pod": "kw_pilot_v0.sqlite3",
+    "locator": "rowid:43",
+    "snippet": "...a future marketplace, gallery, MCP, plugin, or A2A planning integration could expose the currently <b>discarded</b> p"
+   },
+   {
+    "pod": "keyword-v1.pod.sqlite3",
+    "locator": "rowid:20",
+    "snippet": "...Used by mypy to determine if cache needs to be <b>discarded</b>.\n        \"\"\"\n        return self._plugin_data\n\n    de"
+   }
+  ],
+  "\"goes nowhere\"": [],
+  "\"Carnot loss\"": []
+ },
+ "counts": {
+  "p1": 8,
+  "p2": 40
+ },
+ "verdict": "AUDIT COMPLETE: 8 P1 discard-framing candidates, 40 P2 missing-complement-disposition candidates across 61 unique files; hub corpus probes returned 6 cell hits. Adjudication happens in the CORRECTIONS draft (append-only; sealed docs NEVER edited) + standing Rule C-1: any efficiency figure must carry a complement-disposition line naming where the rejected fraction goes.",
+ "note": "scan-and-list only; no sealed file touched; conversions drafted in CORRECTIONS_SERIAL_CARNOT_REMAINDER.md",
+ "receipt_sha256": "e9e709255f0e3a29d9e5f42c34dbbd53fb2c8943822e105a376efc873f6996bc",
+ "blake2b256_canonical": "3d5b315c50937de77e8e3a9beb2a2c4fad6a7fbd9a0ebc9cbe86753b07ada640"
+}

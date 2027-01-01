@@ -1,0 +1,108 @@
+{
+ "subtask": "S-5 earth coupling",
+ "utc": "2027-01-01T04:53:32.743893+00:00",
+ "mode": "live",
+ "corpus_basis": {
+  "near_ground_exit_claim": "fts_index.db rowid:118 (35F achievable \u2014 DEEP-ground tension noted)",
+  "stability_claim": "openroot_content_graph.sqlite rowid:10 THESIS.md (2m depth +-2-3C seasonal)",
+  "site_value_status": "13-16C @1m = OPERATOR-SPEC; exact value GAP pending RTD"
+ },
+ "floor_rows": [
+  {
+   "T_ground_C": 13.0,
+   "T_supply_C": 15.2,
+   "cold_kwh_day_sensible": 63.3,
+   "site_equiv_kwh_day": 18.08,
+   "vs_row112_25p56_K": 10.36,
+   "vs_D1_23p17_K": 7.97
+  },
+  {
+   "T_ground_C": 14.5,
+   "T_supply_C": 16.55,
+   "cold_kwh_day_sensible": 59.0,
+   "site_equiv_kwh_day": 16.85,
+   "vs_row112_25p56_K": 9.01,
+   "vs_D1_23p17_K": 6.62
+  },
+  {
+   "T_ground_C": 16.0,
+   "T_supply_C": 17.9,
+   "cold_kwh_day_sensible": 54.6,
+   "site_equiv_kwh_day": 15.61,
+   "vs_row112_25p56_K": 7.66,
+   "vs_D1_23p17_K": 5.27
+  }
+ ],
+ "latent_payer": {
+  "evap_design_kg_d": 43.9,
+  "latent_avg_kw": 1.24,
+  "latent_window_kw": 5.95,
+  "k_wet_model_prior": 2.0,
+  "k_dry_model_prior": 0.4,
+  "wet_dry_ratio": 5.0,
+  "u_ref_G4_script_backed": 4.532,
+  "dT_assumption_K": 4.0,
+  "wetted_area_required_m2_window": 328
+ },
+ "area_rows": [
+  {
+   "wetted_area_m2": 50.0,
+   "effectiveness": 0.393,
+   "T_out_C": 26.93,
+   "cold_kwh_day": 25.8,
+   "pct_of_ground_bound": 39.3
+  },
+  {
+   "wetted_area_m2": 150.0,
+   "effectiveness": 0.777,
+   "T_out_C": 19.07,
+   "cold_kwh_day": 50.9,
+   "pct_of_ground_bound": 77.7
+  },
+  {
+   "wetted_area_m2": 300.0,
+   "effectiveness": 0.95,
+   "T_out_C": 15.52,
+   "cold_kwh_day": 62.3,
+   "pct_of_ground_bound": 95.0
+  },
+  {
+   "wetted_area_m2": 600.0,
+   "effectiveness": 0.998,
+   "T_out_C": 14.55,
+   "cold_kwh_day": 65.4,
+   "pct_of_ground_bound": 99.8
+  }
+ ],
+ "bound_T_C": 14.5,
+ "a_char_assumption_m2": 100.0,
+ "reservoir": {
+  "cool_days_assumption": 150,
+  "summer_extraction_gj": 28.0,
+  "winter_withdrawal": "none in current design (stated)",
+  "field_mass_gj_per_k": 20.2,
+  "raw_drift_k_per_summer": 1.38,
+  "recovery_band_assumption": [
+   0.5,
+   0.8
+  ],
+  "net_drift_k_yr": [
+   0.28,
+   0.69
+  ],
+  "saturation_horizon_yr_to_10C": 7
+ },
+ "kill_threshold_new_C": 19.65,
+ "kill_pessimistic_C": 23.85,
+ "margin_rule_K_sealed_lineage": 3.1,
+ "falsifier": "Sensor spec: ONE RTD in UNDISTURBED soil at channel depth (1.0m, >=1m lateral offset) logged against the existing labyrinth-supply T/RH pair. Kill regime if: supply T sustains >19.65C under design irradiance, OR soil RTD leaves the [13.0,16.0]C band sustained >2 weeks (reservoir degraded/drift outside design basis), OR measured evap >1.3x the 43.9 kg/d design rate while soil RTD falls faster than 0.69K/yr equivalent (over-extraction).",
+ "verdict": "EARTH-COUPLING VERDICT: the operator's underground frame CHANGES THE BOUND ITSELF \u2014 T_supply floor moves from ambient-wet-bulb physics (25.56C row-112 / 23.17C D-1) to ground temperature: 16.55C at eps .90 on a 14.5C floor (band 15.2-17.9C across 13-16C site basis). Cold product per the same stream: 59.0 kWh/d sensible at midpoint (+9.01K colder than row-112 tap). Area NOW buys cold toward T_ground (600m2 -> 99.8% of bound) BECAUSE the soil pays latent \u2014 no contradiction with S-2: S-2 tested the air-enthalpy frame where the bound was fixed; S-5 moves the bound by changing who pays. Costs: latent demand 6.0 kW in-window requires >=~328 m2 wetted wall at G-4 U with 4.0K driving dT; reservoir drifts 0.28-0.69K/yr COOLING (extraction-dominant; nothing withdraws heat in winter), saturation ~7 yr to 10C on an acre \u2014 mitigations priced honestly (winter cold-venting ADDS cooling, it does not reset). New kill threshold 19.65C replaces 26.27C prospectively.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: soil-rtd-site-1m (13-16C OPERATOR-SPEC until instrumented)",
+  "GAP -> cheater pod: soil-volumetric-heat-capacity-measured (2.5 MJ/m3K MODEL-PRIOR)",
+  "GAP -> cheater pod: recharge-fraction-measured (50-80% ASSUMPTION)",
+  "GAP -> cheater pod: cooling-season-length-site (150 d ASSUMPTION)"
+ ],
+ "receipt_sha256": "bd8ef6fbfa6b3e8f542f3b81c7c4302140d4edd67f4bba5c28db7a6275519b13",
+ "blake2b256_canonical": "bce99a5af0ebf95dc42551e5263cb70a196161ebd455b6070374401dc50785c9"
+}

@@ -1,0 +1,223 @@
+{
+ "subtask": "S-2 evaporation ceiling",
+ "utc": "2027-01-01T04:53:31.875460+00:00",
+ "mode": "live",
+ "design_state": {
+  "w": 0.01411,
+  "h_kJ_kg": 71.41,
+  "Twb_C": 24.51
+ },
+ "adiabatic_branch": [
+  {
+   "rh_pct": 30.0,
+   "feasible_on_constant_h_line": true,
+   "T_after_drying_C": 38.42,
+   "Twb_after_C": 24.73,
+   "Tsup_floor_C": 26.1,
+   "cold_kwh_day_vs_ambient_ref": 28.4
+  },
+  {
+   "rh_pct": 20.0,
+   "feasible_on_constant_h_line": true,
+   "T_after_drying_C": 43.11,
+   "Twb_after_C": 24.82,
+   "Tsup_floor_C": 26.65,
+   "cold_kwh_day_vs_ambient_ref": 26.7
+  },
+  {
+   "rh_pct": 10.0,
+   "feasible_on_constant_h_line": true,
+   "T_after_drying_C": 50.58,
+   "Twb_after_C": 24.61,
+   "Tsup_floor_C": 27.21,
+   "cold_kwh_day_vs_ambient_ref": 24.9
+  },
+  {
+   "rh_pct": 5.0,
+   "feasible_on_constant_h_line": true,
+   "T_after_drying_C": 57.02,
+   "Twb_after_C": 24.47,
+   "Tsup_floor_C": 27.72,
+   "cold_kwh_day_vs_ambient_ref": 23.3
+  },
+  {
+   "rh_pct": 2.0,
+   "feasible_on_constant_h_line": true,
+   "T_after_drying_C": 63.45,
+   "Twb_after_C": 25.36,
+   "Tsup_floor_C": 29.17,
+   "cold_kwh_day_vs_ambient_ref": 18.6
+  },
+  {
+   "rh_pct": 0.5,
+   "feasible_on_constant_h_line": true,
+   "T_after_drying_C": 68.61,
+   "Twb_after_C": 26.81,
+   "Tsup_floor_C": 30.99,
+   "cold_kwh_day_vs_ambient_ref": 12.8
+  }
+ ],
+ "intercooled_branch": [
+  {
+   "q_reject_kJ_kg": 0.0,
+   "T_effective_C": 44.96,
+   "Twb_effective_C": 29.31,
+   "Tsup_C": 30.87,
+   "cold_kwh_day": 13.2,
+   "duty_kwh_day": 0.0,
+   "fits_surplus": true,
+   "beats_incumbent_25p56": false
+  },
+  {
+   "q_reject_kJ_kg": 5.0,
+   "T_effective_C": 40.08,
+   "Twb_effective_C": 25.66,
+   "Tsup_C": 27.1,
+   "cold_kwh_day": 25.2,
+   "duty_kwh_day": 15.9,
+   "fits_surplus": true,
+   "beats_incumbent_25p56": false
+  },
+  {
+   "q_reject_kJ_kg": 10.0,
+   "T_effective_C": 35.2,
+   "Twb_effective_C": 22.01,
+   "Tsup_C": 23.33,
+   "cold_kwh_day": 37.3,
+   "duty_kwh_day": 31.8,
+   "fits_surplus": true,
+   "beats_incumbent_25p56": true
+  },
+  {
+   "q_reject_kJ_kg": 10.2,
+   "T_effective_C": 35.01,
+   "Twb_effective_C": 21.87,
+   "Tsup_C": 23.18,
+   "cold_kwh_day": 37.8,
+   "duty_kwh_day": 32.4,
+   "fits_surplus": true,
+   "beats_incumbent_25p56": true
+  },
+  {
+   "q_reject_kJ_kg": 13.1,
+   "T_effective_C": 32.18,
+   "Twb_effective_C": 19.75,
+   "Tsup_C": 20.99,
+   "cold_kwh_day": 44.8,
+   "duty_kwh_day": 41.7,
+   "fits_surplus": true,
+   "beats_incumbent_25p56": true
+  },
+  {
+   "q_reject_kJ_kg": 15.0,
+   "T_effective_C": 30.32,
+   "Twb_effective_C": 18.36,
+   "Tsup_C": 19.56,
+   "cold_kwh_day": 49.3,
+   "duty_kwh_day": 47.7,
+   "fits_surplus": false,
+   "beats_incumbent_25p56": true
+  },
+  {
+   "q_reject_kJ_kg": 20.0,
+   "T_effective_C": 25.45,
+   "Twb_effective_C": 14.71,
+   "Tsup_C": 15.79,
+   "cold_kwh_day": 61.4,
+   "duty_kwh_day": 63.6,
+   "fits_surplus": false,
+   "beats_incumbent_25p56": true
+  },
+  {
+   "q_reject_kJ_kg": 25.0,
+   "T_effective_C": 20.57,
+   "Twb_effective_C": 11.06,
+   "Tsup_C": 12.01,
+   "cold_kwh_day": 73.5,
+   "duty_kwh_day": 79.5,
+   "fits_surplus": false,
+   "beats_incumbent_25p56": true
+  },
+  {
+   "q_reject_kJ_kg": 30.0,
+   "T_effective_C": 15.69,
+   "Twb_effective_C": 7.41,
+   "Tsup_C": 8.24,
+   "cold_kwh_day": 85.5,
+   "duty_kwh_day": 95.4,
+   "fits_surplus": false,
+   "beats_incumbent_25p56": true
+  }
+ ],
+ "surplus_optimum": {
+  "q_reject_kJ_kg": 13.1,
+  "T_effective_C": 32.18,
+  "Twb_effective_C": 19.75,
+  "Tsup_C": 20.99,
+  "cold_kwh_day": 44.8,
+  "duty_kwh_day": 41.7,
+  "fits_surplus": true,
+  "beats_incumbent_25p56": true
+ },
+ "crossover_q_kJ_kg_grid": 10.0,
+ "d1_consistency": {
+  "q_d1_kJ_kg": 10.2,
+  "duty_kwh_day": 32.5,
+  "inside_surplus": true
+ },
+ "q_surplus_cap_kJ_kg": 13.1,
+ "ceilings_kwh_day": {
+  "no_dry_perfect_exchange": 33.5,
+  "deep_dry_intercooled_theoretical": 64.6,
+  "deep_dry_duty_x_surplus": 2.72,
+  "D1_operating_point": 37.8
+ },
+ "massive_area_rows": [
+  {
+   "wetted_area_m2": 50.0,
+   "effectiveness": 0.393,
+   "T_out_C": 29.49,
+   "cold_kwh_day": 17.6,
+   "pct_of_bound": 39.3
+  },
+  {
+   "wetted_area_m2": 150.0,
+   "effectiveness": 0.777,
+   "T_out_C": 24.12,
+   "cold_kwh_day": 34.8,
+   "pct_of_bound": 77.7
+  },
+  {
+   "wetted_area_m2": 300.0,
+   "effectiveness": 0.95,
+   "T_out_C": 21.69,
+   "cold_kwh_day": 42.5,
+   "pct_of_bound": 95.0
+  },
+  {
+   "wetted_area_m2": 600.0,
+   "effectiveness": 0.998,
+   "T_out_C": 21.02,
+   "cold_kwh_day": 44.7,
+   "pct_of_bound": 99.8
+  },
+  {
+   "wetted_area_m2": 1200.0,
+   "effectiveness": 1.0,
+   "T_out_C": 20.99,
+   "cold_kwh_day": 44.8,
+   "pct_of_bound": 100.0
+  }
+ ],
+ "bound_Tsup_C": 20.99,
+ "a_char_assumption_m2": 100.0,
+ "verdict": "OPERATOR CLAIM TESTED: 'massive area + 0-RH beats everything' = FALSE AS STATED. (1) Adiabatic branch: constant-h drying pins Twb near 24.5C while dry-bulb RISES to 63.45C at 2% RH \u2014 Tsup floor gets WORSE (feed air hotter), area changes approach time only (NTU->inf asymptote is a STATE, never beaten by area). (2) The regime where drying helps = adsorption heat rejected EXTERNALLY: crossover beats the incumbent at q>=10.0 kJ/kg; surplus caps affordability at q=13.1 kJ/kg (41.76 kWh/d duty); D-1's implicit state required 10.2 kJ/kg (32.5 kWh/d) \u2014 CONSISTENT, inside budget. Surplus-fit optimum: reject 13.1 kJ/kg -> Tsup 20.99C, cold 44.8 kWh/d. (3) Ceilings: no-dry 33.5 / surplus-fit 44.8 / theoretical deep-dry 64.6 kWh/d (its duty = 2.7x surplus \u2014 unaffordable); D-1's 37.8 sits 16% below the surplus-fit bound. (4) Massive area 600 m2 reaches 99.8% of the bound \u2014 close, bounded, priced.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: characteristic-wetted-area-A_CHAR (100 m2 ASSUMPTION)",
+  "GAP -> cheater pod: intercooler-effectiveness-measured (rejection path modeled by enthalpy bookkeeping only)",
+  "GAP -> cheater pod: wheel-heat-leak (real wheels carry process-air leak; ignored = optimistic for adiabatic branch)",
+  "GAP -> cheater pod: Stull-at-extreme-RH accuracy (0.5% RH extrapolation; Sprung cross-check recommended)"
+ ],
+ "receipt_sha256": "b892bcf73fa0171eff88a411eb90bbf07d6ddf5c863d9fc1569a3ed35409a5a9",
+ "blake2b256_canonical": "a38eb098ab6df2e8f5e56c2d0280b5c3b98ba3a71296c73b964d5f0a30ab98ec"
+}
