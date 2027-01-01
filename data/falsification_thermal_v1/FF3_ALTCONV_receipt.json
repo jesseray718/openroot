@@ -1,0 +1,519 @@
+{
+ "subtask": "FF Stage 3 \u2014 alternator conversion + total utilization",
+ "utc": "2027-01-01T05:12:18.457713+00:00",
+ "mode": "live",
+ "frozen_stage2": {
+  "pool_kwh_d": 79.22,
+  "eta_C": 0.18888,
+  "grades": {
+   "hot": 0.1889,
+   "condenser_cold": 0.017
+  },
+  "shaft_bands_kwh_d": {
+   "A": {
+    "lo_kwh_d": 0.744668,
+    "hi_kwh_d": 1.1962220000000001,
+    "mid_kwh_d": 0.970445,
+    "lo_kw": 0.1489336,
+    "hi_kw": 0.23924440000000002,
+    "mid_kw": 0.194089
+   },
+   "B": {
+    "lo_kwh_d": 5.545400000000001,
+    "hi_kwh_d": 8.7142,
+    "mid_kwh_d": 7.1297999999999995,
+    "lo_kw": 1.10908,
+    "hi_kw": 1.74284,
+    "mid_kw": 1.42596
+   }
+  },
+  "source": "FF2_MECHUNCAPP_receipt.json (row 119)"
+ },
+ "model": {
+  "eta_alt": "l/(l+p0+p1*l^2); p0=0.035 band (0.025, 0.05); p1=0.045 band (0.03, 0.06); eta_drive=0.96 band 0.95-0.97 (unified_business_plan.md:132/:140 prose locators)",
+  "status": "MODEL-PRIOR literature shape; GAP'd",
+  "peak_load_l_star": 0.882
+ },
+ "curve": [
+  {
+   "l": 0.05,
+   "eta_alt": 0.5875,
+   "eta_chain": 0.564
+  },
+  {
+   "l": 0.1,
+   "eta_alt": 0.7383,
+   "eta_chain": 0.7087
+  },
+  {
+   "l": 0.2,
+   "eta_alt": 0.8446,
+   "eta_chain": 0.8108
+  },
+  {
+   "l": 0.3,
+   "eta_alt": 0.8848,
+   "eta_chain": 0.8494
+  },
+  {
+   "l": 0.4,
+   "eta_alt": 0.9046,
+   "eta_chain": 0.8684
+  },
+  {
+   "l": 0.5,
+   "eta_alt": 0.9153,
+   "eta_chain": 0.8787
+  },
+  {
+   "l": 0.65,
+   "eta_alt": 0.9233,
+   "eta_chain": 0.8863
+  },
+  {
+   "l": 0.8,
+   "eta_alt": 0.9261,
+   "eta_chain": 0.8891
+  },
+  {
+   "l": 0.9,
+   "eta_alt": 0.9265,
+   "eta_chain": 0.8894
+  },
+  {
+   "l": 1.0,
+   "eta_alt": 0.9259,
+   "eta_chain": 0.8889
+  }
+ ],
+ "operating_points": [
+  {
+   "scenario": "day solar full (x=1, mid)",
+   "when": "day",
+   "band": "A",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.194,
+   "load_l": 0.089,
+   "eta_chain": 0.6873,
+   "elec_kwh_d": 0.667
+  },
+  {
+   "scenario": "day solar full (x=1, mid)",
+   "when": "day",
+   "band": "A",
+   "rating": "A-matched",
+   "shaft_kW": 0.194,
+   "load_l": 0.649,
+   "eta_chain": 0.8863,
+   "elec_kwh_d": 0.86
+  },
+  {
+   "scenario": "day solar full (x=1, mid)",
+   "when": "day",
+   "band": "B",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 1.426,
+   "load_l": 0.655,
+   "eta_chain": 0.8865,
+   "elec_kwh_d": 6.32
+  },
+  {
+   "scenario": "day solar full (x=1, mid)",
+   "when": "day",
+   "band": "B",
+   "rating": "A-matched",
+   "shaft_kW": 1.426,
+   "load_l": 1.0,
+   "eta_chain": 0.8889,
+   "elec_kwh_d": 6.338
+  },
+  {
+   "scenario": "night RMH @ 50% throughput",
+   "when": "night",
+   "band": "A",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.097,
+   "load_l": 0.045,
+   "eta_chain": 0.537
+  },
+  {
+   "scenario": "night RMH @ 50% throughput",
+   "when": "night",
+   "band": "A",
+   "rating": "A-matched",
+   "shaft_kW": 0.097,
+   "load_l": 0.325,
+   "eta_chain": 0.8553
+  },
+  {
+   "scenario": "night RMH @ 50% throughput",
+   "when": "night",
+   "band": "B",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.713,
+   "load_l": 0.327,
+   "eta_chain": 0.8559
+  },
+  {
+   "scenario": "night RMH @ 50% throughput",
+   "when": "night",
+   "band": "B",
+   "rating": "A-matched",
+   "shaft_kW": 0.713,
+   "load_l": 1.0,
+   "eta_chain": 0.8889
+  },
+  {
+   "scenario": "night RMH @ 25% throughput",
+   "when": "night",
+   "band": "A",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.049,
+   "load_l": 0.022,
+   "eta_chain": 0.3732
+  },
+  {
+   "scenario": "night RMH @ 25% throughput",
+   "when": "night",
+   "band": "A",
+   "rating": "A-matched",
+   "shaft_kW": 0.049,
+   "load_l": 0.162,
+   "eta_chain": 0.7849
+  },
+  {
+   "scenario": "night RMH @ 25% throughput",
+   "when": "night",
+   "band": "B",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.356,
+   "load_l": 0.164,
+   "eta_chain": 0.7861
+  },
+  {
+   "scenario": "night RMH @ 25% throughput",
+   "when": "night",
+   "band": "B",
+   "rating": "A-matched",
+   "shaft_kW": 0.356,
+   "load_l": 1.0,
+   "eta_chain": 0.8889
+  },
+  {
+   "scenario": "night idle",
+   "when": "night",
+   "band": "A",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.0,
+   "load_l": 0.0,
+   "eta_chain": 0.0
+  },
+  {
+   "scenario": "night idle",
+   "when": "night",
+   "band": "A",
+   "rating": "A-matched",
+   "shaft_kW": 0.0,
+   "load_l": 0.0,
+   "eta_chain": 0.0
+  },
+  {
+   "scenario": "night idle",
+   "when": "night",
+   "band": "B",
+   "rating": "single-machine (B-max)",
+   "shaft_kW": 0.0,
+   "load_l": 0.0,
+   "eta_chain": 0.0
+  },
+  {
+   "scenario": "night idle",
+   "when": "night",
+   "band": "B",
+   "rating": "A-matched",
+   "shaft_kW": 0.0,
+   "load_l": 0.0,
+   "eta_chain": 0.0
+  }
+ ],
+ "max_electric_rows": [
+  {
+   "band": "A",
+   "edge": "lo",
+   "rating": "single-machine (B-max)",
+   "S_kW": 2.179,
+   "load_l": 0.068,
+   "eta_chain": 0.6336,
+   "elec_kwh_d": 0.472,
+   "rejection_kwh_d": 0.273
+  },
+  {
+   "band": "A",
+   "edge": "lo",
+   "rating": "A-matched",
+   "S_kW": 0.299,
+   "load_l": 0.498,
+   "eta_chain": 0.8786,
+   "elec_kwh_d": 0.654,
+   "rejection_kwh_d": 0.09
+  },
+  {
+   "band": "A",
+   "edge": "mid",
+   "rating": "single-machine (B-max)",
+   "S_kW": 2.179,
+   "load_l": 0.089,
+   "eta_chain": 0.6873,
+   "elec_kwh_d": 0.667,
+   "rejection_kwh_d": 0.304
+  },
+  {
+   "band": "A",
+   "edge": "mid",
+   "rating": "A-matched",
+   "S_kW": 0.299,
+   "load_l": 0.649,
+   "eta_chain": 0.8863,
+   "elec_kwh_d": 0.86,
+   "rejection_kwh_d": 0.11
+  },
+  {
+   "band": "A",
+   "edge": "hi",
+   "rating": "single-machine (B-max)",
+   "S_kW": 2.179,
+   "load_l": 0.11,
+   "eta_chain": 0.7253,
+   "elec_kwh_d": 0.868,
+   "rejection_kwh_d": 0.329
+  },
+  {
+   "band": "A",
+   "edge": "hi",
+   "rating": "A-matched",
+   "S_kW": 0.299,
+   "load_l": 0.8,
+   "eta_chain": 0.8891,
+   "elec_kwh_d": 1.064,
+   "rejection_kwh_d": 0.133
+  },
+  {
+   "band": "B",
+   "edge": "lo",
+   "rating": "single-machine (B-max)",
+   "S_kW": 2.179,
+   "load_l": 0.509,
+   "eta_chain": 0.8794,
+   "elec_kwh_d": 4.877,
+   "rejection_kwh_d": 0.669
+  },
+  {
+   "band": "B",
+   "edge": "lo",
+   "rating": "A-matched",
+   "S_kW": 0.299,
+   "load_l": 1.0,
+   "eta_chain": 0.8889,
+   "elec_kwh_d": 4.929,
+   "rejection_kwh_d": 0.616
+  },
+  {
+   "band": "B",
+   "edge": "mid",
+   "rating": "single-machine (B-max)",
+   "S_kW": 2.179,
+   "load_l": 0.655,
+   "eta_chain": 0.8865,
+   "elec_kwh_d": 6.32,
+   "rejection_kwh_d": 0.809
+  },
+  {
+   "band": "B",
+   "edge": "mid",
+   "rating": "A-matched",
+   "S_kW": 0.299,
+   "load_l": 1.0,
+   "eta_chain": 0.8889,
+   "elec_kwh_d": 6.338,
+   "rejection_kwh_d": 0.792
+  },
+  {
+   "band": "B",
+   "edge": "hi",
+   "rating": "single-machine (B-max)",
+   "S_kW": 2.179,
+   "load_l": 0.8,
+   "eta_chain": 0.8891,
+   "elec_kwh_d": 7.748,
+   "rejection_kwh_d": 0.966
+  },
+  {
+   "band": "B",
+   "edge": "hi",
+   "rating": "A-matched",
+   "S_kW": 0.299,
+   "load_l": 1.0,
+   "eta_chain": 0.8889,
+   "elec_kwh_d": 7.746,
+   "rejection_kwh_d": 0.968
+  }
+ ],
+ "ratings_kW": {
+  "single": 2.179,
+  "A_matched": 0.299
+ },
+ "alternator_rejection": {
+  "worst_case_kwh_d": 0.97,
+  "temp_band_C_model_prior": [
+   55,
+   90
+  ],
+  "capturable_in_principle": true,
+  "capture_pathway": "check-valved tap into storage-top loop (legal: below Th_top, above Tc register)",
+  "credited_in_utilization": false,
+  "disposition": "vent to compartment unless storage-top tap plumbed anyway; NOT counted (conservative)"
+ },
+ "utilization_variants": [
+  {
+   "x": 0.0,
+   "band": "A",
+   "f_abs": 0.01225,
+   "W_shaft_kwh_d": 0.0,
+   "W_elec_kwh_d": 0.0,
+   "V1_loose_firstlaw": 1.0,
+   "V2_strict_firstlaw": 1.0,
+   "V3_secondlaw_exergy": 1.0,
+   "parasitic_unc_credited_kwh_d": 0.0
+  },
+  {
+   "x": 0.0,
+   "band": "B",
+   "f_abs": 0.09,
+   "W_shaft_kwh_d": 0.0,
+   "W_elec_kwh_d": 0.0,
+   "V1_loose_firstlaw": 1.0,
+   "V2_strict_firstlaw": 1.0,
+   "V3_secondlaw_exergy": 1.0,
+   "parasitic_unc_credited_kwh_d": 0.0
+  },
+  {
+   "x": 0.25,
+   "band": "A",
+   "f_abs": 0.01225,
+   "W_shaft_kwh_d": 0.243,
+   "W_elec_kwh_d": 0.091,
+   "V1_loose_firstlaw": 0.9981,
+   "V2_strict_firstlaw": 0.7511,
+   "V3_secondlaw_exergy": 0.7782,
+   "parasitic_unc_credited_kwh_d": 0.152
+  },
+  {
+   "x": 0.25,
+   "band": "B",
+   "f_abs": 0.09,
+   "W_shaft_kwh_d": 1.782,
+   "W_elec_kwh_d": 1.401,
+   "V1_loose_firstlaw": 0.9952,
+   "V2_strict_firstlaw": 0.7677,
+   "V3_secondlaw_exergy": 0.8641,
+   "parasitic_unc_credited_kwh_d": 0.381
+  },
+  {
+   "x": 0.5,
+   "band": "A",
+   "f_abs": 0.01225,
+   "W_shaft_kwh_d": 0.485,
+   "W_elec_kwh_d": 0.261,
+   "V1_loose_firstlaw": 0.9972,
+   "V2_strict_firstlaw": 0.5033,
+   "V3_secondlaw_exergy": 0.5618,
+   "parasitic_unc_credited_kwh_d": 0.225
+  },
+  {
+   "x": 0.5,
+   "band": "B",
+   "f_abs": 0.09,
+   "W_shaft_kwh_d": 3.565,
+   "W_elec_kwh_d": 3.051,
+   "V1_loose_firstlaw": 0.9935,
+   "V2_strict_firstlaw": 0.5385,
+   "V3_secondlaw_exergy": 0.7448,
+   "parasitic_unc_credited_kwh_d": 0.514
+  },
+  {
+   "x": 0.75,
+   "band": "A",
+   "f_abs": 0.01225,
+   "W_shaft_kwh_d": 0.728,
+   "W_elec_kwh_d": 0.458,
+   "V1_loose_firstlaw": 0.9966,
+   "V2_strict_firstlaw": 0.2558,
+   "V3_secondlaw_exergy": 0.3471,
+   "parasitic_unc_credited_kwh_d": 0.27
+  },
+  {
+   "x": 0.75,
+   "band": "B",
+   "f_abs": 0.09,
+   "W_shaft_kwh_d": 5.347,
+   "W_elec_kwh_d": 4.695,
+   "V1_loose_firstlaw": 0.9918,
+   "V2_strict_firstlaw": 0.3093,
+   "V3_secondlaw_exergy": 0.6251,
+   "parasitic_unc_credited_kwh_d": 0.652
+  },
+  {
+   "x": 1.0,
+   "band": "A",
+   "f_abs": 0.01225,
+   "W_shaft_kwh_d": 0.97,
+   "W_elec_kwh_d": 0.667,
+   "V1_loose_firstlaw": 0.9962,
+   "V2_strict_firstlaw": 0.0084,
+   "V3_secondlaw_exergy": 0.1333,
+   "parasitic_unc_credited_kwh_d": 0.304
+  },
+  {
+   "x": 1.0,
+   "band": "B",
+   "f_abs": 0.09,
+   "W_shaft_kwh_d": 7.13,
+   "W_elec_kwh_d": 6.32,
+   "V1_loose_firstlaw": 0.9898,
+   "V2_strict_firstlaw": 0.0798,
+   "V3_secondlaw_exergy": 0.5041,
+   "parasitic_unc_credited_kwh_d": 0.809
+  }
+ ],
+ "doctrine_reconciliation": {
+  "V1_range_pct": [
+   99.0,
+   100.0
+  ],
+  "V2_range_pct": [
+   0.8,
+   100.0
+  ],
+  "V3_engine_running_range_pct": [
+   13.3,
+   86.4
+  ],
+  "statement": "93% reproduced ONLY as first-law captured fraction with named chargebacks (storage self-discharge + duct losses, unmeasured/GAP'd); refuted as quality measure by V3"
+ },
+ "falsifiers": {
+  "ALT-1": "load-bank electrical measurement vs predicted +/-10% at each l",
+  "ALT-2": "loss calorimetry (compartment dT x airflow) vs predicted rejection \u2014 verifies Rule C-1 disposition magnitude",
+  "ALT-3": "winding/iron RTD pair confirms reject-temperature band (capture-legality test)"
+ },
+ "verdict": "STAGE-3 VERDICT: alternator sized against the Stage-2 CURVE (loss model l/(l+p0+p1l^2), p0=0.035 p1=0.045 MODEL-PRIOR bands printed; drivetrain 0.96 band 0.95-0.97 business-plan:132/:140 prose) puts the real operating point at load l=0.655 (day-full B-mid, single machine S=2.179 kW, eta_chain=0.8865); night part-load l=0.327/0.164 gives eta_chain 0.8559/0.7861 (efficiency sags gracefully, not cliff \u2014 printed per curve). Max daily generated electric: A-band 0.87, B-band 7.75 kWh/d on the single machine (conventions still unresolved \u2014 carried flagged since Stage 2; sizing choice moves the low-end output more than the bracket does). Alternator rejection worst case 0.97 kWh/d at ~55-90 C: capturable via storage-top check-valve tap IN PRINCIPLE (value 1.2% of pool) but NOT credited (conservative, disclosed). Cascade total utilization: V1 loose first law 99.0-100.0%; V2 strict 0.8-100.0%; V3 second law (engine-running) 13-86%. The ~93% doctrine number is reproduced-as-first-law-with-named-chargebacks and REFUTED as a quality measure by V3; basis labels throughout; no household number used.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: alternator-efficiency-curve-measured (p0/p1 MODEL-PRIOR)",
+  "GAP -> cheater pod: drivetrain-losses-site-specific (belt/gearbox prose-only locators)",
+  "GAP -> cheater pod: compartment-temp-rise-measured (55-90C reject band MODEL-PRIOR)",
+  "GAP -> cheater pod: storage-self-discharge-rate (named chargeback needed to reconcile 93% exactly)",
+  "GAP -> cheater pod: stirling-convention-reconciliation (carried Stage 2 \u2014 gates bracket collapse)",
+  "GAP -> cheater pod: condenser-coupling-hydraulics (carried Stage 2)"
+ ],
+ "receipt_sha256": "42d046da49feff32a512e149f905a4429398375b7a0d84917c6e4a2040845bf0",
+ "blake2b256_canonical": "692fa6246c3c524f0d464ba4ec83dbc88a38836a46a97bff474bb10fca55e7f8"
+}
