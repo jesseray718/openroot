@@ -1,0 +1,24 @@
+{
+ "cv": "CV-2",
+ "task": "28.66C falsification threshold arithmetic check",
+ "utc": "2027-01-01T03:59:01.709098+00:00",
+ "mode": "live",
+ "doc": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+ "doc_sha256": "d5f6438e5ebb07be0b5add8a4c9cacde1eeda4c6858dd1e09aef0c2c940ffcb6",
+ "inputs": {
+  "T_WB_C": 24.51,
+  "T_AMB_C": 35.0,
+  "spread_K": 10.49
+ },
+ "recomputed_eps075_T_supply_C": 27.1325,
+ "sealed_threshold_C": 28.66,
+ "delta_threshold_minus_recomputed_K": 1.5275,
+ "cross_check_eps090_matches_doc": true,
+ "margin_rule_K": 3.1,
+ "eps_implied_by_threshold": 0.6044,
+ "verdict": "MISMATCH_REGISTERED",
+ "doc_edited": false,
+ "finding": "threshold = design-supply + 3.10 K margin, NOT the eps=0.75 psychrometric boundary (27.13 C). Kill-rule fires only below eps~0.60; band [0.60,0.75) degrades cooling without tripping it. Candidate append-only erratum pending operator word.",
+ "receipt_sha256": "a74e34804706e038a100167326ce0859d588df3eabf8aaacf8eaa7a6ce981037",
+ "blake2b256_canonical": "36f98b787357da1355fec3a7a1ed6931e04d4ebd40a2ad0d2adf1c36943da190"
+}

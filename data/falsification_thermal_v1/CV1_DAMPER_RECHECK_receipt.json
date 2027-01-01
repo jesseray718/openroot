@@ -1,0 +1,154 @@
+{
+ "cv": "CV-1",
+ "task": "COGEN damper sweep independent reproduction",
+ "utc": "2027-01-01T03:59:01.654520+00:00",
+ "mode": "live",
+ "doc": "/home/jesse/github/openroot/workareas/plan-20261231T1845Z/COGEN_ACCOUNTING_v1.md",
+ "doc_sha256": "d5f6438e5ebb07be0b5add8a4c9cacde1eeda4c6858dd1e09aef0c2c940ffcb6",
+ "constraints_provenance_checked": {
+  "M_DOT": "0.636",
+  "CP_AIR": "1.005",
+  "SUN_H": "5.0",
+  "T_AMB": "35.0",
+  "T_HX_OUT": "58.26",
+  "T_SUP": "25.56",
+  "SLOPE": "32.70",
+  "Q_COL": "79.22",
+  "HEAT_DEMAND": "37.46",
+  "AC_SITE": "5.63",
+  "COP_AC": "3.5",
+  "BASE_TOTAL": "61.64"
+ },
+ "cells": [
+  {
+   "f": 0.0,
+   "sealed": {
+    "f": 0.0,
+    "T_c": 25.56,
+    "Q_cold": 30.16,
+    "Q_x": 0.0,
+    "heat_eff": 79.22,
+    "cov_num": 43.09,
+    "cov_den": 61.64,
+    "cov_pct": 69.9
+   },
+   "recomputed": {
+    "f": 0.0,
+    "T_c": 25.56,
+    "Q_cold": 30.1693,
+    "Q_x": 0.0,
+    "heat_eff": 79.22,
+    "cov_num": 43.09,
+    "cov_den": 61.64,
+    "cov_pct": 69.9059
+   },
+   "delta_cov_pp": 0.0059,
+   "cell_pass": true
+  },
+  {
+   "f": 0.1,
+   "sealed": {
+    "f": 0.1,
+    "T_c": 28.83,
+    "Q_cold": 19.71,
+    "Q_x": 10.45,
+    "heat_eff": 68.77,
+    "cov_num": 43.09,
+    "cov_den": 61.64,
+    "cov_pct": 69.9
+   },
+   "recomputed": {
+    "f": 0.1,
+    "T_c": 28.83,
+    "Q_cold": 19.7187,
+    "Q_x": 10.4506,
+    "heat_eff": 68.7694,
+    "cov_num": 43.09,
+    "cov_den": 61.64,
+    "cov_pct": 69.9059
+   },
+   "delta_cov_pp": 0.0059,
+   "cell_pass": true
+  },
+  {
+   "f": 0.25,
+   "sealed": {
+    "f": 0.25,
+    "T_c": 33.74,
+    "Q_cold": 4.03,
+    "Q_x": 26.13,
+    "heat_eff": 53.09,
+    "cov_num": 38.61,
+    "cov_den": 61.64,
+    "cov_pct": 62.6
+   },
+   "recomputed": {
+    "f": 0.25,
+    "T_c": 33.735,
+    "Q_cold": 4.0428,
+    "Q_x": 26.1265,
+    "heat_eff": 53.0935,
+    "cov_num": 38.6151,
+    "cov_den": 61.64,
+    "cov_pct": 62.6462
+   },
+   "delta_cov_pp": 0.0462,
+   "cell_pass": true
+  },
+  {
+   "f": 0.5,
+   "sealed": {
+    "f": 0.5,
+    "T_c": 41.91,
+    "Q_cold": -22.1,
+    "Q_x": 52.26,
+    "heat_eff": 26.96,
+    "cov_num": 26.96,
+    "cov_den": 61.64,
+    "cov_pct": 43.7
+   },
+   "recomputed": {
+    "f": 0.5,
+    "T_c": 41.91,
+    "Q_cold": -22.0837,
+    "Q_x": 52.253,
+    "heat_eff": 26.967,
+    "cov_num": 26.967,
+    "cov_den": 61.64,
+    "cov_pct": 43.7492
+   },
+   "delta_cov_pp": 0.0492,
+   "cell_pass": true
+  },
+  {
+   "f": 1.0,
+   "sealed": {
+    "f": 1.0,
+    "T_c": 58.26,
+    "Q_cold": -74.35,
+    "Q_x": 104.51,
+    "heat_eff": 0.0,
+    "cov_num": 0.0,
+    "cov_den": 61.64,
+    "cov_pct": 0.0
+   },
+   "recomputed": {
+    "f": 1.0,
+    "T_c": 58.26,
+    "Q_cold": -74.3366,
+    "Q_x": 104.5059,
+    "heat_eff": 0.0,
+    "cov_num": 0.0,
+    "cov_den": 61.64,
+    "cov_pct": 0.0
+   },
+   "delta_cov_pp": 0.0,
+   "cell_pass": true
+  }
+ ],
+ "overall_pass": true,
+ "pass_criterion": "abs(cov_pct recomputed - sealed) <= 0.1 pp for all five f",
+ "independence": "no import/call of cogen_accounting_v1_build.py; constants grepped from sealed doc text",
+ "receipt_sha256": "4d9ff1b3e58979a5d09ff0950ed992cc825c2c4ed7268b825ff116aec33495e6",
+ "blake2b256_canonical": "f70d35b9c91f1e6537e691ad8fd7eadb6116670f09d9bb9eda81905a5b391027"
+}
