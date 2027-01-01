@@ -1,0 +1,142 @@
+{
+ "subtask": "D-3 vacuum gap over pool",
+ "utc": "2027-01-01T04:31:53.885061+00:00",
+ "mode": "live",
+ "budget_split_rederived": {
+  "convective_gain_W_m2_band": [
+   20.0,
+   80.0
+  ],
+  "evaporative_share": "~0 at night (G-6 Twb depression <=1.9K)",
+  "radiative_net_W_m2": 60.0,
+  "lever": "vacuum kills convective GAIN + residual evaporation penalty"
+ },
+ "pressure_rows": [
+  {
+   "pressure": "1 atm (incumbent)",
+   "p_atm": 1.0,
+   "h_sqrt_W_m2K": 5.0,
+   "conv_delta_vs_control_W_m2": 0.0,
+   "q_net_W_m2": 60.0,
+   "q_net_kJ_m2_night": 2160.0,
+   "depths": {
+    "1cm": {
+     "ice_kg_m2": 3.96,
+     "ice_mm": 4.32,
+     "frac_pct": 39.6
+    },
+    "2cm": {
+     "ice_kg_m2": 1.45,
+     "ice_mm": 1.59,
+     "frac_pct": 7.3
+    },
+    "5cm": {
+     "ice_kg_m2": 0.0,
+     "ice_mm": 0.0,
+     "frac_pct": 0.0
+    }
+   }
+  },
+  {
+   "pressure": "0.3 atm",
+   "p_atm": 0.3,
+   "h_sqrt_W_m2K": 2.74,
+   "conv_delta_vs_control_W_m2": 22.6,
+   "q_net_W_m2": 82.6,
+   "q_net_kJ_m2_night": 2974.0,
+   "depths": {
+    "1cm": {
+     "ice_kg_m2": 6.4,
+     "ice_mm": 6.98,
+     "frac_pct": 64.0
+    },
+    "2cm": {
+     "ice_kg_m2": 3.89,
+     "ice_mm": 4.24,
+     "frac_pct": 19.5
+    },
+    "5cm": {
+     "ice_kg_m2": 0.0,
+     "ice_mm": 0.0,
+     "frac_pct": 0.0
+    }
+   }
+  },
+  {
+   "pressure": "0.05 atm",
+   "p_atm": 0.05,
+   "h_sqrt_W_m2K": 1.12,
+   "conv_delta_vs_control_W_m2": 38.8,
+   "q_net_W_m2": 98.8,
+   "q_net_kJ_m2_night": 3558.0,
+   "depths": {
+    "1cm": {
+     "ice_kg_m2": 8.14,
+     "ice_mm": 8.88,
+     "frac_pct": 81.4
+    },
+    "2cm": {
+     "ice_kg_m2": 5.64,
+     "ice_mm": 6.15,
+     "frac_pct": 28.2
+    },
+    "5cm": {
+     "ice_kg_m2": 0.0,
+     "ice_mm": 0.0,
+     "frac_pct": 0.0
+    }
+   }
+  },
+  {
+   "pressure": "~0.006 atm near-vacuum",
+   "p_atm": 0.006,
+   "h_sqrt_W_m2K": 0.39,
+   "conv_delta_vs_control_W_m2": 46.1,
+   "q_net_W_m2": 106.1,
+   "q_net_kJ_m2_night": 3821.0,
+   "depths": {
+    "1cm": {
+     "ice_kg_m2": 8.93,
+     "ice_mm": 9.74,
+     "frac_pct": 89.3
+    },
+    "2cm": {
+     "ice_kg_m2": 6.43,
+     "ice_mm": 7.01,
+     "frac_pct": 32.1
+    },
+    "5cm": {
+     "ice_kg_m2": 0.0,
+     "ice_mm": 0.0,
+     "frac_pct": 0.0
+    }
+   }
+  }
+ ],
+ "best_case": {
+  "pressure": "~0.006 atm near-vacuum",
+  "ice_1cm_kg_m2": 8.93,
+  "usable_cold_kwh_m2": 0.829,
+  "after_rewarm_kwh_m2": 0.58,
+  "pool_area_to_match_tank_m2": 52
+ },
+ "structural_notes": {
+  "lid_load_kPa": 101.3,
+  "lid_load_tonnes_per_m2": 10.3,
+  "boiling_degassing_at_low_p": "outgassing across range; boiling onset only below psat(20C)=2.34 kPa=0.023 atm (hits the ~0.006-atm case)",
+  "cover_material_requirement": "PE or quartz (LW-transparent); glass blocks sky window"
+ },
+ "g6_rules_still_apply": {
+  "ice_prediction_1cm_mm": 4.3,
+  "rewarm_loss_rule_pct": 30
+ },
+ "verdict": "MODIFY-AT-BEST / REJECT-AS-RESCUE: vacuum lifts the 1-cm ice yield from G-6's sealed 3.96 kg/m2 (60 W/m2 control) to ~8.9 kg/m2 in the extreme-pressure bracket (+126%), i.e. usable cold ~0.58 kWh/m2-night after the unchanged 30% re-warm rule. Beating the tank+lid HYBRID bar (30.16 kWh) would require ~52 m2 of vacuum-maintained pool INCLUDING the 10.3-tonne/m2 lid-support structure, degassing management, and a PE/quartz (not glass) sky-transparent cover \u2014 versus 1.3 m3 of insulated tall-narrow tank (G-5 winner) plus ~50 m2 passive radiative lid. Verdict: REJECT the vacuum gap as a cold-source rescue. The G-6 REJECT stands, now hardened: the binding constraint is energy density per m2 and re-warm, both untouched by pressure; vacuum adds cost/risk without changing the ratio class.",
+ "deciding_measurement": "Deciding measurement (combo): absolute vacuum gauge at enclosure headspace + ice-thickness gauge array over the 1-cm bed, nightly. Threshold: adopted-rescue ONLY if sustained p<=0.05 atm yields >=8 kg/m2 ice AND measured morning re-warm loss <=15% (better than G-6's 30%) AND lid-support mass/pool-area ratio beats 50 kg/m2-equivalent of the tank alternative \u2014 any leg failing keeps REJECT. Current arithmetic: leg 1 MARGINAL-PASS at model level (8.14 kg/m2 at 0.05 atm vs >=8 required; 8.93 at 0.006), leg 2 FAILS (G-6's 30% re-warm rule unchanged and >15% required), leg 3 FAILS (lid support ~10.3 tonnes/m2 vs a 1.3 m3 tank). Two of three legs fail -> REJECT stands.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: vacuum-seal-maintenance-power (pump duty cycle not computed)",
+  "GAP -> cheater pod: pe-cover-LW-transmittance-measured (literature value assumed)",
+  "GAP -> cheater pod: ice-clarity-effect-on-fusion (degassing impact qualitative)"
+ ],
+ "receipt_sha256": "6c8f1ad0962c9de3d51a723e66637ea6afd8e4dd09ada79bee021533545980f0",
+ "blake2b256_canonical": "8704c7ee3c345920c3bab818bfee081e840d5a66679985a960943af69d075064"
+}

@@ -1,0 +1,200 @@
+{
+ "subtask": "D-1 desiccant pre-dry + wet labyrinth",
+ "utc": "2027-01-01T04:31:12.222935+00:00",
+ "mode": "live",
+ "corpus_basis": {
+  "loop_topology": "ingested.sqlite msgs rowid:17 (quarantine copy path) + dup 7df0b2e4...ingested r17 [design_claim]",
+  "maximizes_latent": "knowledge.db 36b233655aa71bd7 docs rowid:155",
+  "carrier_and_regen": "openroot_content_graph.sqlite chunks rowid:93 (private_discovery) \u2014 silica gel/CaCl2/zeolite; surplus-77C regen",
+  "chamber_upstream": "same rowid:79 \u2014 'silica gel or hygroscopic salt wheel upstream of subterranean inlet'",
+  "placement_conflict_note": "r93 places stage between panel-outlet and labyrinth-inlet; ingested r17 places it at fresh-air intake; operator spec = upstream of labyrinth (intake side) \u2014 spec governs, conflict recorded",
+  "aerocement_as_desiccant": "NO CELL EXISTS (aerocement = wet labyrinth medium) -> GAP"
+ },
+ "constants_assumptions": {
+  "K_REGEN": 1.35,
+  "WORK_CAP": 0.15,
+  "BULK_DENS": 600.0,
+  "SAT_FRAC": 0.95,
+  "sprung_A": 0.000653,
+  "twb_method": "Sprung root-solve (extends COGEN Stull into low-RH range)"
+ },
+ "sweep_rows": [
+  {
+   "rh_pct": 40.0,
+   "w_in": 0.01411,
+   "twb_C": 24.51,
+   "t_sup_eps90_C": 25.56,
+   "t_sup_eps75_C": 27.14,
+   "q_cold_kwh_day": 30.16,
+   "pickup_kg_day": 0.0,
+   "e_regen_kwh_day": 0.0,
+   "divert_pct": 0.0,
+   "coverage_after": 0.6991
+  },
+  {
+   "rh_pct": 35.0,
+   "w_in": 0.01231,
+   "twb_C": 23.37,
+   "t_sup_eps90_C": 24.54,
+   "t_sup_eps75_C": 26.28,
+   "q_cold_kwh_day": 33.44,
+   "pickup_kg_day": 20.6,
+   "e_regen_kwh_day": 18.8,
+   "divert_pct": 23.8,
+   "coverage_after": 0.6991
+  },
+  {
+   "rh_pct": 30.0,
+   "w_in": 0.01052,
+   "twb_C": 22.14,
+   "t_sup_eps90_C": 23.43,
+   "t_sup_eps75_C": 25.36,
+   "q_cold_kwh_day": 36.98,
+   "pickup_kg_day": 41.1,
+   "e_regen_kwh_day": 37.6,
+   "divert_pct": 47.4,
+   "coverage_after": 0.6991
+  },
+  {
+   "rh_pct": 25.0,
+   "w_in": 0.00874,
+   "twb_C": 20.8,
+   "t_sup_eps90_C": 22.22,
+   "t_sup_eps75_C": 24.35,
+   "q_cold_kwh_day": 40.85,
+   "pickup_kg_day": 61.4,
+   "e_regen_kwh_day": 56.2,
+   "divert_pct": 70.9,
+   "coverage_after": 0.465
+  },
+  {
+   "rh_pct": 20.0,
+   "w_in": 0.00697,
+   "twb_C": 19.3,
+   "t_sup_eps90_C": 20.87,
+   "t_sup_eps75_C": 23.23,
+   "q_cold_kwh_day": 45.15,
+   "pickup_kg_day": 81.6,
+   "e_regen_kwh_day": 74.7,
+   "divert_pct": 94.3,
+   "coverage_after": 0.1645
+  },
+  {
+   "rh_pct": 15.0,
+   "w_in": 0.00522,
+   "twb_C": 17.6,
+   "t_sup_eps90_C": 19.34,
+   "t_sup_eps75_C": 21.95,
+   "q_cold_kwh_day": 50.04,
+   "pickup_kg_day": 101.8,
+   "e_regen_kwh_day": 93.1,
+   "divert_pct": 117.6,
+   "coverage_after": 0.0913
+  },
+  {
+   "rh_pct": 10.0,
+   "w_in": 0.00347,
+   "twb_C": 15.62,
+   "t_sup_eps90_C": 17.56,
+   "t_sup_eps75_C": 20.47,
+   "q_cold_kwh_day": 55.74,
+   "pickup_kg_day": 121.8,
+   "e_regen_kwh_day": 111.4,
+   "divert_pct": 140.7,
+   "coverage_after": 0.0913
+  },
+  {
+   "rh_pct": 5.0,
+   "w_in": 0.00173,
+   "twb_C": 13.31,
+   "t_sup_eps90_C": 15.48,
+   "t_sup_eps75_C": 18.73,
+   "q_cold_kwh_day": 62.39,
+   "pickup_kg_day": 141.7,
+   "e_regen_kwh_day": 129.6,
+   "divert_pct": 163.7,
+   "coverage_after": 0.0913
+  },
+  {
+   "rh_pct": 2.0,
+   "w_in": 0.00069,
+   "twb_C": 12.44,
+   "t_sup_eps90_C": 14.69,
+   "t_sup_eps75_C": 18.08,
+   "q_cold_kwh_day": 64.9,
+   "pickup_kg_day": 153.6,
+   "e_regen_kwh_day": 140.5,
+   "divert_pct": 177.4,
+   "coverage_after": 0.0913
+  }
+ ],
+ "rh_floor_star_pct": 28.88,
+ "t_sup_star_C": 23.17,
+ "q_cold_star_kwh_day": 37.82,
+ "new_kill_threshold_C": 26.27,
+ "closed_loop_rows": [
+  {
+   "rh_pct": 40.0,
+   "evap_kg_day": 43.9,
+   "e_closed_kwh_day": 40.1,
+   "fits_surplus": true,
+   "deficit_factor": 0.96
+  },
+  {
+   "rh_pct": 30.0,
+   "evap_kg_day": 53.5,
+   "e_closed_kwh_day": 48.9,
+   "fits_surplus": false,
+   "deficit_factor": 1.17
+  },
+  {
+   "rh_pct": 25.0,
+   "evap_kg_day": 58.9,
+   "e_closed_kwh_day": 53.9,
+   "fits_surplus": false,
+   "deficit_factor": 1.29
+  },
+  {
+   "rh_pct": 20.0,
+   "evap_kg_day": 65.0,
+   "e_closed_kwh_day": 59.5,
+   "fits_surplus": false,
+   "deficit_factor": 1.42
+  },
+  {
+   "rh_pct": 10.0,
+   "evap_kg_day": 79.9,
+   "e_closed_kwh_day": 73.1,
+   "fits_surplus": false,
+   "deficit_factor": 1.75
+  },
+  {
+   "rh_pct": 5.0,
+   "evap_kg_day": 89.2,
+   "e_closed_kwh_day": 81.6,
+   "fits_surplus": false,
+   "deficit_factor": 1.96
+  },
+  {
+   "rh_pct": 2.0,
+   "evap_kg_day": 92.7,
+   "e_closed_kwh_day": 84.8,
+   "fits_surplus": false,
+   "deficit_factor": 2.03
+  }
+ ],
+ "makeup_L_per_day": 66,
+ "matrix_bed_m3_at_RHstar": 0.05,
+ "verdict_open": "REGIME-BOUND (OPEN once-through): adopt only for inlet RH in [29%, 40%], optimum RH_floor*=28.9% where regen (41.8 kWh/d) exactly consumes collector surplus; coverage gain = 0.0 pts (cold channel demand-capped at AC 5.63 already) \u2014 gains are MARGIN DEPTH (5.5 K to old kill threshold; new threshold 26.27 C), corrosion prevention (content_graph r93 reason #2), and 35F-claim pathway (ingested r17, pending validation).",
+ "verdict_closed": "REJECT (CLOSED literal stage-3 loop): regen scales with engine width; at ambient RH the no-desiccant labyrinth evaporation already consumes ~96% of collector surplus, every deeper step fails (deficit up to 2.0x at RH 2%); RH->0 needs 140.5 kWh/d regen vs 79.22 total product. Open-intake topology per corpus (ingested r17) governs the adopted reading.",
+ "falsifier": "ONE T/RH pair at stage-1 outlet duct (chamber-exit node): adopted regime dies if measured outlet RH < RH_floor*-5pts sustained while stage-1 outlet TEMP exceeds inlet by >12 K (adsorption-heat signature inconsistent with the K_REGEN=1.35 budget) \u2014 i.e., the wheel is achieving deeper drying than the energy ledger paid for. Cross-check ultrasonic water meter on labyrinth feed vs the makeup prediction above.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: aerocement-desiccant-matrix (no cells)",
+  "GAP -> cheater pod: silica-gel-isotherm-measured (working capacity MODEL-PRIOR)",
+  "GAP -> cheater pod: brine-equilibrium-RH (CaCl2/MgCl2 literature only)",
+  "GAP -> cheater pod: mass-transfer-coefficient-wetted-open-cell (epsilon brackets carried, not measured)",
+  "GAP -> cheater pod: regen-overhead-factor (K_REGEN 1.2-1.5 band MODEL-PRIOR)"
+ ],
+ "receipt_sha256": "c449e37e30712a2aee235704b3fca16449f835deeb8a3d5d39d9e838d5a6d839",
+ "blake2b256_canonical": "ad205c84d18da17d39e2b5cd754de4c7a4e0a0d6c4fc1b4b9c8121e7237c38d0"
+}

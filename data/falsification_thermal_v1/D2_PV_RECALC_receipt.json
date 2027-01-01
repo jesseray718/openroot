@@ -1,0 +1,146 @@
+{
+ "subtask": "D-2 PV recalc",
+ "utc": "2027-01-01T04:31:12.253749+00:00",
+ "mode": "live",
+ "baseline_inherited_row112": {
+  "space_heating": 26.17,
+  "water_heating": 11.29,
+  "ac": 5.63,
+  "refrigerators": 2.29,
+  "other": 16.26
+ },
+ "total_check": 61.64,
+ "shares_seen": {
+  "space_heating": "42%",
+  "water_heating": "18%",
+  "ac": "9%",
+  "refrigerators": "4%",
+  "other": "26%"
+ },
+ "pv_yield": {
+  "g_lo": 0.675,
+  "g_mid": 0.798,
+  "g_hi": 0.935,
+  "bands": {
+   "psh": [
+    4.5,
+    4.75,
+    5.0
+   ],
+   "eta": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "derate": [
+    0.75,
+    0.8,
+    0.85
+   ],
+   "dec_psh_model_prior": 3.2
+  }
+ },
+ "nameplate_electric_only": {
+  "areas_m2": {
+   "lo": 35.8,
+   "mid": 30.3,
+   "hi": 25.9
+  },
+  "kw_peak_mid": 6.36
+ },
+ "pv_only_cop_rows": [
+  {
+   "cop": 2.0,
+   "hp_elec_kwh_day": 18.73,
+   "total_elec_demand_kwh_day": 42.91,
+   "area_mid_m2": 53.8,
+   "area_best_m2": 45.9,
+   "area_worst_m2": 63.6,
+   "december_sized_area_m2": 79.8,
+   "service_coverage_annual_avg_pct": 100.0,
+   "note": "Carnot upper bound at 35C source/5C sink ~ 10.3"
+  },
+  {
+   "cop": 3.0,
+   "hp_elec_kwh_day": 12.49,
+   "total_elec_demand_kwh_day": 36.67,
+   "area_mid_m2": 46.0,
+   "area_best_m2": 39.2,
+   "area_worst_m2": 54.3,
+   "december_sized_area_m2": 68.2,
+   "service_coverage_annual_avg_pct": 100.0,
+   "note": ""
+  },
+  {
+   "cop": 4.0,
+   "hp_elec_kwh_day": 9.37,
+   "total_elec_demand_kwh_day": 33.55,
+   "area_mid_m2": 42.0,
+   "area_best_m2": 35.9,
+   "area_worst_m2": 49.7,
+   "december_sized_area_m2": 62.4,
+   "service_coverage_annual_avg_pct": 100.0,
+   "note": ""
+  }
+ ],
+ "cascade_redrive": {
+  "heat_capped": 37.46,
+  "cool_site_cogen": 5.63,
+  "cool_site_d1_propagated": 5.63,
+  "cov_base_pct": 69.91,
+  "cov_stirling_pct": 76.56,
+  "cov_with_d1_pct": 76.56,
+  "d1_propagation": "cold 30.16->37.8 still demand-capped; regen diversion fits surplus; coverage unchanged"
+ },
+ "hybrid": {
+  "residual_elec": 18.55,
+  "pv_area_m2": 23.2,
+  "total_footprint_m2": 143.2
+ },
+ "crossover": "PV-only wins area (>=45.9 m2 vs 143.2 m2); hybrid wins storage/risk; doctrine=hybrid",
+ "final_table": [
+  [
+   "cascade-only",
+   "69.9% base / 76.6% w-Stirling",
+   "120 m2 aperture",
+   "row-112 components re-derived",
+   "instrumented-prototype coverage meter vs 43.09 kWh/d"
+  ],
+  [
+   "PV-only COP4",
+   "100% services annual-avg (storage caveat)",
+   "42.0 m2 panels",
+   "physics G-area; COP/MODEL-PRIOR",
+   "metered SCOP < 2.0 OR one-season generation vs predicted +/-10%"
+  ],
+  [
+   "PV-only COP2",
+   "100% services annual-avg (storage caveat)",
+   "53.8 m2 panels",
+   "physics G-area; COP MODEL-PRIOR",
+   "same, plus winter PSH fetch (GAP)"
+  ],
+  [
+   "hybrid",
+   "100% services, no thermal battery",
+   "120 m2 + 23.2 m2",
+   "cascade + PV physics",
+   "winter coincidence meter: Dec demand peak vs PSH trough on same datalogger"
+  ]
+ ],
+ "final_statement": "At SE-Missouri 4.75 sun-hours mid-band: cascade covers 69.9% (76.6% with Stirling) of the 61.64 kWh/d EIA baseline from 120 m2 aperture; PV-only covers 100% of services from 42.0-53.8 m2 of panels ONLY after full electrification at COP 4.0-2.0 with December-sizing to 62.4-79.8 m2 and night battery buffering; hybrid (doctrine) = 120 m2 aperture + 23.2 m2 PV at 100% services without thermal storage. D-1 desiccant verdict propagates ZERO coverage change (cold channel demand-capped); it deepens the falsification margin instead.",
+ "falsifiers": {
+  "cascade_row": "row-112 instrumented-prototype suite (T_supply kill + coverage meter)",
+  "pv_rows": "revenue-grade meter + pyranometer, one season vs predicted +/-10%",
+  "cop_rows": "metered seasonal SCOP; <2.0 kills COP2 row outright",
+  "hybrid_row": "winter-coincidence datalogger (Dec demand peak vs PSH trough)",
+  "dec_psh": "GAP -> cheater pod: TMY-december-psh-37N (fetch NREL/PVWatts before build)"
+ },
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: pv-module-eta-site-specific (industry band used)",
+  "GAP -> cheater pod: december-psh-se-missouri (3.2 MODEL-PRIOR)",
+  "GAP -> cheater pod: battery-cost-crossover ($ not invented; qualitative)"
+ ],
+ "receipt_sha256": "62b045979ed6637710ec2ba52292768ef80c764c3d8859fddb359c77ea3296c7",
+ "blake2b256_canonical": "6f91db40fac698c96f7ed1d3d2fbc2debf7cadc52b53347948347e4065800b0a"
+}
