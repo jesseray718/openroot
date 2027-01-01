@@ -1,0 +1,352 @@
+{
+ "subtask": "FF Stage 2 \u2014 mechanical uncapped",
+ "utc": "2027-01-01T05:10:13.030511+00:00",
+ "mode": "live",
+ "stage1_frozen_inputs": {
+  "Q_hot_kwh_d": 79.22,
+  "Th_top_C": 84.01,
+  "Tc_register_C": 16.55,
+  "T_earth_variant_C": 14.55,
+  "source": "FF1_THERMALUNCAPP_receipt.json (chain row 118)"
+ },
+ "carnot": {
+  "eta_adopted": 0.18888,
+  "eta_earth_floor": 0.19448,
+  "eta_ambient_contrast_rejected": 0.16522,
+  "eta_killthr_drift": 0.1802,
+  "eta_pess_drift": 0.16844,
+  "d_eta_per_K_th": 0.2271,
+  "W_carnot_ceiling_kwh_d": 14.96
+ },
+ "conventions": {
+  "A": {
+   "locator": "CORRECTIONS_cascade_vs_pv_coverage.md:49 (SEEN)",
+   "abs_band": [
+    0.00944,
+    0.01511
+   ]
+  },
+  "B": {
+   "locator": "docs/Breathing_Cascade_Spec_v1.1.md:77 (SEEN)",
+   "abs_band": [
+    0.07,
+    0.11
+   ]
+  },
+  "conflict_flagged": true,
+  "bridge_needs_cite": "row-112 Stirling-elec 4.10 kWh/d vs B-shaft minus drivetrain"
+ },
+ "shaft_surface": [
+  {
+   "conv": "A",
+   "f_abs": 0.00944,
+   "x": 0.25,
+   "W_kwh_d": 0.187,
+   "W_kw_window": 0.037,
+   "hot_remaining": 59.415,
+   "cold_increment": 19.618,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.00944,
+   "x": 0.5,
+   "W_kwh_d": 0.374,
+   "W_kw_window": 0.075,
+   "hot_remaining": 39.61,
+   "cold_increment": 39.236,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.00944,
+   "x": 0.75,
+   "W_kwh_d": 0.561,
+   "W_kw_window": 0.112,
+   "hot_remaining": 19.805,
+   "cold_increment": 58.854,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.00944,
+   "x": 1.0,
+   "W_kwh_d": 0.748,
+   "W_kw_window": 0.15,
+   "hot_remaining": 0.0,
+   "cold_increment": 78.472,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01228,
+   "x": 0.25,
+   "W_kwh_d": 0.243,
+   "W_kw_window": 0.049,
+   "hot_remaining": 59.415,
+   "cold_increment": 19.562,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01228,
+   "x": 0.5,
+   "W_kwh_d": 0.486,
+   "W_kw_window": 0.097,
+   "hot_remaining": 39.61,
+   "cold_increment": 39.124,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01228,
+   "x": 0.75,
+   "W_kwh_d": 0.729,
+   "W_kw_window": 0.146,
+   "hot_remaining": 19.805,
+   "cold_increment": 58.686,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01228,
+   "x": 1.0,
+   "W_kwh_d": 0.973,
+   "W_kw_window": 0.195,
+   "hot_remaining": 0.0,
+   "cold_increment": 78.247,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01511,
+   "x": 0.25,
+   "W_kwh_d": 0.299,
+   "W_kw_window": 0.06,
+   "hot_remaining": 59.415,
+   "cold_increment": 19.506,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01511,
+   "x": 0.5,
+   "W_kwh_d": 0.599,
+   "W_kw_window": 0.12,
+   "hot_remaining": 39.61,
+   "cold_increment": 39.011,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01511,
+   "x": 0.75,
+   "W_kwh_d": 0.898,
+   "W_kw_window": 0.18,
+   "hot_remaining": 19.805,
+   "cold_increment": 58.517,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "A",
+   "f_abs": 0.01511,
+   "x": 1.0,
+   "W_kwh_d": 1.197,
+   "W_kw_window": 0.239,
+   "hot_remaining": 0.0,
+   "cold_increment": 78.023,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.07,
+   "x": 0.25,
+   "W_kwh_d": 1.386,
+   "W_kw_window": 0.277,
+   "hot_remaining": 59.415,
+   "cold_increment": 18.419,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.07,
+   "x": 0.5,
+   "W_kwh_d": 2.773,
+   "W_kw_window": 0.555,
+   "hot_remaining": 39.61,
+   "cold_increment": 36.837,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.07,
+   "x": 0.75,
+   "W_kwh_d": 4.159,
+   "W_kw_window": 0.832,
+   "hot_remaining": 19.805,
+   "cold_increment": 55.256,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.07,
+   "x": 1.0,
+   "W_kwh_d": 5.545,
+   "W_kw_window": 1.109,
+   "hot_remaining": 0.0,
+   "cold_increment": 73.675,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.09,
+   "x": 0.25,
+   "W_kwh_d": 1.782,
+   "W_kw_window": 0.356,
+   "hot_remaining": 59.415,
+   "cold_increment": 18.023,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.09,
+   "x": 0.5,
+   "W_kwh_d": 3.565,
+   "W_kw_window": 0.713,
+   "hot_remaining": 39.61,
+   "cold_increment": 36.045,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.09,
+   "x": 0.75,
+   "W_kwh_d": 5.347,
+   "W_kw_window": 1.069,
+   "hot_remaining": 19.805,
+   "cold_increment": 54.068,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.09,
+   "x": 1.0,
+   "W_kwh_d": 7.13,
+   "W_kw_window": 1.426,
+   "hot_remaining": 0.0,
+   "cold_increment": 72.09,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.11,
+   "x": 0.25,
+   "W_kwh_d": 2.179,
+   "W_kw_window": 0.436,
+   "hot_remaining": 59.415,
+   "cold_increment": 17.626,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.11,
+   "x": 0.5,
+   "W_kwh_d": 4.357,
+   "W_kw_window": 0.871,
+   "hot_remaining": 39.61,
+   "cold_increment": 35.253,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.11,
+   "x": 0.75,
+   "W_kwh_d": 6.536,
+   "W_kw_window": 1.307,
+   "hot_remaining": 19.805,
+   "cold_increment": 52.879,
+   "identity_residual": 0.0
+  },
+  {
+   "conv": "B",
+   "f_abs": 0.11,
+   "x": 1.0,
+   "W_kwh_d": 8.714,
+   "W_kw_window": 1.743,
+   "hot_remaining": 0.0,
+   "cold_increment": 70.506,
+   "identity_residual": 0.0
+  }
+ ],
+ "derating_option": {
+  "eta_derated": 0.16316,
+  "W_ceiling_derated_kwh_d": 12.93,
+  "approaches_assumed_K": [
+   5.0,
+   5.0
+  ]
+ },
+ "exergy_map": [
+  {
+   "tag": "A-mid(6.5%C)",
+   "f_abs": 0.01228,
+   "W_kwh_d": 0.97,
+   "nodes_kW": {
+    "M0_tap": 15.844,
+    "M1_inlet": 15.844,
+    "M2_shaft": 0.195,
+    "M3_cond_rej": 15.649,
+    "M4_bypass": 0.0
+   },
+   "exergy_kwh_d": {
+    "X_in": 14.96,
+    "X_shaft": 0.97,
+    "X_rej_lowgrade": 1.33,
+    "destruction_engine": 12.66
+   },
+   "restamp": true
+  },
+  {
+   "tag": "B-mid(9% flux)",
+   "f_abs": 0.09,
+   "W_kwh_d": 7.13,
+   "nodes_kW": {
+    "M0_tap": 15.844,
+    "M1_inlet": 15.844,
+    "M2_shaft": 1.426,
+    "M3_cond_rej": 14.418,
+    "M4_bypass": 0.0
+   },
+   "exergy_kwh_d": {
+    "X_in": 14.96,
+    "X_shaft": 7.13,
+    "X_rej_lowgrade": 1.22,
+    "destruction_engine": 6.61
+   },
+   "restamp": true
+  }
+ ],
+ "rmh_alternative_row": {
+  "tap_C": 264.0,
+  "eta_C": 0.46067,
+  "carnot_ceiling_kwh_d": 36.5,
+  "status": "alternative source, not additive"
+ },
+ "conservation_identity_max_residual": 0.0,
+ "falsifiers": {
+  "M0": "stratified RTD string top-zone >= predicted-2K else eta_C overstated",
+  "M1": "manifold T probe + flowmeter vs x*15.844 kW +/-15%",
+  "M2": "dynamometer/Prony-brake calorimetry vs predicted W +/-20%",
+  "M3": "cold-loop flowmeter+dT vs predicted Q_rej +/-10%; reject T >= 21.5+-1.5C",
+  "M4": "duct T/RH traverse vs (1-x) share +/-10% (x<1 rows only)"
+ },
+ "verdict": "STAGE-2 UNCAPPED VERDICT: honest machine-frame Carnot bracket eta_C = 0.1889 (Th 84.01C storage top vs Tc 16.55C COLD REGISTER \u2014 integrating the tank RAISES available work 2.37 pts vs the legacy ambient contrast). Full-availability shaft ceilings: Carnot-theoretic 14.96 kWh/d (unreachable); A-harsh convention (5-8% of Carnot) 0.75-1.20 kWh/d; B-generator convention (7-11% of through-flux) 5.55-8.71 kWh/d. Convention conflict ~7x FLAGGED for reconciliation (both SEEN lineage; row-112's 4.10 elec line bridges plausibly to B-minus-drivetrain, NEEDS-CITE). Conservation identity hot_rem + cold_inc + W = Q EXACTLY at every routing point (max residual 0.0e+00): the engine converts heat to shaft OPTION VALUE without creating total \u2014 so 'full availability' prices the shaft, and the x-choice is a policy mix deferred to Stage 4 with household numbers. Rule C-1 honored: every efficiency row carries its complement disposition (condenser rejection captured as low-grade cold into the tank coil circuit \u2014 PROPOSAL-labeled coupling).",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: stirling-convention-reconciliation (A vs B ~7x conflict; row-112 4.10 elec bridge NEEDS-CITE)",
+  "GAP -> cheater pod: condenser-coupling-hydraulics (cold-tank coil coupling is PROPOSAL)",
+  "GAP -> cheater pod: finite-dt-approaches-measured (5K/5K ASSUMPTION band)",
+  "GAP -> cheater pod: drivetrain-losses-site-specific (motor/belt factors from business-plan prose only)"
+ ],
+ "receipt_sha256": "426a522dcf66e91c0a4af5cdfbe617b1cb7afd8d5e8cdfceaa1d6f1b385e96ed",
+ "blake2b256_canonical": "890c8032e8083b593169c131198eedc704a620b0dba327373d67e9b51d169b4d"
+}
