@@ -1,0 +1,79 @@
+{
+ "component": "G-3 aerodisc",
+ "utc": "2027-01-01T04:13:34.836265+00:00",
+ "mode": "live",
+ "corpus_basis": {
+  "wiki_cell": "fts_index.db rowid:7 knowledge_fts wiki/Aero-Disc-Exchanger.md (title-only, SEEN)",
+  "prefab_series_claim": "aerocement-thermal-labyrinth-v1.pod.sqlite3 cell t:932df896... (SEEN)",
+  "gfrc_cell": "same pod cell t:bfbe089b... (SEEN)"
+ },
+ "area_rows": [
+  {
+   "D_m": 1.0,
+   "planform_m2": 0.79,
+   "effective_matrix_area_m2": 0.94,
+   "panel_5m2_equivalents": 0.19,
+   "aperture_needed_for_120m2": 100.0
+  },
+  {
+   "D_m": 2.0,
+   "planform_m2": 3.14,
+   "effective_matrix_area_m2": 3.77,
+   "panel_5m2_equivalents": 0.75,
+   "aperture_needed_for_120m2": 100.0
+  },
+  {
+   "D_m": 3.0,
+   "planform_m2": 7.07,
+   "effective_matrix_area_m2": 8.48,
+   "panel_5m2_equivalents": 1.7,
+   "aperture_needed_for_120m2": 100.0
+  },
+  {
+   "D_m": 4.0,
+   "planform_m2": 12.57,
+   "effective_matrix_area_m2": 15.08,
+   "panel_5m2_equivalents": 3.02,
+   "aperture_needed_for_120m2": 100.0
+  }
+ ],
+ "curv_rows": [
+  {
+   "D_m": 1.0,
+   "turns": 1,
+   "track_length_m": 2.0,
+   "friction_ratio_vs_straight_same_L": ">=1.0 (bound; curvature term needs NEW physics \u2014 refused)",
+   "L_over_aperture": 2.6
+  },
+  {
+   "D_m": 2.0,
+   "turns": 2,
+   "track_length_m": 8.2,
+   "friction_ratio_vs_straight_same_L": ">=1.0 (bound; curvature term needs NEW physics \u2014 refused)",
+   "L_over_aperture": 2.6
+  },
+  {
+   "D_m": 3.0,
+   "turns": 3,
+   "track_length_m": 18.4,
+   "friction_ratio_vs_straight_same_L": ">=1.0 (bound; curvature term needs NEW physics \u2014 refused)",
+   "L_over_aperture": 2.6
+  },
+  {
+   "D_m": 4.0,
+   "turns": 4,
+   "track_length_m": 32.7,
+   "friction_ratio_vs_straight_same_L": ">=1.0 (bound; curvature term needs NEW physics \u2014 refused)",
+   "L_over_aperture": 2.6
+  }
+ ],
+ "verdict": "PENDING-FALSIFIABLE \u2014 corpus holds NO dimensions and NO vortex-enhancement data (wiki cell title-only, fts_index.db r7 SEEN); geometry math shows disc planform area pi*D^2/4 with effective matrix ~0.6*2*planform (ASSUMPTION) cannot reach 120 m2 aperture-equivalent exchange area at D<=4 m without exceeding flat-panel simplicity, and any curvature friction penalty number would require inventing physics beyond v63 (refused per task constraint). Deciding bench test: tabletop smoke-flow delta test \u2014 3D-printed spiral-track disc channel vs straight channel, equal aperture footprint, equal flow; ACCEPTANCE: heat-transfer coefficient (Nu or UA/watt) >=10% better OR pressure drop <= same at equal throughput, sustained 30 min; plus outdoor joule-meter A/B at >=800 W/m2 flux. Until then: DO NOT ADOPT.",
+ "eff_factor_assumption": 0.6,
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: aerodisc-dimensions (no corpus cell)",
+  "GAP -> cheater pod: aerodisc-vortex-bench-data (zero quantitative cells)",
+  "GAP -> cheater pod: gfrc-curved-shell-cost (no corpus cell)"
+ ],
+ "receipt_sha256": "e785c6742908a9201b5f0e3c998e4ef5fc452f375c55efad871aa33c25ceb348",
+ "blake2b256_canonical": "8232b46d908c5f895732da216dcfe892f9b5bf113ceaf5a12bc932472f3b62ac"
+}

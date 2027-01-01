@@ -1,0 +1,253 @@
+{
+ "sweep": "G-2 topology (+G-7 chimney)",
+ "utc": "2027-01-01T04:13:34.806638+00:00",
+ "mode": "live",
+ "physics": "same v63 compute_flow, constants patched per case",
+ "constraints": {
+  "aperture_m2": 120.0,
+  "band_hi_C": 86.0,
+  "radiative_ceiling_C": 341.0,
+  "resid_tol": 0.001
+ },
+ "parallelism_rows": [
+  {
+   "n_ch": 4,
+   "flow_kgs": 0.181,
+   "temp_C": 108.15,
+   "q_water_W": 7934,
+   "resid": 8.77e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 39.7
+  },
+  {
+   "n_ch": 8,
+   "flow_kgs": 0.3495,
+   "temp_C": 100.25,
+   "q_water_W": 13236,
+   "resid": 5.25e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 66.2
+  },
+  {
+   "n_ch": 12,
+   "flow_kgs": 0.4995,
+   "temp_C": 90.82,
+   "q_water_W": 15368,
+   "resid": 8.75e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 76.8
+  },
+  {
+   "n_ch": 16,
+   "flow_kgs": 0.636,
+   "temp_C": 83.05,
+   "q_water_W": 15844,
+   "resid": 7.19e-05,
+   "converged": true,
+   "in_band": true,
+   "below_ceiling": true,
+   "kwh_day_5sun": 79.2
+  },
+  {
+   "n_ch": 20,
+   "flow_kgs": 0.7625,
+   "temp_C": 76.91,
+   "q_water_W": 15467,
+   "resid": 6.23e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 77.3
+  },
+  {
+   "n_ch": 24,
+   "flow_kgs": 0.8813,
+   "temp_C": 72.0,
+   "q_water_W": 14616,
+   "resid": 5.6e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 73.1
+  },
+  {
+   "n_ch": 32,
+   "flow_kgs": 1.1018,
+   "temp_C": 64.67,
+   "q_water_W": 12187,
+   "resid": 4.84e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 60.9
+  },
+  {
+   "n_ch": 40,
+   "flow_kgs": 1.3051,
+   "temp_C": 59.46,
+   "q_water_W": 9301,
+   "resid": 4.41e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 46.5
+  }
+ ],
+ "depth_rows": [
+  {
+   "D": 12,
+   "panel_L": 7.071,
+   "panel_W": 1.414,
+   "panel_area_m2": 10.0,
+   "flow_kgs": 0.6949,
+   "temp_C": 80.84,
+   "q_water_W": 16151,
+   "resid": 9.04e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 80.8
+  },
+  {
+   "D": 24,
+   "panel_L": 5.0,
+   "panel_W": 1.0,
+   "panel_area_m2": 5.0,
+   "flow_kgs": 0.636,
+   "temp_C": 83.05,
+   "q_water_W": 15844,
+   "resid": 7.19e-05,
+   "converged": true,
+   "in_band": true,
+   "below_ceiling": true,
+   "kwh_day_5sun": 79.2
+  },
+  {
+   "D": 48,
+   "panel_L": 3.536,
+   "panel_W": 0.707,
+   "panel_area_m2": 2.5,
+   "flow_kgs": 0.6221,
+   "temp_C": 83.37,
+   "q_water_W": 15650,
+   "resid": 8.36e-05,
+   "converged": true,
+   "in_band": true,
+   "below_ceiling": true,
+   "kwh_day_5sun": 78.2
+  },
+  {
+   "D": 96,
+   "panel_L": 2.5,
+   "panel_W": 0.5,
+   "panel_area_m2": 1.25,
+   "flow_kgs": 0.6248,
+   "temp_C": 83.03,
+   "q_water_W": 15555,
+   "resid": 8.15e-05,
+   "converged": true,
+   "in_band": true,
+   "below_ceiling": true,
+   "kwh_day_5sun": 77.8
+  },
+  {
+   "D": 192,
+   "panel_L": 1.768,
+   "panel_W": 0.354,
+   "panel_area_m2": 0.625,
+   "flow_kgs": 0.6985,
+   "temp_C": 79.24,
+   "q_water_W": 15396,
+   "resid": 8.82e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 77.0
+  },
+  {
+   "D": 384,
+   "panel_L": 1.25,
+   "panel_W": 0.25,
+   "panel_area_m2": 0.312,
+   "flow_kgs": 0.7296,
+   "temp_C": 77.75,
+   "q_water_W": 15259,
+   "resid": 5.42e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 76.3
+  }
+ ],
+ "chimney_rows": [
+  {
+   "chimney_m": 6,
+   "flow_kgs": 0.588,
+   "temp_C": 85.65,
+   "q_water_W": 15800,
+   "resid": 4.69e-05,
+   "converged": true,
+   "in_band": true,
+   "below_ceiling": true,
+   "kwh_day_5sun": 79.0
+  },
+  {
+   "chimney_m": 8,
+   "flow_kgs": 0.636,
+   "temp_C": 83.05,
+   "q_water_W": 15844,
+   "resid": 7.19e-05,
+   "converged": true,
+   "in_band": true,
+   "below_ceiling": true,
+   "kwh_day_5sun": 79.2
+  },
+  {
+   "chimney_m": 10,
+   "flow_kgs": 0.6788,
+   "temp_C": 80.86,
+   "q_water_W": 15790,
+   "resid": 4.37e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 78.9
+  },
+  {
+   "chimney_m": 12,
+   "flow_kgs": 0.7177,
+   "temp_C": 78.97,
+   "q_water_W": 15672,
+   "resid": 6.55e-05,
+   "converged": true,
+   "in_band": false,
+   "below_ceiling": true,
+   "kwh_day_5sun": 78.4
+  }
+ ],
+ "champion": {
+  "n_ch": 16,
+  "flow_kgs": 0.636,
+  "temp_C": 83.05,
+  "q_water_W": 15844,
+  "resid": 7.19e-05,
+  "converged": true,
+  "in_band": true,
+  "below_ceiling": true,
+  "kwh_day_5sun": 79.2
+ },
+ "incumbent_q_W": 15844,
+ "margin_pct": 0.0,
+ "max_converged_inband_depth": 96,
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: manifold-balancing-hardware (v63 assumes equal split across n_ch; real manifolds need orifice balancing \u2014 no corpus cell)"
+ ],
+ "receipt_sha256": "a1daca3aa1fd6430ec4c216c25e791ca5863cdc424e3eea324cbe035f42b4040",
+ "blake2b256_canonical": "fa8be0a01144ce1a2a207d131f73ff5812b11184e6846dbf33b6f8848b144198"
+}

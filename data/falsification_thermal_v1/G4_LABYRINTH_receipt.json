@@ -1,0 +1,511 @@
+{
+ "component": "G-4 labyrinth",
+ "utc": "2027-01-01T04:13:34.865025+00:00",
+ "mode": "live",
+ "anchors": {
+  "cogen_cold_kwh_day": 30.16,
+  "ground_fraction_assumption": 0.35,
+  "k_soil_assumption": 1.5,
+  "frost_depth_assumption_m": 0.6
+ },
+ "rows": [
+  {
+   "interface": "direct",
+   "depth_m": 0.5,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.244,
+   "U_W_per_mK": 4.093,
+   "L_needed_m": 10.7,
+   "note": "soil contact only",
+   "above_frost_line": true
+  },
+  {
+   "interface": "direct",
+   "depth_m": 0.5,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.201,
+   "U_W_per_mK": 4.968,
+   "L_needed_m": 8.9,
+   "note": "soil contact only",
+   "above_frost_line": true
+  },
+  {
+   "interface": "direct",
+   "depth_m": 0.5,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.147,
+   "U_W_per_mK": 6.799,
+   "L_needed_m": 6.5,
+   "note": "soil contact only",
+   "above_frost_line": true
+  },
+  {
+   "interface": "direct",
+   "depth_m": 1.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.318,
+   "U_W_per_mK": 3.146,
+   "L_needed_m": 14.0,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 1.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.275,
+   "U_W_per_mK": 3.639,
+   "L_needed_m": 12.1,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 1.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.221,
+   "U_W_per_mK": 4.532,
+   "L_needed_m": 9.7,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 1.5,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.361,
+   "U_W_per_mK": 2.771,
+   "L_needed_m": 15.9,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 1.5,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.318,
+   "U_W_per_mK": 3.146,
+   "L_needed_m": 14.0,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 1.5,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.264,
+   "U_W_per_mK": 3.793,
+   "L_needed_m": 11.6,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 2.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.391,
+   "U_W_per_mK": 2.555,
+   "L_needed_m": 17.2,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 2.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.348,
+   "U_W_per_mK": 2.87,
+   "L_needed_m": 15.3,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 2.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.294,
+   "U_W_per_mK": 3.399,
+   "L_needed_m": 12.9,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 3.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.434,
+   "U_W_per_mK": 2.302,
+   "L_needed_m": 19.1,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 3.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.391,
+   "U_W_per_mK": 2.555,
+   "L_needed_m": 17.2,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "direct",
+   "depth_m": 3.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.337,
+   "U_W_per_mK": 2.966,
+   "L_needed_m": 14.8,
+   "note": "soil contact only",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 0.5,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.521,
+   "U_W_per_mK": 1.921,
+   "L_needed_m": 22.9,
+   "note": "void 0.1 m (cond 6.12 + rad 0.29 K/W per m ||) + soil",
+   "above_frost_line": true
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 0.5,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.385,
+   "U_W_per_mK": 2.594,
+   "L_needed_m": 17.0,
+   "note": "void 0.1 m (cond 4.08 + rad 0.19 K/W per m ||) + soil",
+   "above_frost_line": true
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 0.5,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.258,
+   "U_W_per_mK": 3.882,
+   "L_needed_m": 11.3,
+   "note": "void 0.1 m (cond 2.45 + rad 0.12 K/W per m ||) + soil",
+   "above_frost_line": true
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 1.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.594,
+   "U_W_per_mK": 1.683,
+   "L_needed_m": 26.1,
+   "note": "void 0.1 m (cond 6.12 + rad 0.29 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 1.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.459,
+   "U_W_per_mK": 2.178,
+   "L_needed_m": 20.2,
+   "note": "void 0.1 m (cond 4.08 + rad 0.19 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 1.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.331,
+   "U_W_per_mK": 3.02,
+   "L_needed_m": 14.6,
+   "note": "void 0.1 m (cond 2.45 + rad 0.12 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 1.5,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.637,
+   "U_W_per_mK": 1.569,
+   "L_needed_m": 28.0,
+   "note": "void 0.1 m (cond 6.12 + rad 0.29 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 1.5,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.502,
+   "U_W_per_mK": 1.992,
+   "L_needed_m": 22.1,
+   "note": "void 0.1 m (cond 4.08 + rad 0.19 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 1.5,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.374,
+   "U_W_per_mK": 2.673,
+   "L_needed_m": 16.5,
+   "note": "void 0.1 m (cond 2.45 + rad 0.12 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 2.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.668,
+   "U_W_per_mK": 1.498,
+   "L_needed_m": 29.4,
+   "note": "void 0.1 m (cond 6.12 + rad 0.29 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 2.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.533,
+   "U_W_per_mK": 1.878,
+   "L_needed_m": 23.4,
+   "note": "void 0.1 m (cond 4.08 + rad 0.19 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 2.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.405,
+   "U_W_per_mK": 2.471,
+   "L_needed_m": 17.8,
+   "note": "void 0.1 m (cond 2.45 + rad 0.12 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 3.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.711,
+   "U_W_per_mK": 1.407,
+   "L_needed_m": 31.3,
+   "note": "void 0.1 m (cond 6.12 + rad 0.29 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 3.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.576,
+   "U_W_per_mK": 1.737,
+   "L_needed_m": 25.3,
+   "note": "void 0.1 m (cond 4.08 + rad 0.19 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "air_gap",
+   "depth_m": 3.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.448,
+   "U_W_per_mK": 2.234,
+   "L_needed_m": 19.7,
+   "note": "void 0.1 m (cond 2.45 + rad 0.12 K/W per m ||) + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 0.5,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.443,
+   "U_W_per_mK": 2.256,
+   "L_needed_m": 19.5,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": true
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 0.5,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.334,
+   "U_W_per_mK": 2.995,
+   "L_needed_m": 14.7,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": true
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 0.5,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.227,
+   "U_W_per_mK": 4.412,
+   "L_needed_m": 10.0,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": true
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 1.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.517,
+   "U_W_per_mK": 1.935,
+   "L_needed_m": 22.7,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 1.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.407,
+   "U_W_per_mK": 2.454,
+   "L_needed_m": 17.9,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 1.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.3,
+   "U_W_per_mK": 3.331,
+   "L_needed_m": 13.2,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 1.5,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.56,
+   "U_W_per_mK": 1.786,
+   "L_needed_m": 24.6,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 1.5,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.45,
+   "U_W_per_mK": 2.22,
+   "L_needed_m": 19.8,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 1.5,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.343,
+   "U_W_per_mK": 2.913,
+   "L_needed_m": 15.1,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 2.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.59,
+   "U_W_per_mK": 1.694,
+   "L_needed_m": 26.0,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 2.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.481,
+   "U_W_per_mK": 2.079,
+   "L_needed_m": 21.2,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 2.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.374,
+   "U_W_per_mK": 2.676,
+   "L_needed_m": 16.4,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 3.0,
+   "d_m": 0.2,
+   "R_K_per_W_per_m": 0.633,
+   "U_W_per_mK": 1.579,
+   "L_needed_m": 27.9,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 3.0,
+   "d_m": 0.3,
+   "R_K_per_W_per_m": 0.524,
+   "U_W_per_mK": 1.908,
+   "L_needed_m": 23.0,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  },
+  {
+   "interface": "gravel",
+   "depth_m": 3.0,
+   "d_m": 0.5,
+   "R_K_per_W_per_m": 0.417,
+   "U_W_per_mK": 2.399,
+   "L_needed_m": 18.3,
+   "note": "0.15 m gravel pack + soil",
+   "above_frost_line": false
+  }
+ ],
+ "winner": {
+  "interface": "direct",
+  "depth_m": 1.0,
+  "d_m": 0.5,
+  "R_K_per_W_per_m": 0.221,
+  "U_W_per_mK": 4.532,
+  "L_needed_m": 9.7,
+  "note": "soil contact only",
+  "above_frost_line": false
+ },
+ "sensitivity_direct": [
+  {
+   "depth_m": 0.8,
+   "L_needed_m": 11.0
+  },
+  {
+   "depth_m": 1.0,
+   "L_needed_m": 12.1
+  },
+  {
+   "depth_m": 1.2,
+   "L_needed_m": 12.9
+  },
+  {
+   "depth_m": 1.5,
+   "L_needed_m": 14.0
+  },
+  {
+   "depth_m": 1.8,
+   "L_needed_m": 14.8
+  },
+  {
+   "depth_m": 2.0,
+   "L_needed_m": 15.3
+  },
+  {
+   "depth_m": 2.5,
+   "L_needed_m": 16.4
+  }
+ ],
+ "verdict": "AIR-GAP QUESTION ANSWERED: NO for the primary cold reservoir \u2014 the void adds 0.50 vs 0.32 K/W per m (direct burial), i.e. the gap THROTTLES the ground-contact cold reservoir the labyrinth relies on. Air gap wins ONLY where frost heave/drainage control dominates (then gravel bed is the better compromise: drainage without full throttling). Optimum for conduction duty: direct burial, depth 1.0 m (> frost 0.6 m), d = 0.5 m, run 9.7 m. Slope: >=1% continuous upward OR bleed valves at every high point (corpus cell t:f0fd3e4c... SEEN \u2014 air locks block flow).",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: site-soil-thermal-properties (K_soil 1.5 ASSUMPTION)",
+  "GAP -> cheater pod: se-missouri-frost-depth (0.6 m ASSUMPTION)",
+  "GAP -> cheater pod: labyrinth-duty-split (ground fraction 0.35 ASSUMPTION)"
+ ],
+ "receipt_sha256": "7ff7c595c8df269d862dc34f7fb36ea078bbe223315770a04d4aada14a82576c",
+ "blake2b256_canonical": "3a7e729bc81e04312edec538e32efb2669a2c33c99af756644b9b4a39c4e75e0"
+}

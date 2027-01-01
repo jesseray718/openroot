@@ -1,0 +1,99 @@
+{
+ "component": "G-5 cold tank + radiative lid",
+ "utc": "2027-01-01T04:13:34.893465+00:00",
+ "mode": "live",
+ "anchors": {
+  "cold_kwh_day_script_backed": 30.16,
+  "night_h_assumption": 10.0,
+  "flux_band_W_m2_model_prior": [
+   40.0,
+   60.0,
+   80.0
+  ],
+  "eps_lid_seen": "openroot_content_graph.sqlite rowid:30 (eps>0.9 night-sky radiation)"
+ },
+ "tank_volume_m3": 1.297,
+ "shape_rows": [
+  {
+   "H_over_D": 0.5,
+   "D_m": 1.49,
+   "H_m": 0.74,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 6.97,
+   "surface_per_volume_m2_m3": 5.37,
+   "strat_note": "mixing-prone"
+  },
+  {
+   "H_over_D": 1.0,
+   "D_m": 1.18,
+   "H_m": 1.18,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 6.58,
+   "surface_per_volume_m2_m3": 5.08,
+   "strat_note": "mixing-prone"
+  },
+  {
+   "H_over_D": 1.5,
+   "D_m": 1.03,
+   "H_m": 1.55,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 6.7,
+   "surface_per_volume_m2_m3": 5.17,
+   "strat_note": "mixing-prone"
+  },
+  {
+   "H_over_D": 2.0,
+   "D_m": 0.94,
+   "H_m": 1.88,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 6.91,
+   "surface_per_volume_m2_m3": 5.33,
+   "strat_note": "weak-mixing"
+  },
+  {
+   "H_over_D": 2.5,
+   "D_m": 0.87,
+   "H_m": 2.18,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 7.15,
+   "surface_per_volume_m2_m3": 5.51,
+   "strat_note": "weak-mixing"
+  },
+  {
+   "H_over_D": 3.0,
+   "D_m": 0.82,
+   "H_m": 2.46,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 7.38,
+   "surface_per_volume_m2_m3": 5.69,
+   "strat_note": "weak-mixing"
+  },
+  {
+   "H_over_D": 4.0,
+   "D_m": 0.74,
+   "H_m": 2.98,
+   "volume_m3": 1.297,
+   "envelope_area_m2": 7.84,
+   "surface_per_volume_m2_m3": 6.04,
+   "strat_note": "weak-mixing"
+  }
+ ],
+ "winner_shape": {
+  "H_over_D": 3.0,
+  "D_m": 0.82,
+  "H_m": 2.46,
+  "volume_m3": 1.297,
+  "envelope_area_m2": 7.38,
+  "surface_per_volume_m2_m3": 5.69,
+  "strat_note": "weak-mixing"
+ },
+ "lid_area_mid_m2": 50.3,
+ "verdict": "TANK WINNER: tall-narrow H/D=3.0, D=0.82 m, H=2.46 m, V=1.30 m3 (6-h buffer @ dT 5.0 K ASSUMPTION). LID: needs ~50 m2 dedicated sky-view at 60 W/m2 mid-band (band 40.0-80.0 MODEL-PRIOR); lid ALONE cannot regenerate the full 30.16 kWh/day cold product on shareable roof area -> HYBRID: lid + labyrinth night share. Falsifying sensor: net-radius radiometer or pyrgeometry pair measuring lid-plane net longwave at night; threshold: sustained net flux <40.0 W/m2 under eps>=0.9 clear sky falsifies the mid-band budget.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: measured-local-night-sky-flux (band MODEL-PRIOR)",
+  "GAP -> cheater pod: dew-film-eps-degradation (20-40% MODEL-PRIOR)",
+  "GAP -> cheater pod: night-window-length (10 h ASSUMPTION)"
+ ],
+ "receipt_sha256": "1c621e0ac71951008ac4862dd7c595aed5f2808cc641783feb082dcbda578041",
+ "blake2b256_canonical": "952bdd1b991b2d1635e4ad3c4e4caab249b59c60c7a16e502ab1ef438fae908a"
+}

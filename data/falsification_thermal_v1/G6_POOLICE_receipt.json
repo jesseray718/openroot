@@ -1,0 +1,58 @@
+{
+ "component": "G-6 night pool ice",
+ "utc": "2027-01-01T04:13:34.921886+00:00",
+ "mode": "live",
+ "anchors": {
+  "night_flux_W_m2_model_prior": [
+   40.0,
+   60.0,
+   80.0
+  ],
+  "L_fusion_J_kg_script_backed": 334000.0,
+  "night_RH_assumption": 85,
+  "T_night_C_assumption": 22.0,
+  "rewarm_penalty_assumption": 0.3
+ },
+ "wetbulb_night_C": 20.1,
+ "depth_rows": [
+  {
+   "depth_cm": 1.0,
+   "water_kg_m2": 10.0,
+   "Q_sens_kJ": 837.2,
+   "Q_remove_kJ": 2160.0,
+   "ice_kg_m2": 3.96,
+   "ice_fraction": 0.396,
+   "ice_thickness_mm": 4.32
+  },
+  {
+   "depth_cm": 5.0,
+   "water_kg_m2": 50.0,
+   "Q_sens_kJ": 4186.0,
+   "Q_remove_kJ": 2160.0,
+   "ice_kg_m2": 0.0,
+   "ice_fraction": 0.0,
+   "ice_thickness_mm": 0.0
+  },
+  {
+   "depth_cm": 10.0,
+   "water_kg_m2": 100.0,
+   "Q_sens_kJ": 8372.0,
+   "Q_remove_kJ": 2160.0,
+   "ice_kg_m2": 0.0,
+   "ice_fraction": 0.0,
+   "ice_thickness_mm": 0.0
+  }
+ ],
+ "pool_usable_fraction": 0.025,
+ "tank_cold_kwh": 30.16,
+ "pool_cold_net_kwh": 0.5,
+ "verdict": "REJECT",
+ "verdict_full": "REJECT \u2014 shallow pool converts at most 40% of its water to ice on a 60 W/m2 night (only the 1 cm film approaches meaningful freezing; 5/10 cm are thermally drowned by their own sensible load). Tank+lid (G-5) delivers the buffered inventory with far less surface exposure and no morning re-warm cliff. POOL IS NOT A PRIMARY COLD SOURCE. HYBRID allowance: a thin (<=2 cm) perimeter frost collar can serve as shoulder-season trim/peak-shave IF area is free, but it cannot replace the tank. Deciding measurement: an ice-thickness gauge (or time-lapse dome camera) over the pool bed reporting nightly ice mm vs the 4.32 mm predicted for 1 cm; threshold: measured ice < 50% of predicted OR morning re-warm loss > 30% falsifies the pool yield model.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: measured-night-sky-flux-local (band MODEL-PRIOR)",
+  "GAP -> cheater pod: night-RH-humidity (85% ASSUMPTION)",
+  "GAP -> cheater pod: morning-rewarm-loss-fraction (30% ASSUMPTION)"
+ ],
+ "receipt_sha256": "91a0fa644358c18ade3bf8e39305b1896bbc5c0e4ba57a873de1256498991c5b",
+ "blake2b256_canonical": "7388bb1e712f7e057cea290317c69e4d089ab2d4941122e16921485cd9b41bfd"
+}

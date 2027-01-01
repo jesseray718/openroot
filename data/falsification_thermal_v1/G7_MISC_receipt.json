@@ -1,0 +1,117 @@
+{
+ "component": "G-7 misc",
+ "utc": "2027-01-01T04:13:34.949798+00:00",
+ "mode": "live",
+ "chimney": {
+  "source": "G2_TOPOLOGY_receipt.json \u00a7chimney_rows (this session)",
+  "rows": "6m: q=15800 in-band | 8m: q=15844 in-band (optimum) | 10m: 15790 OUT | 12m: 15672 OUT",
+  "optimum": "8 m holds; 6 m is the fallback if structural cost dominates (q loss 0.28%)"
+ },
+ "tank_rows": [
+  {
+   "H_over_D": 0.5,
+   "D_m": 1.49,
+   "H_m": 0.75,
+   "thermocline_m": 0.3,
+   "usable_fraction_model_prior": 0.397
+  },
+  {
+   "H_over_D": 1.0,
+   "D_m": 1.18,
+   "H_m": 1.18,
+   "thermocline_m": 0.3,
+   "usable_fraction_model_prior": 0.546
+  },
+  {
+   "H_over_D": 1.5,
+   "D_m": 1.03,
+   "H_m": 1.55,
+   "thermocline_m": 0.3,
+   "usable_fraction_model_prior": 0.606
+  },
+  {
+   "H_over_D": 2.0,
+   "D_m": 0.94,
+   "H_m": 1.88,
+   "thermocline_m": 0.3,
+   "usable_fraction_model_prior": 0.64
+  },
+  {
+   "H_over_D": 3.0,
+   "D_m": 0.82,
+   "H_m": 2.46,
+   "thermocline_m": 0.3,
+   "usable_fraction_model_prior": 0.678
+  },
+  {
+   "H_over_D": 4.0,
+   "D_m": 0.75,
+   "H_m": 2.98,
+   "thermocline_m": 0.3,
+   "usable_fraction_model_prior": 0.699
+  }
+ ],
+ "tank_optimum": {
+  "H_over_D": 4.0,
+  "D_m": 0.75,
+  "H_m": 2.98,
+  "thermocline_m": 0.3,
+  "usable_fraction_model_prior": 0.699
+ },
+ "damper": {
+  "dP_full_Pa": 13.3,
+  "dP_post_hx_Pa": 13.9,
+  "leakage_ratio_postHX_vs_upstream": 1.023
+ },
+ "tilt": {
+  "lat_assumption_deg": 37.0,
+  "rows": [
+   {
+    "load_profile": "annual",
+    "opt_fixed_tilt_deg": 37.0,
+    "azimuth": "south (+/-15 deg acceptable)"
+   },
+   {
+    "load_profile": "summer-weighted (cogen)",
+    "opt_fixed_tilt_deg": 25.0,
+    "azimuth": "south (+/-15 deg acceptable)"
+   },
+   {
+    "load_profile": "winter-weighted (heat-led)",
+    "opt_fixed_tilt_deg": 49.0,
+    "azimuth": "south (+/-15 deg acceptable)"
+   }
+  ]
+ },
+ "duct": {
+  "Le_per_bend_over_D": 30,
+  "rows": [
+   {
+    "bends": 0,
+    "equiv_extra_length_m": 0.0,
+    "friction_penalty_vs_straight_pct": 0.0
+   },
+   {
+    "bends": 2,
+    "equiv_extra_length_m": 18.0,
+    "friction_penalty_vs_straight_pct": 2.1
+   },
+   {
+    "bends": 4,
+    "equiv_extra_length_m": 36.0,
+    "friction_penalty_vs_straight_pct": 4.3
+   },
+   {
+    "bends": 8,
+    "equiv_extra_length_m": 72.0,
+    "friction_penalty_vs_straight_pct": 8.5
+   }
+  ]
+ },
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: site-latitude-pinned (37 N ASSUMPTION)",
+  "GAP -> cheater pod: tilted-plane-measured-irradiance (rule-based optima only)"
+ ],
+ "receipt_sha256": "cb6b7e22136d6f63c1beaab96fa5af147a0e418a9725cd74f31e9123feec72f8",
+ "blake2b256_canonical": "c1da66ff4611317b74536898c6cc31bf14743a46a7e8b1c35764fa23c6cad29e"
+}
