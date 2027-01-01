@@ -1,0 +1,244 @@
+{
+ "subtask": "FF Stage 4 \u2014 electrical/full-system (FINAL)",
+ "utc": "2027-01-01T05:16:39.066452+00:00",
+ "mode": "live",
+ "frozen_chain": {
+  "FF1": "row 118 (cold/hot/condensate)",
+  "FF2": "row 119 (eta_C/shaft/identity)",
+  "FF3": "row 120 (electric span/utilization variants)",
+  "loaded_programmatically": true
+ },
+ "household_inherited_row112": {
+  "baseline": 61.64,
+  "heat_thermal_demand": 37.46,
+  "ac_site": 5.63,
+  "cop_ac": 3.5,
+  "ac_thermal_demand": 19.705,
+  "fridge": 2.29,
+  "other": 16.26,
+  "unmatched_electric": 18.55,
+  "locators": "COGEN_ACCOUNTING_v1.md:214-216, :234-237 (SEEN); NOT re-fetched"
+ },
+ "cold_vs_ac": {
+  "ac_coverage_pct": 100.0,
+  "surplus_cold_kwh_th_d": 82.03,
+  "ice_reserve_theoretical_kg_d": 884,
+  "alternate_uses_gaps": [
+   "ice-maker-capture-efficiency",
+   "aquaponics-load-site-specific",
+   "incremental-refrigeration-load"
+  ],
+  "condensate_double_count_guard": "condensate is the water side of enthalpy-basis cold; not additive"
+ },
+ "electric_vs_baseline": {
+  "span_kwh_d": [
+   0.87,
+   7.75
+  ],
+  "coverage_other_line_pct": [
+   5.3,
+   47.7
+  ],
+  "coverage_unmatched_pct": [
+   4.7,
+   41.8
+  ],
+  "residual_gap_kwh_d": [
+   10.8,
+   17.68
+  ]
+ },
+ "battery_sizing": {
+  "params_model_prior": {
+   "night_share_band": [
+    0.4,
+    0.5,
+    0.6
+   ],
+   "dod": 0.8,
+   "eta_inv": 0.95,
+   "shift_band": [
+    0.0,
+    0.25,
+    0.5
+   ]
+  },
+  "rows": [
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.4,
+    "shift_frac": 0.0,
+    "usable_kwh": 5.69,
+    "nameplate_kwh": 7.11
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.4,
+    "shift_frac": 0.25,
+    "usable_kwh": 4.26,
+    "nameplate_kwh": 5.33
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.4,
+    "shift_frac": 0.5,
+    "usable_kwh": 2.84,
+    "nameplate_kwh": 3.55
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.5,
+    "shift_frac": 0.0,
+    "usable_kwh": 7.11,
+    "nameplate_kwh": 8.88
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.5,
+    "shift_frac": 0.25,
+    "usable_kwh": 5.33,
+    "nameplate_kwh": 6.66
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.5,
+    "shift_frac": 0.5,
+    "usable_kwh": 3.55,
+    "nameplate_kwh": 4.44
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.6,
+    "shift_frac": 0.0,
+    "usable_kwh": 8.53,
+    "nameplate_kwh": 10.66
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.6,
+    "shift_frac": 0.25,
+    "usable_kwh": 6.4,
+    "nameplate_kwh": 7.99
+   },
+   {
+    "gap_kwh_d": 10.8,
+    "night_share": 0.6,
+    "shift_frac": 0.5,
+    "usable_kwh": 4.26,
+    "nameplate_kwh": 5.33
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.4,
+    "shift_frac": 0.0,
+    "usable_kwh": 9.31,
+    "nameplate_kwh": 11.63
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.4,
+    "shift_frac": 0.25,
+    "usable_kwh": 6.98,
+    "nameplate_kwh": 8.72
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.4,
+    "shift_frac": 0.5,
+    "usable_kwh": 4.65,
+    "nameplate_kwh": 5.82
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.5,
+    "shift_frac": 0.0,
+    "usable_kwh": 11.63,
+    "nameplate_kwh": 14.54
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.5,
+    "shift_frac": 0.25,
+    "usable_kwh": 8.72,
+    "nameplate_kwh": 10.91
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.5,
+    "shift_frac": 0.5,
+    "usable_kwh": 5.82,
+    "nameplate_kwh": 7.27
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.6,
+    "shift_frac": 0.0,
+    "usable_kwh": 13.96,
+    "nameplate_kwh": 17.45
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.6,
+    "shift_frac": 0.25,
+    "usable_kwh": 10.47,
+    "nameplate_kwh": 13.09
+   },
+   {
+    "gap_kwh_d": 17.68,
+    "night_share": 0.6,
+    "shift_frac": 0.5,
+    "usable_kwh": 6.98,
+    "nameplate_kwh": 8.72
+   }
+  ],
+  "usable_range_kwh": [
+   2.84,
+   13.96
+  ]
+ },
+ "full_system_ledger": {
+  "hot_coverage_pct": 100.0,
+  "hot_surplus_kwh_d": 41.76,
+  "cold_coverage_pct": 100.0,
+  "thermal_over_supply_factor": 3.17,
+  "displacement_reading_disclosed": true
+ },
+ "stage_gate_table": [
+  {
+   "stage": "1",
+   "output": "Peak total useful 180.9 kWh/d: cold 101.7 enth [65.4 sens] + hot 79.22; regen 0.0 (desiccant idle); condensate 49.3 kg/d recovered; solar ledger closes +0.0000",
+   "basis": "SCRIPT-BACKED: patched v63 + sealed psychrometric toolbox; receipt FF1 blake2b 2eaa6275\u2026",
+   "falsifier": "N0 anemometer traverse + pyranometer >=800 W/m2 gating; N1 stage-1 outlet T/RH pair"
+  },
+  {
+   "stage": "2",
+   "output": "Shaft ceilings: Carnot-theoretic 14.96 (unreachable) / A-harsh 0.75-1.20 / B-gen 5.55-8.71 kWh/d; eta_C machine frame 0.18888; conservation identity closes EXACTLY",
+   "basis": "SCRIPT-BACKED temps (FF1) + CORPUS-SEEN conventions (CORRECTIONS:49; Breathing:77); receipt FF2 sha256 b0fc48b4\u2026",
+   "falsifier": "M2 dynamometer/Prony-brake +/-20% settles A-vs-B empirically"
+  },
+  {
+   "stage": "3",
+   "output": "Generated-electric SPAN 0.87-7.75 kWh/d single machine; op point l=0.655 eta_chain 0.8865 day-full; rejection 0.97 kWh/d dispositioned NOT credited; V1 99.0-100.0% / V3 engine-running 13-86%; 93% doctrine located (first-law w/ chargebacks ONLY)",
+   "basis": "MODEL-PRIOR loss bands GAP'd; SCRIPT-BACKED frozen chain; receipt FF3 blake2b 692fa624\u2026",
+   "falsifier": "ALT-1 load bank +/-10%; ALT-2 loss calorimetry; ALT-3 winding RTD pair"
+  },
+  {
+   "stage": "4",
+   "output": "Full-system uncapped ledger: thermal services covered 3.17x OVER (hot surplus 41.76, cold surplus 82.0); electric coverage 4.7-41.8% of unmatched 18.55 (span); battery band usable 2.8-14.0 kWh; constraints relocated to convention/reconciliation + reservoir + dispatch",
+   "basis": "INHERITED row-112 baseline (SEEN COGEN:214-216/:234-237, not re-fetched); receipts FF1-3 chained programmatically; this row receipt below",
+   "falsifier": "Household submeter audit vs predicted spans; ice/aquaponics loads measured before credit"
+  }
+ ],
+ "verdict": "STAGE-4 FINAL VERDICT: with the household admitted strictly as a downstream consumer and NO cap imposed anywhere, the uncapped serial+earth machine covers THERMAL services completely and generously \u2014 hot register 79.22 vs 37.46 needed (surplus 41.76, identical in value to the old routed surplus because collection was always the natural flow) and cold 101.73 vs 19.70 AC-line thermal (surplus 82.03 kWh_th/d feeding ice/condensation/aquaponics/preservation alternate uses) \u2014 a 3.17x thermal over-supply. ELECTRIC service is the binding frontier: generated span 0.87-7.75 kWh/d covers 4.7%-41.8% of the unmatched 18.55 line, with nocturnal battery needs of 2.8-14.0 kWh usable depending on night-share/load-shift policy. The demand-cap framing of rows 112-116 is hereby SUPERSEDED IN THIS TRACE'S MODEL: caps were bookkeeping, not physics; the true constraints are the unresolved Stirling convention (setting the electric span width), reservoir drift (S-5), and dispatch logistics. Baseline numbers INHERITED from row 112 verbatim (not re-fetched); every household-facing figure carries its locator or GAP.",
+ "gaps_cheater_pods": [
+  "GAP -> cheater pod: ice-maker-capture-efficiency",
+  "GAP -> cheater pod: aquaponics-load-site-specific",
+  "GAP -> cheater pod: incremental-refrigeration-load",
+  "GAP -> cheater pod: nocturnal-load-profile-measured (night-share band MODEL-PRIOR)",
+  "GAP -> cheater pod: battery-cycle-audit-measured (self-discharge chargeback nominal)",
+  "GAP -> cheater pod: stirling-convention-reconciliation (carried \u2014 sets span width)",
+  "GAP -> cheater pod: soil-rtd-site-1m (carried S-5 \u2014 prices reservoir longevity)"
+ ],
+ "receipt_sha256": "befba9ec897818aa2c8bb693f0a656cd64ab66deb69eee9d11d862a5b005c6b8",
+ "blake2b256_canonical": "1f1bfe571ee6683bafd5bb205de17c7423365fadeb0cb1024b09a073070d4cce"
+}
